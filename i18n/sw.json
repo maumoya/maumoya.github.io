@@ -626,5 +626,13 @@
   "100% in internal and external audits": "100% katika ukaguzi wa ndani na wa nje",
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "Usalama, kanuni za ulinzi wa raia za INDECI, ripoti za ESG, programu na bajeti, 2009–2011.",
   "17% under budget, 3 years running": "17% chini ya bajeti, miaka 3 mfululizo",
-  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Uendeshaji wa majengo, 2011–2014: tulitumia 65% ya bajeti iliyopangwa na kutoka nchi ya mwisho hadi bora zaidi katika kanda kwa KPI."
+  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Uendeshaji wa majengo, 2011–2014: tulitumia 65% ya bajeti iliyopangwa na kutoka nchi ya mwisho hadi bora zaidi katika kanda kwa KPI.",
+  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Mac tool · open source driver": "Zana ya Mac · kiendeshi cha chanzo huria",
+  "Razer Kiyo Driver for Mac": "Kiendeshi cha Razer Kiyo kwa Mac",
+  "Your webcam's controls, back on the Mac.": "Vidhibiti vya kamera yako ya wavuti, vimerudi kwenye Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer haina programu ya Mac kwa kamera ya wavuti ya Kiyo, kwa hivyo fokasi, zoom, mwangaza na usawa wa rangi nyeupe havifikiki. Zana hii ndogo inavirudisha, kupitia mstari wa amri au programu ya upau wa menyu, na huhifadhi mipangilio yako ili uipakie tena baadaye. Inazungumza na kamera moja kwa moja na haisakinishi kiendeshi wala kiendelezi cha kernel. Inafanya kazi pia kwenye kamera nyingine za USB.",
+  "live checks pass on a real Razer Kiyo": "ukaguzi wa moja kwa moja umepita kwenye Razer Kiyo halisi",
+  "drivers or kernel extensions installed": "viendeshi au viendelezi vya kernel vimesakinishwa",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Onyesho: terminali inaorodhesha Razer Kiyo, inaonyesha vidhibiti vyake, inahamisha fokasi hadi 190 na kusoma 190 tena, kisha ukaguzi 10 kati ya 10 wa moja kwa moja unapita."
 }

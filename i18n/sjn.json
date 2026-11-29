@@ -626,5 +626,13 @@
   "100% in internal and external audits": "100% in internal and external audits",
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.",
   "17% under budget, 3 years running": "17% under budget, 3 years running",
-  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs."
+  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.",
+  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Mac tool · open source driver": "Tamma an Mac · driver edrannen",
+  "Razer Kiyo Driver for Mac": "Razer Kiyo Driver an Mac",
+  "Your webcam's controls, back on the Mac.": "Tûr en-hen lîn, dan na Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer ú-gâr app an Mac an i hen Kiyo; i dîr, i zoom, i galad a i nimp ú-genir. I damma dithen hen dan-anna hain, o thîr e-beth egor o app mi i-venu, a heria i thelu lîn an adui. Pêd na i hen bo vâd a ú-bana driver. Tôg hin USB edwen eithro.",
+  "live checks pass on a real Razer Kiyo": "cened cuin trevedir bo Razer Kiyo thenin",
+  "drivers or kernel extensions installed": "driver panen",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: terminal têa Razer Kiyo, tana i dûr dîn, rada i dîr na 190 a henna 190 dan; ab 10 o 10 cened cuin trevedir."
 }

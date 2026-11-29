@@ -90,7 +90,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="/media/hero/v3-m.webp" media="(max-width: 700px)" fetchpriority="high">
 <link rel="preload" as="image" href="/media/hero/v3.webp" imagesrcset="/media/hero/v3.webp 1x, /media/hero/v3-4k.webp 2x" media="(min-width: 701px)" fetchpriority="high">
-<link rel="stylesheet" href="../style.css?v=d92c5624">
+<link rel="stylesheet" href="../style.css?v=9a583ef0">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -120,6 +120,7 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#kiyo" data-for="kiyo"><span>Razer Kiyo Driver</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
   <a href="#ct" data-for="ct"><span>Christian Trivia</span></a>
@@ -458,6 +459,27 @@
       </div>
     </section>
 
+    <section id="kiyo" class="scene project" data-scene="kiyo" aria-labelledby="kiyo-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">Mac 도구 · 오픈 소스 드라이버</p>
+          <h3 id="kiyo-h" class="fx">Mac용 Razer Kiyo 드라이버</h3>
+          <p class="tag fx">웹캠 조절 기능을 다시 Mac으로.</p>
+          <p class="fx">Razer는 Kiyo 웹캠용 Mac 앱을 제공하지 않아 초점, 줌, 노출, 화이트 밸런스를 조절할 수 없습니다. 이 작은 도구는 명령줄이나 메뉴 막대 앱에서 그 기능을 되돌려 주고, 설정을 저장해 나중에 다시 불러올 수 있게 합니다. 카메라와 직접 통신하며 드라이버나 커널 확장을 설치하지 않습니다. 다른 USB 웹캠에서도 작동합니다.</p>
+          <dl class="stats fx">
+            <div><dt>개의 실기 점검이 실제 Razer Kiyo에서 통과</dt><dd>10/10</dd></div>
+            <div><dt>개의 드라이버 또는 커널 확장 설치</dt><dd>0</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/Razer-Kiyo-Driver-Mac-iOS">저장소 보기</a><a href="https://github.com/maumoya/Razer-Kiyo-Driver-Mac-iOS/releases">릴리스 <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../media/kiyo-driver-demo.gif" width="720" height="456" loading="lazy" alt="데모: 터미널이 Razer Kiyo를 나열하고 조절 항목을 보여 준 뒤 초점을 190으로 옮기고 190을 다시 읽습니다. 이어서 실기 점검 10개 중 10개가 통과합니다.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="ghost" class="scene project" data-scene="ghost" aria-labelledby="ghost-h">
       <div class="wrap split rev">
         <div class="copy">
@@ -728,7 +750,7 @@
   <p>© 2026 Mauricio Moya · MIT 라이선스 오픈소스 · 추적 없음, 쿠키 없음.</p>
 </footer>
 <script src="../options.js?v=939e4b13" defer></script>
-<script src="../search.js?v=49134f20" defer></script>
+<script src="../search.js?v=cf3d5dec" defer></script>
 <script src="../app.js?v=1d4abb7a" defer></script>
 </body>
 </html>

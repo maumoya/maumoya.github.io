@@ -626,5 +626,13 @@
   "100% in internal and external audits": "내부 및 외부 감사 100%",
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "안전, INDECI 민방위 규정, ESG 보고, 프로그램 및 예산, 2009–2011.",
   "17% under budget, 3 years running": "예산 대비 17% 절감, 3년 연속",
-  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "시설 운영, 2011–2014: 계획 예산의 65%로 운영하고 KPI에서 지역 최하위에서 최우수 국가로 올라섰습니다."
+  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "시설 운영, 2011–2014: 계획 예산의 65%로 운영하고 KPI에서 지역 최하위에서 최우수 국가로 올라섰습니다.",
+  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Mac tool · open source driver": "Mac 도구 · 오픈 소스 드라이버",
+  "Razer Kiyo Driver for Mac": "Mac용 Razer Kiyo 드라이버",
+  "Your webcam's controls, back on the Mac.": "웹캠 조절 기능을 다시 Mac으로.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer는 Kiyo 웹캠용 Mac 앱을 제공하지 않아 초점, 줌, 노출, 화이트 밸런스를 조절할 수 없습니다. 이 작은 도구는 명령줄이나 메뉴 막대 앱에서 그 기능을 되돌려 주고, 설정을 저장해 나중에 다시 불러올 수 있게 합니다. 카메라와 직접 통신하며 드라이버나 커널 확장을 설치하지 않습니다. 다른 USB 웹캠에서도 작동합니다.",
+  "live checks pass on a real Razer Kiyo": "개의 실기 점검이 실제 Razer Kiyo에서 통과",
+  "drivers or kernel extensions installed": "개의 드라이버 또는 커널 확장 설치",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "데모: 터미널이 Razer Kiyo를 나열하고 조절 항목을 보여 준 뒤 초점을 190으로 옮기고 190을 다시 읽습니다. 이어서 실기 점검 10개 중 10개가 통과합니다."
 }
