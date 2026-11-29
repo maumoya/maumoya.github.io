@@ -626,5 +626,13 @@
   "100% in internal and external audits": "100 % bei internen und externen Audits",
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "Sicherheit, INDECI-Zivilschutzregeln, ESG-Berichte, Programme und Budget, 2009–2011.",
   "17% under budget, 3 years running": "17 % unter Budget, 3 Jahre in Folge",
-  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Gebäudebetrieb, 2011–2014: mit 65 % des geplanten Budgets betrieben und bei den KPIs vom letzten zum besten Land der Region aufgestiegen."
+  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Gebäudebetrieb, 2011–2014: mit 65 % des geplanten Budgets betrieben und bei den KPIs vom letzten zum besten Land der Region aufgestiegen.",
+  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Mac tool · open source driver": "Mac-Werkzeug · Open-Source-Treiber",
+  "Razer Kiyo Driver for Mac": "Razer-Kiyo-Treiber für den Mac",
+  "Your webcam's controls, back on the Mac.": "Die Regler deiner Webcam, zurück auf dem Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer bietet keine Mac-App für die Kiyo-Webcam, daher sind Fokus, Zoom, Belichtung und Weißabgleich nicht erreichbar. Dieses kleine Werkzeug gibt sie zurück, über die Kommandozeile oder eine Menüleisten-App, und speichert deine Einstellungen zum späteren Laden. Es spricht direkt mit der Kamera und installiert weder Treiber noch Kernel-Erweiterung. Es funktioniert auch mit anderen USB-Webcams.",
+  "live checks pass on a real Razer Kiyo": "Live-Prüfungen auf einer echten Razer Kiyo bestanden",
+  "drivers or kernel extensions installed": "Treiber oder Kernel-Erweiterungen installiert",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: Ein Terminal listet die Razer Kiyo auf, zeigt ihre Regler, stellt den Fokus auf 190 und liest 190 zurück; danach bestehen 10 von 10 Live-Prüfungen."
 }

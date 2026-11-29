@@ -626,5 +626,13 @@
   "100% in internal and external audits": "100% em auditorias internas e externas",
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "Segurança, normas de defesa civil INDECI, relatórios ESG, programas e orçamento, 2009–2011.",
   "17% under budget, 3 years running": "17% abaixo do orçamento, 3 anos seguidos",
-  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Operação de instalações, 2011–2014: operei com 65% do orçamento projetado e passamos de último a melhor país da região em KPIs."
+  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Operação de instalações, 2011–2014: operei com 65% do orçamento projetado e passamos de último a melhor país da região em KPIs.",
+  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Mac tool · open source driver": "Ferramenta para Mac · driver de código aberto",
+  "Razer Kiyo Driver for Mac": "Driver da Razer Kiyo para Mac",
+  "Your webcam's controls, back on the Mac.": "Os controles da sua webcam, de volta ao Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "A Razer não tem um app para Mac para a webcam Kiyo, então foco, zoom, exposição e balanço de branco ficam fora de alcance. Esta pequena ferramenta os devolve, pela linha de comando ou por um app na barra de menus, e salva seus ajustes para carregar depois. Ela fala direto com a câmera e não instala nenhum driver nem extensão de kernel. Também funciona com outras webcams USB.",
+  "live checks pass on a real Razer Kiyo": "testes ao vivo aprovados em uma Razer Kiyo real",
+  "drivers or kernel extensions installed": "drivers ou extensões de kernel instalados",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: um terminal lista a Razer Kiyo, mostra seus controles, move o foco para 190 e lê 190 de volta; depois 10 de 10 testes ao vivo passam."
 }

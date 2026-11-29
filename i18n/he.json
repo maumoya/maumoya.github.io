@@ -624,5 +624,13 @@
   "100% in internal and external audits": "100% בביקורות פנימיות וחיצוניות",
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "בטיחות, כללי ההתגוננות האזרחית של INDECI, דיווח ESG, תוכניות ותקציב, 2009–2011.",
   "17% under budget, 3 years running": "17% מתחת לתקציב, 3 שנים ברציפות",
-  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "תפעול מתקנים, 2011–2014: פעלנו עם 65% מהתקציב המתוכנן ועלינו מהמדינה האחרונה לטובה ביותר באזור במדדי KPI."
+  "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "תפעול מתקנים, 2011–2014: פעלנו עם 65% מהתקציב המתוכנן ועלינו מהמדינה האחרונה לטובה ביותר באזור במדדי KPI.",
+  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Mac tool · open source driver": "כלי ל-Mac · דרייבר בקוד פתוח",
+  "Razer Kiyo Driver for Mac": "דרייבר Razer Kiyo ל-Mac",
+  "Your webcam's controls, back on the Mac.": "הבקרות של מצלמת הרשת שלך, חוזרות ל-Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "ל-Razer אין אפליקציית Mac למצלמת הרשת Kiyo, ולכן המיקוד, הזום, החשיפה ואיזון הלבן אינם בהישג יד. הכלי הקטן הזה מחזיר אותם, משורת הפקודה או מאפליקציה בשורת התפריטים, ושומר את ההגדרות שלך לטעינה מאוחרת. הוא מדבר ישירות עם המצלמה ואינו מתקין שום דרייבר או הרחבת ליבה. הוא עובד גם עם מצלמות USB אחרות.",
+  "live checks pass on a real Razer Kiyo": "בדיקות חיות עוברות על Razer Kiyo אמיתית",
+  "drivers or kernel extensions installed": "דרייברים או הרחבות ליבה הותקנו",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "הדגמה: מסוף מציג את Razer Kiyo, מראה את הבקרות שלה, מזיז את המיקוד ל-190 וקורא 190 בחזרה, ואז 10 מתוך 10 בדיקות חיות עוברות."
 }
