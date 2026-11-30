@@ -627,12 +627,12 @@
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "ایمنی، قوانین پدافند غیرعامل INDECI، گزارش ESG، برنامه‌ها و بودجه، 2009–2011.",
   "17% under budget, 3 years running": "17% زیر بودجه، 3 سال پیاپی",
   "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "بهره‌برداری تأسیسات، 2011–2014: کار با 65% بودجه پیش‌بینی‌شده و رسیدن از آخرین به بهترین کشور منطقه در شاخص‌های KPI.",
-  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "ابزار Mac · درایور متن‌باز",
-  "Razer Kiyo Driver for Mac": "درایور Razer Kiyo برای Mac",
   "Your webcam's controls, back on the Mac.": "کنترل‌های وب‌کم شما، دوباره روی Mac.",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer برای وب‌کم Kiyo برنامهٔ Mac ندارد، پس فوکوس، زوم، نوردهی و تراز سفیدی آن در دسترس نیست. این ابزار کوچک آن‌ها را برمی‌گرداند، از خط فرمان یا از برنامه‌ای در نوار منو، و تنظیمات شما را ذخیره می‌کند تا بعداً دوباره بارگذاری شود. مستقیم با دوربین حرف می‌زند و هیچ درایور یا افزونهٔ هسته‌ای نصب نمی‌کند. با وب‌کم‌های USB دیگر هم کار می‌کند.",
   "live checks pass on a real Razer Kiyo": "بررسی زنده روی Razer Kiyo واقعی قبول شد",
   "drivers or kernel extensions installed": "درایور یا افزونهٔ هسته نصب شد",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "نمایش: ترمینال Razer Kiyo را فهرست می‌کند، کنترل‌هایش را نشان می‌دهد، فوکوس را به 190 می‌برد و 190 را بازمی‌خواند، سپس 10 از 10 بررسی زنده قبول می‌شود."
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "نمایش: ترمینال Razer Kiyo را فهرست می‌کند، کنترل‌هایش را نشان می‌دهد، فوکوس را به 190 می‌برد و 190 را بازمی‌خواند، سپس 10 از 10 بررسی زنده قبول می‌شود.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }
