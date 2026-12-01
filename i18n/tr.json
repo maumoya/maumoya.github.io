@@ -627,12 +627,12 @@
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "Güvenlik, INDECI sivil savunma kuralları, ESG raporlaması, programlar ve bütçe, 2009–2011.",
   "17% under budget, 3 years running": "Bütçenin %17 altında, 3 yıl üst üste",
   "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Tesis operasyonları, 2011–2014: öngörülen bütçenin %65'iyle çalıştık ve KPI'larda bölgenin sonuncusundan en iyi ülkesine yükseldik.",
-  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "Mac aracı · açık kaynak sürücü",
-  "Razer Kiyo Driver for Mac": "Mac için Razer Kiyo Sürücüsü",
   "Your webcam's controls, back on the Mac.": "Web kameranızın kontrolleri yeniden Mac'te.",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer'ın Kiyo web kamerası için bir Mac uygulaması yok; bu yüzden odak, yakınlaştırma, pozlama ve beyaz dengesi erişilemez kalıyor. Bu küçük araç onları komut satırından veya bir menü çubuğu uygulamasından geri verir ve ayarlarınızı daha sonra yüklemek üzere kaydeder. Kamerayla doğrudan konuşur, hiçbir sürücü veya çekirdek uzantısı kurmaz. Diğer USB web kameralarında da çalışır.",
   "live checks pass on a real Razer Kiyo": "canlı kontrol gerçek bir Razer Kiyo'da geçti",
   "drivers or kernel extensions installed": "sürücü veya çekirdek uzantısı kuruldu",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: bir terminal Razer Kiyo'yu listeler, kontrollerini gösterir, odağı 190'a taşır ve 190'ı geri okur; ardından 10 canlı kontrolün 10'u geçer."
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: bir terminal Razer Kiyo'yu listeler, kontrollerini gösterir, odağı 190'a taşır ve 190'ı geri okur; ardından 10 canlı kontrolün 10'u geçer.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

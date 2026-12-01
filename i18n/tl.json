@@ -627,12 +627,12 @@
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "Kaligtasan, mga patakaran ng civil defense ng INDECI, ulat sa ESG, mga programa at badyet, 2009–2011.",
   "17% under budget, 3 years running": "17% mas mababa sa badyet, 3 taon nang sunod-sunod",
   "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "Operasyon ng pasilidad, 2011–2014: tumakbo sa 65% ng inaasahang badyet at umakyat mula huli tungo sa pinakamahusay na bansa sa rehiyon sa KPI.",
-  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "Tool para sa Mac · open source na driver",
-  "Razer Kiyo Driver for Mac": "Razer Kiyo Driver para sa Mac",
   "Your webcam's controls, back on the Mac.": "Ang mga kontrol ng webcam mo, balik sa Mac.",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Walang Mac app ang Razer para sa Kiyo webcam, kaya hindi maabot ang focus, zoom, exposure at white balance nito. Ibinabalik ng maliit na tool na ito ang mga iyon, mula sa command line o sa isang menu-bar app, at sine-save ang mga setting mo para mai-load muli mamaya. Direkta itong nakikipag-usap sa camera at walang ini-install na driver o kernel extension. Gumagana rin ito sa ibang USB webcam.",
   "live checks pass on a real Razer Kiyo": "live na pagsusuri ang pumasa sa totoong Razer Kiyo",
   "drivers or kernel extensions installed": "driver o kernel extension na na-install",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: inililista ng terminal ang Razer Kiyo, ipinapakita ang mga kontrol nito, inililipat ang focus sa 190 at binabasa pabalik ang 190, pagkatapos ay pumasa ang 10 sa 10 live na pagsusuri."
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: inililista ng terminal ang Razer Kiyo, ipinapakita ang mga kontrol nito, inililipat ang focus sa 190 at binabasa pabalik ang 190, pagkatapos ay pumasa ang 10 sa 10 live na pagsusuri.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

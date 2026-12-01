@@ -627,12 +627,12 @@
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "安全、INDECI 民防规定、ESG 报告、项目和预算,2009–2011。",
   "17% under budget, 3 years running": "低于预算 17%,连续 3 年",
   "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "设施运营,2011–2014:以预计预算的 65% 运行,KPI 从地区最后一名升至最佳国家。",
-  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "Mac 工具 · 开源驱动",
-  "Razer Kiyo Driver for Mac": "适用于 Mac 的 Razer Kiyo 驱动",
   "Your webcam's controls, back on the Mac.": "把摄像头的控制权带回 Mac。",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer 没有为 Kiyo 摄像头提供 Mac 应用,所以对焦、变焦、曝光和白平衡都无法调节。这个小工具把它们找回来,可以用命令行或菜单栏应用操作,还能保存设置以便日后载入。它直接与摄像头通信,不安装任何驱动或内核扩展。它也适用于其他 USB 摄像头。",
   "live checks pass on a real Razer Kiyo": "项实测检查在真实的 Razer Kiyo 上通过",
   "drivers or kernel extensions installed": "个驱动或内核扩展被安装",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "演示:终端列出 Razer Kiyo,显示它的控制项,把对焦移到 190 并读回 190,随后 10 项实测检查全部通过。"
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "演示:终端列出 Razer Kiyo,显示它的控制项,把对焦移到 190 并读回 190,随后 10 项实测检查全部通过。",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

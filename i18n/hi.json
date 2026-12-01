@@ -627,12 +627,12 @@
   "Safety, INDECI civil defense rules, ESG reporting, programs and budget, 2009–2011.": "सुरक्षा, INDECI नागरिक सुरक्षा नियम, ESG रिपोर्टिंग, कार्यक्रम और बजट, 2009–2011।",
   "17% under budget, 3 years running": "बजट से 17% कम, लगातार 3 वर्ष",
   "Facility operations, 2011–2014: ran on 65% of the projected budget and went from last to best country in the region on KPIs.": "सुविधा संचालन, 2011–2014: अनुमानित बजट के 65% पर चलाया और KPI में क्षेत्र के अंतिम से सर्वश्रेष्ठ देश बने।",
-  "Razer Kiyo Driver": "Razer Kiyo Driver",
+  "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "Mac टूल · ओपन सोर्स ड्राइवर",
-  "Razer Kiyo Driver for Mac": "Mac के लिए Razer Kiyo ड्राइवर",
   "Your webcam's controls, back on the Mac.": "आपके वेबकैम के कंट्रोल, वापस Mac पर।",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer के पास Kiyo वेबकैम के लिए कोई Mac ऐप नहीं है, इसलिए उसका फ़ोकस, ज़ूम, एक्सपोज़र और व्हाइट बैलेंस पहुँच से बाहर हैं। यह छोटा टूल उन्हें वापस देता है, कमांड लाइन से या मेनू-बार ऐप से, और आपकी सेटिंग्स सहेजता है ताकि बाद में फिर लोड हो सकें। यह कैमरे से सीधे बात करता है और कोई ड्राइवर या कर्नेल एक्सटेंशन इंस्टॉल नहीं करता। यह दूसरे USB वेबकैम पर भी चलता है।",
   "live checks pass on a real Razer Kiyo": "लाइव जाँचें असली Razer Kiyo पर पास",
   "drivers or kernel extensions installed": "ड्राइवर या कर्नेल एक्सटेंशन इंस्टॉल हुए",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "डेमो: टर्मिनल Razer Kiyo को सूचीबद्ध करता है, उसके कंट्रोल दिखाता है, फ़ोकस को 190 पर ले जाता है और 190 वापस पढ़ता है, फिर 10 में से 10 लाइव जाँचें पास होती हैं।"
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "डेमो: टर्मिनल Razer Kiyo को सूचीबद्ध करता है, उसके कंट्रोल दिखाता है, फ़ोकस को 190 पर ले जाता है और 190 वापस पढ़ता है, फिर 10 में से 10 लाइव जाँचें पास होती हैं।",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }
