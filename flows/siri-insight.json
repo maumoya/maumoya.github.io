@@ -1,0 +1,23 @@
+{
+  "name": "siri-insight",
+  "url": "/#areas",
+  "notes": "The glass insight box: hover shows it, the button toggles it, Esc closes it.",
+  "steps": [
+    {"do": "hover", "target": {"selector": "#areas .rcard:has(#ins-token-meter)"}},
+    {"do": "expect", "expect": "visible", "target": {"selector": "#ins-token-meter"}, "claim": "hovering a card shows its insight"},
+    {"do": "click", "target": {"selector": "[aria-controls=ins-kiyo-studio-mac]"}},
+    {"do": "expect", "expect": "visible", "target": {"selector": "#ins-kiyo-studio-mac"}, "claim": "the button opens the insight"},
+    {"do": "expect", "expect": "count", "selector": "[aria-controls=ins-kiyo-studio-mac][aria-expanded=true]", "equals": 1, "claim": "the button reports it is open"},
+    {"do": "press", "key": "Escape"},
+    {"do": "expect", "expect": "hidden", "target": {"selector": "#ins-kiyo-studio-mac"}, "timeout_ms": 4000, "claim": "Esc closes the insight"},
+    {"do": "click", "target": {"selector": "[aria-controls=ins-truly-done]"}},
+    {"do": "expect", "expect": "visible", "target": {"selector": "#ins-truly-done"}, "claim": "another card opens"},
+    {"do": "click", "target": {"selector": "[aria-controls=ins-truly-done]"}},
+    {"do": "expect", "expect": "hidden", "target": {"selector": "#ins-truly-done"}, "timeout_ms": 4000, "claim": "a second tap closes it"}
+  ],
+  "claims": [
+    {"expect": "count", "selector": "#areas .ins-btn[aria-expanded=true]", "equals": 0, "claim": "no insight is left open"},
+    {"expect": "no_console_errors"},
+    {"expect": "no_failed_requests"}
+  ]
+}

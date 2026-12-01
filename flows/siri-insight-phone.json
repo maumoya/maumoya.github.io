@@ -1,0 +1,21 @@
+{
+  "name": "siri-insight-phone",
+  "url": "/#areas",
+  "viewport": {"width": 390, "height": 800, "mobile": true},
+  "notes": "Phone: the insight opens as a bottom sheet on tap and closes on Esc or a second tap.",
+  "steps": [
+    {"do": "click", "target": {"selector": "[aria-controls=ins-kiyo-studio-mac]"}},
+    {"do": "expect", "expect": "visible", "target": {"selector": "#ins-kiyo-studio-mac"}, "claim": "a tap opens the insight sheet"},
+    {"do": "press", "key": "Escape"},
+    {"do": "expect", "expect": "hidden", "target": {"selector": "#ins-kiyo-studio-mac"}, "timeout_ms": 4000, "claim": "Esc closes the sheet"},
+    {"do": "click", "target": {"selector": "[aria-controls=ins-truly-done]"}},
+    {"do": "expect", "expect": "visible", "target": {"selector": "#ins-truly-done"}, "claim": "another card opens"},
+    {"do": "click", "target": {"selector": "[aria-controls=ins-truly-done]"}},
+    {"do": "expect", "expect": "hidden", "target": {"selector": "#ins-truly-done"}, "timeout_ms": 4000, "claim": "a second tap closes it"}
+  ],
+  "claims": [
+    {"expect": "count", "selector": "#areas .ins-btn[aria-expanded=true]", "equals": 0, "claim": "no insight is left open"},
+    {"expect": "no_console_errors"},
+    {"expect": "no_failed_requests"}
+  ]
+}

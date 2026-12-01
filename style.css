@@ -852,6 +852,9 @@ main > section.scene:not(.hero) > .wrap::before { content: counter(sec, decimal-
   .stop:nth-child(10) { grid-row: 10; }
   .stop:nth-child(11) { grid-row: 11; }
   .stop:nth-child(12) { grid-row: 12; }
+  .stop:nth-child(13) { grid-row: 13; }
+  .stop:nth-child(14) { grid-row: 14; }
+  .stop:nth-child(15) { grid-row: 15; }
   .stop:last-child { margin-bottom: 0; }
   .stop:nth-child(odd)::before { left: auto; right: calc(-1 * var(--gap)); }
   .stop:nth-child(odd)::after { left: auto; right: calc(-1 * var(--gap) - var(--rw) / 2 - 16px); }
@@ -873,6 +876,18 @@ main > section.scene:not(.hero) > .wrap::before { content: counter(sec, decimal-
   @keyframes road-drive { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 }
 @media (prefers-reduced-motion: reduce) { .road::after { animation: none; transform: none; } }
+/* Each stop drives in on its own as it reaches the screen (app.js adds .on). Odd stops come from the
+   left, even ones from the right; on phones every stop rises from below. Reduced motion shows them all. */
+.js .stop { opacity: 0; transform: translateY(32px) scale(.97); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+@media (min-width: 860px) {
+  .js .stop:nth-child(odd) { transform: translateX(-48px) scale(.97); }
+  .js .stop:nth-child(even) { transform: translateX(48px) scale(.97); }
+}
+#career { overflow-x: clip; }
+.js .stop.on { opacity: 1; transform: none; }
+.js .stop::after { transition: transform .5s var(--ease) .25s; transform: scale(.4); }
+.js .stop.on::after { transform: none; }
+@media (prefers-reduced-motion: reduce) { .js .stop, .js .stop::after { opacity: 1; transform: none; transition: none; } }
 
 /* Compliance demo */
 .cdemo { display: grid; gap: 22px; margin-top: 28px; }
@@ -901,3 +916,48 @@ main > section.scene:not(.hero) > .wrap::before { content: counter(sec, decimal-
 .act:not([data-state="open"]) .ev { display: block; }
 .cnote { margin-top: 18px; color: var(--muted); font-size: 15px; }
 @media (max-width: 560px) { .act { grid-template-columns: auto auto 1fr; } .atext { grid-column: 1 / -1; } .abtn { justify-self: stretch; } }
+
+/* Expertise areas: each area's header card beside its public repo cards and Project #N tiles. */
+.xareas { display: grid; gap: 28px; margin-top: 36px; }
+.xarea { display: grid; gap: 16px; align-items: start; }
+@media (min-width: 960px) { .xarea { grid-template-columns: minmax(260px, 320px) 1fr; gap: 20px; } .xarea > .area { position: sticky; top: 72px; } }
+.xarea > .area { height: auto; }
+.xarea > div.area:hover { transform: none; box-shadow: none; }
+.a-ai { --a: #db2777; } .a-game { --a: #0891b2; }
+@media (prefers-color-scheme: dark) { :where(:root:not([data-mode="light"])) .a-ai { --a: #f472b6; } :where(:root:not([data-mode="light"])) .a-game { --a: #22d3ee; } }
+:where(:root[data-mode="dark"]) .a-ai { --a: #f472b6; } :where(:root[data-mode="dark"]) .a-game { --a: #22d3ee; }
+[data-theme] .a-ai, [data-theme] .a-game { --a: var(--accent); }
+.rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 12px; }
+.rcard { position: relative; display: flex; flex-direction: column; gap: 6px; background: var(--card); color: var(--fg); border-radius: 16px; padding: 16px 48px 16px 18px; border: 1px solid color-mix(in srgb, var(--fg) 7%, transparent); transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s; }
+.rcard:hover, .rcard:focus-within { transform: translateY(-2px); border-color: color-mix(in srgb, var(--a, var(--accent)) 45%, transparent); box-shadow: 0 12px 28px -14px color-mix(in srgb, var(--a, var(--accent)) 60%, transparent); }
+.rc-link { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; color: var(--fg); font-weight: 700; font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
+.rc-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.rc-lang { font-size: 12px; font-weight: 600; color: var(--a, var(--accent)); }
+.rc-tag { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.ptile { border: 1.5px dashed color-mix(in srgb, var(--a, var(--accent)) 55%, transparent); }
+.ptile .rc-name::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-inline-end: 8px; border-radius: 50%; background: var(--a, var(--accent)); vertical-align: middle; }
+
+/* Insight: a glass box with a Siri-style glowing edge. Hover or focus shows it, a tap on the
+   sparkle toggles it, Esc closes it. On phones it is a bottom sheet. The text stays in the page. */
+.ins-btn { position: absolute; top: 10px; inset-inline-end: 10px; z-index: 2; width: 30px; height: 30px; padding: 0; border: 0; border-radius: 50%; cursor: pointer; background: conic-gradient(from 0deg, #ff6ec7, #7c5cff, #2ee6d6, #ffd36e, #ff6ec7); box-shadow: 0 0 0 2px var(--card); }
+.ins-btn span { position: absolute; inset: 3px; border-radius: 50%; background: var(--card); display: grid; place-items: center; }
+.ins-btn span::before { content: "✦"; font-size: 14px; line-height: 1; background: conic-gradient(from 90deg, #ff6ec7, #7c5cff, #2ee6d6, #ffd36e, #ff6ec7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ins-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.insight { --g: conic-gradient(from var(--ga, 0deg), #ff6ec7, #7c5cff, #2ee6d6, #ffd36e, #ff6ec7); position: absolute; z-index: 5; left: 8px; right: 8px; top: calc(100% - 6px); margin: 0; padding: 14px 16px; border-radius: 16px; font-size: 14px; line-height: 1.45; color: var(--fg);
+  background: linear-gradient(color-mix(in srgb, var(--bg) 72%, transparent), color-mix(in srgb, var(--bg) 72%, transparent)) padding-box, var(--g) border-box; border: 1.5px solid transparent;
+  -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); box-shadow: 0 18px 40px -12px rgba(0,0,0,.35), 0 0 24px -6px rgba(124,92,255,.45);
+  opacity: 0; visibility: hidden; transform: translateY(-6px) scale(.98); transform-origin: top center; transition: opacity .25s var(--ease), transform .25s var(--ease), visibility 0s .25s; pointer-events: none; }
+.rcard.open .insight { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; pointer-events: auto; }
+.rcard.open { z-index: 6; }
+@media (hover: hover) and (pointer: fine) {
+  .rcard:hover:not(.shut) .insight, .rcard:focus-within:not(.shut) .insight { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .rcard:hover:not(.shut), .rcard:focus-within:not(.shut) { z-index: 6; }
+}
+@property --ga { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes ins-spin { to { --ga: 360deg; } }
+.rcard.open .insight, .rcard:hover .insight, .rcard:focus-within .insight { animation: ins-spin 4s linear infinite; }
+@media (max-width: 700px) {
+  .rcard:hover, .rcard:focus-within { transform: none; }
+  .insight { position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); top: auto; padding: 18px 20px; font-size: 16px; border-radius: 22px; transform: translateY(24px); transform-origin: bottom center; }
+}
+@media (prefers-reduced-motion: reduce) { .insight, .rcard { transition: none; animation: none !important; } .insight { transform: none; } }
