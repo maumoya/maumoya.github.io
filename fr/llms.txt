@@ -1,12 +1,12 @@
 # Mauricio Moya
 
-> Mauricio Moya, MBA : responsable financier et ingénieur en agents d'IA. FP&A, automatisation financière, tableaux de bord et agents d'IA qui réduisent les coûts. Ouvert aux postes et au conseil.
+> Mauricio Moya, MBA : directeur financier qui construit FP&A, conformité et automatisation IA pour réduire les coûts. Ouvert aux postes de directeur, VP et manager, et au conseil.
 
 Français (French). English: https://maumoya.github.io/llms.txt
 
 ## Pages
 
-- [Mauricio Moya — Responsable financier et ingénieur en agents IA](https://maumoya.github.io/fr/): Mauricio Moya, MBA : responsable financier et ingénieur en agents d'IA. FP&A, automatisation financière, tableaux de bord et agents d'IA qui réduisent les coûts. Ouvert aux postes et au conseil.
+- [Mauricio Moya, MBA — Directeur financier, FP&A et automatisation IA](https://maumoya.github.io/fr/): Mauricio Moya, MBA : directeur financier qui construit FP&A, conformité et automatisation IA pour réduire les coûts. Ouvert aux postes de directeur, VP et manager, et au conseil.
 - [Mauricio Moya — FP&A, trésorerie et automatisation financière](https://maumoya.github.io/fr/finance/): Responsable FP&A titulaire d'un MBA : budgets, prévisions, trésorerie, comptes clients et stratégie de financement, sur des données propres, des tableaux de bord et de l'automatisation.
 - [Mauricio Moya — Ingénieur en agents IA et automatisation](https://maumoya.github.io/fr/development/): Ingénieur en agents d'IA : compétences et workflows d'agents pour Claude Code, mesurés par des évaluations, renforcés et livrés. Python, SQL, automatisation. Ouvert aux postes et au conseil.
 - [Mauricio Moya — Contrôle interne, conformité des subventions et audit](https://maumoya.github.io/fr/compliance/): Contrôle interne, conformité des subventions, préparation aux audits et sécurité intégrés aux systèmes financiers, pour que les comptes tiennent quand l'auditeur appelle.

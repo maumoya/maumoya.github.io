@@ -1,0 +1,18 @@
+{
+  "name": "expertise-cards",
+  "url": "/#areas",
+  "notes": "Six expertise areas, each with public repo cards and numbered private-project tiles.",
+  "steps": [
+    {"do": "hover", "target": {"selector": "#areas .xarea.a-game .rcard:last-child"}},
+    {"do": "wait", "ms": 800}
+  ],
+  "claims": [
+    {"expect": "count", "selector": "#areas article.xarea", "equals": 6, "claim": "six expertise areas show"},
+    {"expect": "count", "selector": "#areas .rcard", "equals": 26, "claim": "26 cards show: 17 repos and 9 project tiles"},
+    {"expect": "count", "selector": "#areas .rcard.ptile", "equals": 9, "claim": "nine private projects show as numbered tiles"},
+    {"expect": "visible", "target": {"role": "link", "text": "Kiyo-Studio-MAC"}, "claim": "a repo card links to its code"},
+    {"expect": "text", "value": "Project #1", "within": "#areas", "claim": "private work shows by number, not by name"},
+    {"expect": "no_console_errors"},
+    {"expect": "no_failed_requests"}
+  ]
+}

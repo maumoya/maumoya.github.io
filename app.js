@@ -24,14 +24,16 @@
     s.querySelectorAll('.fx').forEach(function (el, i) { el.style.setProperty('--i', i); });
   });
 
-  // Reveal each scene once when a fifth of it is on screen.
+  // Reveal each scene once when a fifth of it, or a fifth of the screen, shows it
+  // (a scene taller than five screens never reaches a fifth of itself on a phone).
   var revealer = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
+      if (e.intersectionRatio < 0.2 && e.intersectionRect.height < innerHeight * 0.2) return;
       e.target.classList.add('in');
       revealer.unobserve(e.target);
     });
-  }, { threshold: 0.2 });
+  }, { threshold: [0, 0.02, 0.05, 0.1, 0.2] });
 
   // The scene crossing the middle line sets the theme and the rail position.
   var theme = new IntersectionObserver(function (entries) {
@@ -51,6 +53,16 @@
   }, { rootMargin: '-50% 0px -50% 0px' });
 
   scenes.forEach(function (s) { revealer.observe(s); theme.observe(s); });
+
+  // Career road: each stop reveals on its own once a third of it is on screen.
+  var stopIO = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('on');
+      stopIO.unobserve(e.target);
+    });
+  }, { threshold: 0.3, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.road .stop').forEach(function (s) { stopIO.observe(s); });
 
   // Videos: autoplay in view (unless reduced motion), with a play/pause button each.
   document.querySelectorAll('.screen').forEach(function (box) {
@@ -160,3 +172,39 @@ document.addEventListener('click', (e) => {
   const li = b.closest('.act'), next = { open: 'verify', verify: 'closed', closed: 'open' };
   li.dataset.state = next[li.dataset.state] || 'open';
 });
+
+// Insight boxes: hover or focus shows a card's insight (CSS), a tap on the sparkle toggles it,
+// Esc or a tap elsewhere closes it. Only one stays open at a time.
+(function () {
+  var open = null;
+  function set(card, on) {
+    card.classList.toggle('open', on);
+    var b = card.querySelector('.ins-btn');
+    if (b) b.setAttribute('aria-expanded', String(on));
+    open = on ? card : (open === card ? null : open);
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.ins-btn');
+    if (b) {
+      var card = b.closest('.rcard');
+      var on = !card.classList.contains('open');
+      if (open && open !== card) set(open, false);
+      card.classList.remove('shut');
+      set(card, on);
+      if (!on) card.classList.add('shut');
+      return;
+    }
+    if (open && !open.contains(e.target)) set(open, false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var card = (open) || (document.activeElement && document.activeElement.closest && document.activeElement.closest('.rcard'));
+    if (!card) { var h = document.querySelector('.rcard:hover'); card = h; }
+    if (!card) return;
+    set(card, false);
+    card.classList.add('shut');
+  });
+  function unshut(e) { var c = e.target.closest && e.target.closest('.rcard'); if (c && e.relatedTarget && !c.contains(e.relatedTarget)) c.classList.remove('shut'); } // only when focus or the pointer really moves elsewhere
+  document.addEventListener('pointerout', unshut);
+  document.addEventListener('focusout', unshut);
+})();

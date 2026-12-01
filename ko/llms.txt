@@ -1,12 +1,12 @@
 # Mauricio Moya
 
-> Mauricio Moya, MBA: 재무 리더이자 AI 에이전트 엔지니어. FP&A, 재무 자동화, 대시보드, 비용을 줄이는 AI 에이전트. 채용 및 컨설팅 문의 환영.
+> Mauricio Moya, MBA: 비용을 줄이는 FP&A, 컴플라이언스, AI 자동화를 구축하는 재무 이사. 이사, VP, 매니저 직책과 컨설팅에 열려 있습니다.
 
 한국어 (Korean). English: https://maumoya.github.io/llms.txt
 
 ## 페이지
 
-- [Mauricio Moya — 재무 리더 & AI 에이전트 엔지니어](https://maumoya.github.io/ko/): Mauricio Moya, MBA: 재무 리더이자 AI 에이전트 엔지니어. FP&A, 재무 자동화, 대시보드, 비용을 줄이는 AI 에이전트. 채용 및 컨설팅 문의 환영.
+- [Mauricio Moya, MBA — 재무 이사, FP&A 및 AI 자동화](https://maumoya.github.io/ko/): Mauricio Moya, MBA: 비용을 줄이는 FP&A, 컴플라이언스, AI 자동화를 구축하는 재무 이사. 이사, VP, 매니저 직책과 컨설팅에 열려 있습니다.
 - [Mauricio Moya — FP&A, 현금흐름 & 재무 자동화](https://maumoya.github.io/ko/finance/): MBA를 보유한 FP&A 리더: 예산, 예측, 현금 흐름, 매출채권, 자금 조달 전략을 깨끗한 데이터와 대시보드, 자동화 위에서 운영합니다.
 - [Mauricio Moya — AI 에이전트 엔지니어 & 자동화](https://maumoya.github.io/ko/development/): AI 에이전트 엔지니어: Claude Code용 에이전트 스킬과 워크플로를 평가로 측정하고 강화해 배포합니다. Python, SQL, 자동화. 채용 및 컨설팅 문의 환영.
 - [Mauricio Moya — 내부통제, 보조금 컴플라이언스 & 감사](https://maumoya.github.io/ko/compliance/): 재무 시스템에 내장된 내부 통제, 보조금 규정 준수, 감사 대비, 보안. 감사인이 찾아와도 장부가 흔들리지 않도록.

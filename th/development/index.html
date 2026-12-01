@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=9a583ef0">
+<link rel="stylesheet" href="../../style.css?v=ea9c0a3f">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -185,6 +185,157 @@
         </article>
       </div>
       <p class="stack fx">Python · SQL · Power BI · Tableau · Excel · JavaScript · GitHub Actions · Claude Code · Codex · Cloudflare</p>
+    </div>
+  </section>
+
+  <section id="projects" class="scene a-dev" data-scene="soft" aria-labelledby="projects-h">
+    <div class="wrap">
+      <h2 id="projects-h" class="fx">ทุกโครงการ ในที่เดียว</h2>
+      <p class="lede intro fx">repo สาธารณะที่เปิดดูได้ทันที งานที่ยังเป็นส่วนตัวจะแสดงเป็นโปรเจกต์ที่มีหมายเลข</p>
+      <h3 class="rgroup fx">เครื่องมือ AI</h3>
+      <div class="rgrid fx">
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/adhd-status"><span class="rc-name" translate="no">adhd-status</span> <span class="rc-lang" translate="no">TypeScript</span></a>
+          <p class="rc-tag">ข้อความยาวเหยียดจาก agent กลายเป็นก้าวต่อไปเพียงก้าวเดียว</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-adhd-status" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-adhd-status" role="note">คะแนนประเมินที่วัดได้ 0.96 เทียบกับ 0.50 เมื่อไม่มี skill และค่าใช้จ่ายต่อการตรวจสถานะลดลง 35%</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-forger-e2e"><span class="rc-name" translate="no">skill-forger-e2e</span> <span class="rc-lang" translate="no">Shell</span></a>
+          <p class="rc-tag">เขียนสกิล แล้วปล่อยให้ถูกวิธี</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-forger-e2e" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-forger-e2e" role="note">ตั้งแต่ scaffold, lint, การประเมิน และคะแนนความพร้อม 0-100 ไปจนถึงรีลีสที่ลงนามและการเปิดตัว</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/token-meter"><span class="rc-name" translate="no">token-meter</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">รู้จักโทเคนของคุณก่อน compact</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-token-meter" role="note">แสดงระดับ context ที่ใช้ไป จำนวนรอบที่เหลือก่อนบีบอัด และต้นทุนต่อการเรียกใช้ของไฟล์คำสั่งและ skill แต่ละรายการ อ่านอย่างเดียว ออฟไลน์</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">จับสัญญาณให้ได้ สร้างสิ่งที่สำคัญ</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-signalforge" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-signalforge" role="note">ค้นหาว่าวิดีโอใดทำได้ดีกว่าระดับปกติของครีเอเตอร์คนนั้นเอง แล้วทดสอบกฎการตั้งชื่อและ hook ข้ามครีเอเตอร์ ออฟไลน์ ไม่มีการติดตาม</p>
+        </div>
+        <div class="rcard ptile">
+          <a class="rc-link" href="../#building"><span class="rc-name">โปรเจกต์ #1</span></a>
+          <p class="rc-tag">ศูนย์ควบคุมหนึ่งเดียวที่บริหารทีม AI agent ได้อย่างปลอดภัย</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-project-1" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-project-1" role="note">เป็นส่วนตัวจนกว่าจะเปิดตัว ไม่เผยแพร่ซอร์สโค้ด</p>
+        </div>
+        <div class="rcard ptile">
+          <a class="rc-link" href="../#building"><span class="rc-name">โปรเจกต์ #3</span></a>
+          <p class="rc-tag">เครื่องมือวิจัยที่ตรวจทุกการอ้างอิง</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-project-3" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-project-3" role="note">เป็นส่วนตัวจนกว่าจะเปิดตัว ไม่เผยแพร่ซอร์สโค้ด</p>
+        </div>
+      </div>
+      <h3 class="rgroup fx">ซอฟต์แวร์และระบบอัตโนมัติ</h3>
+      <div class="rgrid fx">
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/Kiyo-Studio-MAC"><span class="rc-name" translate="no">Kiyo-Studio-MAC</span> <span class="rc-lang" translate="no">Swift</span></a>
+          <p class="rc-tag">ไดรเวอร์ Razer Kiyo สำหรับ Mac</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-kiyo-studio-mac" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-kiyo-studio-mac" role="note">ปรับโฟกัส การรับแสง ไวต์บาลานซ์ และซูมบน Mac พร้อมกล้อง Kiyo Pro สำหรับ Zoom และ Teams เป็น system extension ไม่ใช้ kernel extension ผ่านการตรวจสอบสด 10 จาก 10 รายการ</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/PRO-Portfolio-DEV"><span class="rc-name" translate="no">PRO-Portfolio-DEV</span> <span class="rc-lang" translate="no">HTML</span></a>
+          <p class="rc-tag">รีโพของคุณ กลายเป็นพอร์ตโฟลิโอที่ติดอันดับ</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-pro-portfolio-dev" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-pro-portfolio-dev" role="note">เปลี่ยน repo บน GitHub ให้เป็นหน้าพอร์ตโฟลิโอสดบน GitHub Pages พร้อม SEO 10 ภาษา ธีม และการค้นหา</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/LKND-ghost-text"><span class="rc-name" translate="no">LKND-ghost-text</span> <span class="rc-lang" translate="no">JavaScript</span></a>
+          <p class="rc-tag">ต่อยอดจากสิ่งที่ใช้งานได้ดีอยู่แล้ว</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-lknd-ghost-text" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-lknd-ghost-text" role="note">ส่วนขยาย Chrome ที่เรียกใช้เครือข่าย 0 ครั้ง: ข้อความ LinkedIn ที่ทำลายตัวเอง</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/resource-optimizer"><span class="rc-name" translate="no">resource-optimizer</span> <span class="rc-lang" translate="no">Shell</span></a>
+          <p class="rc-tag">ดิสก์เต็ม ถูกเคลียร์โดยไม่เสียอะไรเลย</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-resource-optimizer" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-resource-optimizer" role="note">คืนพื้นที่ 21% ของดิสก์ Mac mini จริง (103.8 GB) วัดผลก่อน และคุณอนุมัติทุกการลบ</p>
+        </div>
+        <div class="rcard ptile">
+          <a class="rc-link" href="../#building"><span class="rc-name">โปรเจกต์ #2</span></a>
+          <p class="rc-tag">สายการผลิตที่ agent สร้าง ทดสอบ และปล่อยซอฟต์แวร์ โดยมีคนอนุมัติขั้นสุดท้าย</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-project-2" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-project-2" role="note">เป็นส่วนตัวจนกว่าจะเปิดตัว ไม่เผยแพร่ซอร์สโค้ด</p>
+        </div>
+        <div class="rcard ptile">
+          <a class="rc-link" href="../#building"><span class="rc-name">โปรเจกต์ #4</span></a>
+          <p class="rc-tag">ผู้รีวิวโค้ดที่พิสูจน์ทุกข้อที่พบ</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-project-4" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-project-4" role="note">เป็นส่วนตัวจนกว่าจะเปิดตัว ไม่เผยแพร่ซอร์สโค้ด</p>
+        </div>
+        <div class="rcard ptile">
+          <a class="rc-link" href="../#building"><span class="rc-name">โปรเจกต์ #6</span></a>
+          <p class="rc-tag">มาร์เก็ตเพลสสำหรับบ้านและช่างบริการที่ผ่านการคัดกรอง</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-project-6" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-project-6" role="note">เป็นส่วนตัวจนกว่าจะเปิดตัว ไม่เผยแพร่ซอร์สโค้ด</p>
+        </div>
+        <div class="rcard ptile">
+          <a class="rc-link" href="../#building"><span class="rc-name">โปรเจกต์ #8</span></a>
+          <p class="rc-tag">วิธีใหม่ให้คนเก่งกับนายจ้างได้เจอกัน คนหางานไม่ต้องจ่ายแม้แต่บาทเดียว</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-project-8" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-project-8" role="note">เป็นส่วนตัวจนกว่าจะเปิดตัว ไม่เผยแพร่ซอร์สโค้ด</p>
+        </div>
+      </div>
+      <h3 class="rgroup fx">คุณภาพและความปลอดภัย</h3>
+      <div class="rgrid fx">
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/your-authorship-skill"><span class="rc-name" translate="no">your-authorship-skill</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">คุณเป็นคนสร้าง ชื่อคุณต้องอยู่บนงาน</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-your-authorship-skill" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-your-authorship-skill" role="note">ค้นหาบรรทัดผู้ร่วมเขียนที่เป็น AI ในหลาย repo แก้ทีละรายการเมื่อคุณอนุญาต และบล็อกรายการใหม่ด้วย commit hook</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/truly-done"><span class="rc-name" translate="no">truly-done</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">เสร็จจริงไหม? พิสูจน์ในแอป</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-truly-done" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-truly-done" role="note">คลิกทดสอบเว็บแอปที่กำลังทำงานใน Chrome แบบ headless แล้วตอบว่า ผ่าน ไม่ผ่าน หรือไม่อาจสรุปได้ พร้อมหลักฐาน</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/crawlhound"><span class="rc-name" translate="no">crawlhound</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">เลือกข้อมูล ได้ของสะอาด ไม่แตะต้องอะไร</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-crawlhound" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-crawlhound" role="note">อ่านอย่างเดียว: ปฏิบัติตาม robots.txt ที่ 1 คำขอต่อวินาที และบล็อกทุกการเขียน คืนค่าเป็นบรรทัด JSON และแผนที่ของทุกหน้า</p>
+        </div>
+      </div>
+      <h3 class="rgroup fx">เกม</h3>
+      <div class="rgrid fx">
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/boredom-blaster-v2"><span class="rc-name" translate="no">boredom-blaster-v2</span> <span class="rc-lang" translate="no">JavaScript</span></a>
+          <p class="rc-tag">ห้าโลก 500 เวฟ บอสประจำโลก</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-boredom-blaster-v2" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-boredom-blaster-v2" role="note">บอส พาวเวอร์อัป และคะแนนระดับโลกพร้อมระบบป้องกันการโกง JavaScript ล้วนและ canvas ไม่ใช้เอนจิน</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/boredom-blaster-play"><span class="rc-name" translate="no">boredom-blaster-play</span> <span class="rc-lang" translate="no">HTML</span></a>
+          <p class="rc-tag">ทั้งเกมในไฟล์เดียว</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-boredom-blaster-play" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-boredom-blaster-play" role="note">เกมยิงยานอวกาศสไตล์เรโทรต้นฉบับ ในไฟล์ HTML เดียวขนาด 13.6 KB</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/christian-trivia-v2"><span class="rc-name" translate="no">christian-trivia-v2</span> <span class="rc-lang" translate="no">JavaScript</span></a>
+          <p class="rc-tag">เดินผ่านการทรงสร้าง</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-christian-trivia-v2" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-christian-trivia-v2" role="note">เจ็ดวันแห่งการทรงสร้างสำหรับเด็ก 5-10 ขวบ อ่านออกเสียงเป็นภาษาอังกฤษและสเปน เล่นสองคน ออฟไลน์</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/christian-trivia"><span class="rc-name" translate="no">christian-trivia</span> <span class="rc-lang" translate="no">HTML</span></a>
+          <p class="rc-tag">จากไอเดียสู่เดโมที่เล่นได้ในวันเดียว</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-christian-trivia" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-christian-trivia" role="note">เกมตอบคำถามพระคัมภีร์สำหรับเด็ก 5-10 ขวบ เรื่องปฐมกาล 1-2 เป็นภาษาอังกฤษและสเปน</p>
+        </div>
+        <div class="rcard ptile">
+          <a class="rc-link" href="../#building"><span class="rc-name">โปรเจกต์ #5</span></a>
+          <p class="rc-tag">เกมวางแผนอิงประวัติศาสตร์</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-project-5" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-project-5" role="note">เป็นส่วนตัวจนกว่าจะเปิดตัว ไม่เผยแพร่ซอร์สโค้ด</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -372,16 +523,17 @@
           <p class="eyebrow fx">เครื่องมือสำหรับ Mac · ไดรเวอร์โอเพนซอร์ส</p>
           <h3 id="kiyo-h" class="fx">Kiyo Studio for Mac</h3>
           <p class="tag fx">ตัวควบคุมเว็บแคมของคุณ กลับมาบน Mac</p>
-          <p class="fx">Razer ไม่มีแอป Mac สำหรับเว็บแคม Kiyo ทำให้ปรับโฟกัส ซูม การรับแสง และไวต์บาลานซ์ไม่ได้ เครื่องมือเล็ก ๆ นี้นำกลับมาให้ ผ่านบรรทัดคำสั่งหรือแอปบนแถบเมนู และบันทึกการตั้งค่าไว้โหลดใหม่ภายหลัง มันสื่อสารกับกล้องโดยตรงและไม่ติดตั้งไดรเวอร์หรือส่วนขยายเคอร์เนลใด ๆ ใช้กับเว็บแคม USB อื่นได้ด้วย</p>
+          <p class="fx">Razer ไม่มีแอป Mac สำหรับเว็บแคม Kiyo ทำให้ปรับโฟกัส ซูม การรับแสง และไวต์บาลานซ์ไม่ได้ เครื่องมือนี้นำกลับมาให้ ผ่านบรรทัดคำสั่งหรือแอปบนแถบเมนู แก้โฟกัสที่เบลอและเอียง และบันทึกการตั้งค่าของคุณ ตอนนี้ยังมีกล้อง Mac ตัวจริงอย่าง Kiyo Pro ให้ Zoom, Teams, Meet และ FaceTime เลือกใช้ได้ เป็น system extension ที่ macOS ขอให้คุณอนุญาต ไม่ใช่ส่วนขยายเคอร์เนล เพิ่มเอฟเฟกต์บนอุปกรณ์ สวิตช์ปิดฉุกเฉินเพื่อความเป็นส่วนตัว และรายการแอปที่อนุญาต และใช้กับเว็บแคม USB อื่นได้ด้วย</p>
           <dl class="stats fx">
             <div><dt>การตรวจสอบสดผ่านบน Razer Kiyo ของจริง</dt><dd>10/10</dd></div>
-            <div><dt>ไดรเวอร์หรือส่วนขยายเคอร์เนลที่ติดตั้ง</dt><dd>0</dd></div>
+            <div><dt>เฟรมยังตรงในการตรวจสอบ 120 วินาที</dt><dd>228/228</dd></div>
+            <div><dt>ส่วนขยายเคอร์เนลที่ติดตั้ง</dt><dd>0</dd></div>
           </dl>
           <p class="links fx"><a class="btn" href="https://github.com/maumoya/Kiyo-Studio-MAC">ดูรีโพ</a><a href="https://github.com/maumoya/Kiyo-Studio-MAC/releases">รีลีส <span aria-hidden="true">›</span></a></p>
         </div>
         <figure class="media fx-media">
           <div class="screen wide">
-            <img src="../../media/kiyo-driver-demo.gif" width="720" height="456" loading="lazy" alt="เดโม: เทอร์มินัลแสดงรายการ Razer Kiyo แสดงตัวควบคุม เลื่อนโฟกัสไปที่ 190 แล้วอ่านค่า 190 กลับมา จากนั้นการตรวจสอบสดผ่าน 10 จาก 10 รายการ">
+            <img src="../../media/kiyo-studio-demo.gif" width="760" height="422" loading="lazy" alt="เดโม: ภาพของ Razer Kiyo เริ่มต้นเบลอและเอียง kiyoctl straight ตั้งโฟกัสที่ 197 จนทุกส่วนของเฟรมดูสม่ำเสมอ จากนั้นการตรวจสอบการคงค่าแบบสดจะรักษาให้ทุกเฟรมตรง">
           </div>
         </figure>
       </div>
@@ -564,7 +716,7 @@
   <p>© 2026 Mauricio Moya · โอเพนซอร์สภายใต้ MIT · ไม่ติดตาม ไม่มีคุกกี้</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=5b484524" defer></script>
-<script src="../../app.js?v=1d4abb7a" defer></script>
+<script src="../../search.js?v=2c49e974" defer></script>
+<script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>
