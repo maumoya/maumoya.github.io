@@ -1,0 +1,13 @@
+# One search per line. tools/rank.py records where the site ranks for each.
+site:maumoya.github.io
+Mauricio Moya
+Mauricio Moya MBA
+Mauricio Alonso Moya Tapia
+Mauricio Moya Director of Finance
+Mauricio Moya finance director AI
+Mauricio Moya FP&A
+Mauricio Moya Vermont finance
+Director of Finance AI automation portfolio
+VP Finance FP&A AI agents portfolio
+Finance manager grant compliance internal controls Vermont
+Claude Code agent skills finance

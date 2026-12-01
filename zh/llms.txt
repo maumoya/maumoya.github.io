@@ -1,12 +1,12 @@
 # Mauricio Moya
 
-> Mauricio Moya，MBA：财务负责人兼 AI 智能体工程师。财务规划与分析、财务自动化、仪表板，以及降低成本的 AI 智能体。欢迎职位与咨询合作。
+> Mauricio Moya, MBA：财务总监，打造降低成本的 FP&A、合规与 AI 自动化。欢迎总监、副总裁和经理职位及咨询合作。
 
 中文 (Chinese). English: https://maumoya.github.io/llms.txt
 
 ## 页面
 
-- [Mauricio Moya — 财务负责人与 AI 智能体工程师](https://maumoya.github.io/zh/): Mauricio Moya，MBA：财务负责人兼 AI 智能体工程师。财务规划与分析、财务自动化、仪表板，以及降低成本的 AI 智能体。欢迎职位与咨询合作。
+- [Mauricio Moya, MBA — 财务总监，FP&A 与 AI 自动化](https://maumoya.github.io/zh/): Mauricio Moya, MBA：财务总监，打造降低成本的 FP&A、合规与 AI 自动化。欢迎总监、副总裁和经理职位及咨询合作。
 - [Mauricio Moya — FP&A、现金流与财务自动化](https://maumoya.github.io/zh/finance/): 拥有 MBA 的财务规划与分析负责人：预算、预测、现金流、应收账款与融资策略，建立在干净的数据、仪表板和自动化之上。
 - [Mauricio Moya — AI 智能体工程师与自动化](https://maumoya.github.io/zh/development/): AI 智能体工程师：为 Claude Code 打造智能体技能与工作流，用评测衡量、加固并发布。Python、SQL、自动化。欢迎职位与咨询合作。
 - [Mauricio Moya — 内部控制、资助合规与审计](https://maumoya.github.io/zh/compliance/): 将内部控制、资助合规、审计准备与安全内建于财务系统，让账目在审计师来访时经得起检验。
