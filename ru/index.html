@@ -90,7 +90,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="/media/hero/v3-m.webp" media="(max-width: 700px)" fetchpriority="high">
 <link rel="preload" as="image" href="/media/hero/v3.webp" imagesrcset="/media/hero/v3.webp 1x, /media/hero/v3-4k.webp 2x" media="(min-width: 701px)" fetchpriority="high">
-<link rel="stylesheet" href="../style.css?v=d92c5624">
+<link rel="stylesheet" href="../style.css?v=9a583ef0">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -120,6 +120,7 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
   <a href="#ct" data-for="ct"><span>Christian Trivia</span></a>
@@ -458,6 +459,27 @@
       </div>
     </section>
 
+    <section id="kiyo" class="scene project" data-scene="kiyo" aria-labelledby="kiyo-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">Инструмент для Mac · драйвер с открытым кодом</p>
+          <h3 id="kiyo-h" class="fx">Kiyo Studio for Mac</h3>
+          <p class="tag fx">Настройки вашей веб-камеры снова на Mac.</p>
+          <p class="fx">У Razer нет приложения для Mac под веб-камеру Kiyo, поэтому фокус, зум, экспозиция и баланс белого недоступны. Этот небольшой инструмент возвращает их: из командной строки или из приложения в строке меню, и сохраняет ваши настройки, чтобы загрузить их позже. Он общается с камерой напрямую и не устанавливает ни драйверов, ни расширений ядра. Работает и с другими USB-камерами.</p>
+          <dl class="stats fx">
+            <div><dt>живых проверок пройдено на настоящей Razer Kiyo</dt><dd>10/10</dd></div>
+            <div><dt>драйверов или расширений ядра установлено</dt><dd>0</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/Kiyo-Studio-MAC">Открыть репозиторий</a><a href="https://github.com/maumoya/Kiyo-Studio-MAC/releases">Релизы <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../media/kiyo-driver-demo.gif" width="720" height="456" loading="lazy" alt="Демо: терминал показывает Razer Kiyo в списке, выводит её настройки, переводит фокус на 190 и считывает 190 обратно, затем проходят 10 из 10 живых проверок.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="ghost" class="scene project" data-scene="ghost" aria-labelledby="ghost-h">
       <div class="wrap split rev">
         <div class="copy">
@@ -728,7 +750,7 @@
   <p>© 2026 Mauricio Moya · Открытый код под MIT · Без трекинга и cookie.</p>
 </footer>
 <script src="../options.js?v=939e4b13" defer></script>
-<script src="../search.js?v=49134f20" defer></script>
+<script src="../search.js?v=5b484524" defer></script>
 <script src="../app.js?v=1d4abb7a" defer></script>
 </body>
 </html>

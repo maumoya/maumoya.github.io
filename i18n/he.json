@@ -665,5 +665,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "בוסים, פאוור-אפים וניקוד גלובלי עם הגנה מפני רמאות. JavaScript רגיל ו-canvas, ללא מנוע.",
   "The original retro space shooter in one 13.6 KB HTML file.": "יורה החלל הרטרו המקורי בקובץ HTML אחד של 13.6 KB.",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "שבעת ימי הבריאה לילדים בני 5-10, מוקראים באנגלית ובספרדית, לשני שחקנים, ללא חיבור.",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "טריוויה תנ\"כית לילדים בני 5-10 על בראשית א-ב, באנגלית ובספרדית."
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "טריוויה תנ\"כית לילדים בני 5-10 על בראשית א-ב, באנגלית ובספרדית.",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "כלי ל-Mac · דרייבר בקוד פתוח",
+  "Your webcam's controls, back on the Mac.": "הבקרות של מצלמת הרשת שלך, חוזרות ל-Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "ל-Razer אין אפליקציית Mac למצלמת הרשת Kiyo, ולכן המיקוד, הזום, החשיפה ואיזון הלבן אינם בהישג יד. הכלי הקטן הזה מחזיר אותם, משורת הפקודה או מאפליקציה בשורת התפריטים, ושומר את ההגדרות שלך לטעינה מאוחרת. הוא מדבר ישירות עם המצלמה ואינו מתקין שום דרייבר או הרחבת ליבה. הוא עובד גם עם מצלמות USB אחרות.",
+  "live checks pass on a real Razer Kiyo": "בדיקות חיות עוברות על Razer Kiyo אמיתית",
+  "drivers or kernel extensions installed": "דרייברים או הרחבות ליבה הותקנו",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "הדגמה: מסוף מציג את Razer Kiyo, מראה את הבקרות שלה, מזיז את המיקוד ל-190 וקורא 190 בחזרה, ואז 10 מתוך 10 בדיקות חיות עוברות.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

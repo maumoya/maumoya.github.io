@@ -667,5 +667,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "Estroj, plifortigoj kaj tutmondaj poentaroj kun kontraŭ-trompa sistemo. Pura JavaScript kaj canvas, sen motoro.",
   "The original retro space shooter in one 13.6 KB HTML file.": "La originala retro-kosmoŝipa pafludo en unu HTML-dosiero de 13,6 KB.",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "La sep tagoj de la Kreado por infanoj 5-10-jaraj, voĉlegataj en la angla kaj hispana, por du ludantoj, senrete.",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Biblia kvizo por infanoj 5-10-jaraj pri Genezo 1-2, en la angla kaj hispana."
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Biblia kvizo por infanoj 5-10-jaraj pri Genezo 1-2, en la angla kaj hispana.",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "Mac-ilo · malfermkoda pelilo",
+  "Your webcam's controls, back on the Mac.": "La regiloj de via retkamerao, denove ĉe la Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer ne havas Mac-aplikaĵon por la retkamerao Kiyo, do ĝiaj fokuso, zomo, ekspono kaj blankekvilibro estas neatingeblaj. Ĉi tiu eta ilo redonas ilin, per la komandlinio aŭ per menubreta aplikaĵo, kaj konservas viajn agordojn por poste reŝargi ilin. Ĝi parolas rekte kun la kamerao kaj instalas nek pelilon nek kernan etendaĵon. Ĝi funkcias ankaŭ kun aliaj USB-retkameraoj.",
+  "live checks pass on a real Razer Kiyo": "vivaj kontroloj sukcesas ĉe vera Razer Kiyo",
+  "drivers or kernel extensions installed": "peliloj aŭ kernaj etendaĵoj instalitaj",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: terminalo listigas la Razer Kiyo, montras ĝiajn regilojn, movas la fokuson al 190 kaj relegas 190; poste 10 el 10 vivaj kontroloj sukcesas.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

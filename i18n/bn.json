@@ -667,5 +667,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "বস, পাওয়ার-আপ এবং অ্যান্টি-চিটসহ গ্লোবাল স্কোর। সাধারণ JavaScript ও ক্যানভাস, কোনো ইঞ্জিন নেই।",
   "The original retro space shooter in one 13.6 KB HTML file.": "আসল রেট্রো স্পেস শুটার, একটি ১৩.৬ KB HTML ফাইলে।",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "৫-১০ বছর বয়সী শিশুদের জন্য সৃষ্টির সাত দিন, ইংরেজি ও স্প্যানিশে পড়ে শোনানো, দুজন খেলোয়াড়ের জন্য, অফলাইনে।",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "৫-১০ বছর বয়সী শিশুদের জন্য আদিপুস্তক ১-২ নিয়ে বাইবেল ট্রিভিয়া, ইংরেজি ও স্প্যানিশে।"
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "৫-১০ বছর বয়সী শিশুদের জন্য আদিপুস্তক ১-২ নিয়ে বাইবেল ট্রিভিয়া, ইংরেজি ও স্প্যানিশে।",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "Mac টুল · ওপেন সোর্স ড্রাইভার",
+  "Your webcam's controls, back on the Mac.": "আপনার ওয়েবক্যামের নিয়ন্ত্রণ, আবার Mac-এ।",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Kiyo ওয়েবক্যামের জন্য Razer-এর কোনো Mac অ্যাপ নেই, তাই এর ফোকাস, জুম, এক্সপোজার ও হোয়াইট ব্যালান্স নাগালের বাইরে থাকে। এই ছোট টুলটি সেগুলো ফিরিয়ে দেয়, কমান্ড লাইন বা মেনু-বার অ্যাপ থেকে, এবং আপনার সেটিংস সংরক্ষণ করে যাতে পরে আবার লোড করা যায়। এটি সরাসরি ক্যামেরার সঙ্গে কথা বলে এবং কোনো ড্রাইভার বা কার্নেল এক্সটেনশন ইনস্টল করে না। এটি অন্য USB ওয়েবক্যামেও কাজ করে।",
+  "live checks pass on a real Razer Kiyo": "লাইভ পরীক্ষা আসল Razer Kiyo-তে পাস",
+  "drivers or kernel extensions installed": "ড্রাইভার বা কার্নেল এক্সটেনশন ইনস্টল হয়েছে",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "ডেমো: একটি টার্মিনাল Razer Kiyo তালিকায় দেখায়, এর নিয়ন্ত্রণগুলো দেখায়, ফোকাস 190-এ সরায় এবং 190 পড়ে, তারপর 10টির মধ্যে 10টি লাইভ পরীক্ষা পাস করে।",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

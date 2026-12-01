@@ -667,5 +667,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "ボス、パワーアップ、チート対策付きのグローバルスコア。素のJavaScriptとcanvas、エンジンなし。",
   "The original retro space shooter in one 13.6 KB HTML file.": "オリジナルのレトロ宇宙シューティングを13.6 KBのHTMLファイル1つで。",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "5〜10歳向けの天地創造の7日間を、英語とスペイン語で読み上げ。2人プレイ、オフライン。",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "5〜10歳向けの創世記1〜2章の聖書クイズ。英語とスペイン語対応。"
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "5〜10歳向けの創世記1〜2章の聖書クイズ。英語とスペイン語対応。",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "Mac ツール · オープンソースのドライバー",
+  "Your webcam's controls, back on the Mac.": "ウェブカメラの操作を、Mac に取り戻す。",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer は Kiyo ウェブカメラ用の Mac アプリを提供していないため、フォーカス、ズーム、露出、ホワイトバランスを調整できません。この小さなツールは、コマンドラインまたはメニューバーアプリからそれらを取り戻し、設定を保存して後で読み込めます。カメラと直接やり取りし、ドライバーもカーネル拡張もインストールしません。ほかの USB ウェブカメラでも動作します。",
+  "live checks pass on a real Razer Kiyo": "件の実機チェックが本物の Razer Kiyo で合格",
+  "drivers or kernel extensions installed": "個のドライバーやカーネル拡張をインストール",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "デモ:ターミナルが Razer Kiyo を一覧表示し、操作項目を示し、フォーカスを 190 に動かして 190 を読み戻し、その後 10 件中 10 件の実機チェックが合格します。",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

@@ -667,5 +667,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "Jefes, potenciadores y puntajes globales con anti-trampas. JavaScript puro y canvas, sin motor.",
   "The original retro space shooter in one 13.6 KB HTML file.": "El shooter espacial retro original en un solo archivo HTML de 13.6 KB.",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "Los siete días de la Creación para niños de 5 a 10 años, narrados en inglés y español, para dos jugadores, sin conexión.",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Trivia bíblica para niños de 5 a 10 años sobre Génesis 1-2, en inglés y español."
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Trivia bíblica para niños de 5 a 10 años sobre Génesis 1-2, en inglés y español.",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "Herramienta para Mac · driver de código abierto",
+  "Your webcam's controls, back on the Mac.": "Los controles de tu webcam, de vuelta en la Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer no tiene una app para Mac para la webcam Kiyo, así que el enfoque, el zoom, la exposición y el balance de blancos quedan fuera de alcance. Esta pequeña herramienta los devuelve, desde la línea de comandos o una app en la barra de menús, y guarda tus ajustes para cargarlos después. Habla directamente con la cámara y no instala ningún driver ni extensión del kernel. También funciona con otras webcams USB.",
+  "live checks pass on a real Razer Kiyo": "pruebas en vivo aprobadas en una Razer Kiyo real",
+  "drivers or kernel extensions installed": "drivers o extensiones del kernel instalados",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: una terminal lista la Razer Kiyo, muestra sus controles, mueve el enfoque a 190 y lee 190 de vuelta; luego pasan 10 de 10 pruebas en vivo.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

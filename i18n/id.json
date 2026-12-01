@@ -667,5 +667,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "Bos, power-up, dan skor global dengan anti-curang. JavaScript dan canvas biasa, tanpa engine.",
   "The original retro space shooter in one 13.6 KB HTML file.": "Game tembak-menembak luar angkasa retro orisinal dalam satu file HTML 13,6 KB.",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "Tujuh hari Penciptaan untuk anak usia 5-10 tahun, dibacakan dalam bahasa Inggris dan Spanyol, untuk dua pemain, offline.",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Kuis Alkitab untuk anak usia 5-10 tahun tentang Kejadian 1-2, dalam bahasa Inggris dan Spanyol."
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Kuis Alkitab untuk anak usia 5-10 tahun tentang Kejadian 1-2, dalam bahasa Inggris dan Spanyol.",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "Alat Mac · driver sumber terbuka",
+  "Your webcam's controls, back on the Mac.": "Kontrol webcam Anda, kembali di Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer tidak punya aplikasi Mac untuk webcam Kiyo, sehingga fokus, zoom, eksposur, dan white balance tidak terjangkau. Alat kecil ini mengembalikannya, lewat baris perintah atau aplikasi bilah menu, dan menyimpan pengaturan Anda untuk dimuat lagi nanti. Alat ini berbicara langsung dengan kamera dan tidak memasang driver atau ekstensi kernel apa pun. Alat ini juga bekerja pada webcam USB lain.",
+  "live checks pass on a real Razer Kiyo": "pemeriksaan langsung lulus pada Razer Kiyo asli",
+  "drivers or kernel extensions installed": "driver atau ekstensi kernel terpasang",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: terminal menampilkan Razer Kiyo dalam daftar, menunjukkan kontrolnya, memindahkan fokus ke 190 dan membaca kembali 190, lalu 10 dari 10 pemeriksaan langsung lulus.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

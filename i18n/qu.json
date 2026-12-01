@@ -667,5 +667,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "Jefekuna, power-up kuna hinaspa anti-cheat nisqawan tukuy pacha puntajekuna. Chaqrusqa mana JavaScript hinaspa canvas, mana motor.",
   "The original retro space shooter in one 13.6 KB HTML file.": "Ñawpaq retro espacio shooter huk 13,6 KB HTML archivopi.",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "Kamaypa qanchis p'unchawnin 5-10 watayuq wawakunapaq, inglés hinaspa español simipi liyisqa, iskay pukllaqpaq, mana internetniyuq.",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "5-10 watayuq wawakunapaq Biblia trivia Génesis 1-2 nisqamanta, inglés hinaspa español simipi."
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "5-10 watayuq wawakunapaq Biblia trivia Génesis 1-2 nisqamanta, inglés hinaspa español simipi.",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "Mac llamk'ana · kichasqa driver",
+  "Your webcam's controls, back on the Mac.": "Webcamniykipa kamachinankuna, Macman kutimun.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer mana Mac appta Kiyo webcampaq kanchu, chayrayku enfoque, zoom, k'anchay hinallataq yuraq kuskachay mana hap'iy atikunchu. Kay huch'uy llamk'ana kutichipun, kamachiy siq'imanta utaq menú barra appmanta, hinaspa allichasqaykikunata waqaychan qhipaman kutichinapaq. Camarawan chiqanta riman, manataq ima drivertapas nitaq kernel mast'ariytapas churanchu. Huk USB webcamkunawanpas llamk'allantaq.",
+  "live checks pass on a real Razer Kiyo": "kawsaq chiqaqchaykuna chiqap Razer Kiyopi atipasqa",
+  "drivers or kernel extensions installed": "driverkuna utaq kernel mast'ariykuna churasqa",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: terminal Razer Kiyota sutinchan, kamachinankunata rikuchin, enfoqueta 190man apan hinaspa 190ta ñawinchan; chaymanta 10 chiqaqchaykunamanta 10 atipan.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

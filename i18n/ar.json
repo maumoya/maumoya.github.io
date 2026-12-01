@@ -667,5 +667,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "زعماء ومعززات ونتائج عالمية مع مكافحة الغش. JavaScript خالص وcanvas، بلا محرك.",
   "The original retro space shooter in one 13.6 KB HTML file.": "لعبة الفضاء الريترو الأصلية في ملف HTML واحد بحجم 13.6 KB.",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "أيام الخلق السبعة للأطفال من 5 إلى 10 سنوات، بقراءة صوتية بالإنجليزية والإسبانية، للاعبين اثنين، دون اتصال.",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "مسابقة ثقافية في الكتاب المقدس للأطفال من 5 إلى 10 سنوات عن التكوين 1-2، بالإنجليزية والإسبانية."
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "مسابقة ثقافية في الكتاب المقدس للأطفال من 5 إلى 10 سنوات عن التكوين 1-2، بالإنجليزية والإسبانية.",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "أداة لنظام Mac · تعريف مفتوح المصدر",
+  "Your webcam's controls, back on the Mac.": "عناصر التحكم في كاميرتك، تعود إلى Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "لا تقدّم Razer تطبيقًا لنظام Mac لكاميرا Kiyo، لذلك يبقى التركيز والتقريب والتعريض وتوازن اللون الأبيض خارج المتناول. هذه الأداة الصغيرة تعيدها إليك، من سطر الأوامر أو من تطبيق في شريط القوائم، وتحفظ إعداداتك لتحميلها لاحقًا. تتحدث مع الكاميرا مباشرة ولا تثبّت أي تعريف أو امتداد للنواة. وتعمل مع كاميرات USB أخرى أيضًا.",
+  "live checks pass on a real Razer Kiyo": "فحوصات حية ناجحة على Razer Kiyo حقيقية",
+  "drivers or kernel extensions installed": "تعريفات أو امتدادات نواة مثبّتة",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "عرض توضيحي: الطرفية تسرد Razer Kiyo وتعرض عناصر التحكم، ثم تنقل التركيز إلى 190 وتقرأ 190، وبعدها تنجح 10 من 10 فحوصات حية.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

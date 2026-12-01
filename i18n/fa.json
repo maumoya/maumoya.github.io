@@ -667,5 +667,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "غول‌های مرحله، تقویت‌کننده‌ها و امتیازهای جهانی با ضدتقلب. JavaScript ساده و canvas، بدون موتور بازی.",
   "The original retro space shooter in one 13.6 KB HTML file.": "بازی تیراندازی فضایی رترو، نسخه اصلی، در یک فایل HTML به حجم 13.6 KB.",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "هفت روز آفرینش برای کودکان ۵ تا ۱۰ سال، با خوانش بلند به انگلیسی و اسپانیایی، دو نفره و آفلاین.",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "مسابقه کتاب مقدس برای کودکان ۵ تا ۱۰ سال درباره پیدایش ۱-۲، به انگلیسی و اسپانیایی."
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "مسابقه کتاب مقدس برای کودکان ۵ تا ۱۰ سال درباره پیدایش ۱-۲، به انگلیسی و اسپانیایی.",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "ابزار Mac · درایور متن‌باز",
+  "Your webcam's controls, back on the Mac.": "کنترل‌های وب‌کم شما، دوباره روی Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer برای وب‌کم Kiyo برنامهٔ Mac ندارد، پس فوکوس، زوم، نوردهی و تراز سفیدی آن در دسترس نیست. این ابزار کوچک آن‌ها را برمی‌گرداند، از خط فرمان یا از برنامه‌ای در نوار منو، و تنظیمات شما را ذخیره می‌کند تا بعداً دوباره بارگذاری شود. مستقیم با دوربین حرف می‌زند و هیچ درایور یا افزونهٔ هسته‌ای نصب نمی‌کند. با وب‌کم‌های USB دیگر هم کار می‌کند.",
+  "live checks pass on a real Razer Kiyo": "بررسی زنده روی Razer Kiyo واقعی قبول شد",
+  "drivers or kernel extensions installed": "درایور یا افزونهٔ هسته نصب شد",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "نمایش: ترمینال Razer Kiyo را فهرست می‌کند، کنترل‌هایش را نشان می‌دهد، فوکوس را به 190 می‌برد و 190 را بازمی‌خواند، سپس 10 از 10 بررسی زنده قبول می‌شود.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }

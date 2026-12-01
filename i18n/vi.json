@@ -667,5 +667,13 @@
   "Bosses, power-ups and global scores with anti-cheat. Plain JavaScript and canvas, no engine.": "Trùm cuối, vật phẩm tăng sức mạnh và điểm số toàn cầu có chống gian lận. JavaScript thuần và canvas, không dùng engine.",
   "The original retro space shooter in one 13.6 KB HTML file.": "Game bắn tàu vũ trụ retro nguyên bản trong một tệp HTML 13.6 KB.",
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "Bảy ngày Sáng Thế dành cho trẻ 5-10 tuổi, đọc to bằng tiếng Anh và tiếng Tây Ban Nha, cho hai người chơi, ngoại tuyến.",
-  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Đố vui Kinh Thánh cho trẻ 5-10 tuổi về Sáng Thế Ký 1-2, bằng tiếng Anh và tiếng Tây Ban Nha."
+  "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Đố vui Kinh Thánh cho trẻ 5-10 tuổi về Sáng Thế Ký 1-2, bằng tiếng Anh và tiếng Tây Ban Nha.",
+  "Kiyo Studio": "Kiyo Studio",
+  "Mac tool · open source driver": "Công cụ cho Mac · trình điều khiển mã nguồn mở",
+  "Your webcam's controls, back on the Mac.": "Các điều khiển webcam của bạn, trở lại trên Mac.",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer không có ứng dụng Mac cho webcam Kiyo, nên lấy nét, thu phóng, phơi sáng và cân bằng trắng đều nằm ngoài tầm với. Công cụ nhỏ này trả chúng lại, qua dòng lệnh hoặc một ứng dụng trên thanh menu, và lưu cài đặt của bạn để nạp lại sau. Nó giao tiếp trực tiếp với camera và không cài trình điều khiển hay phần mở rộng kernel nào. Nó cũng chạy với các webcam USB khác.",
+  "live checks pass on a real Razer Kiyo": "lượt kiểm tra trực tiếp đạt trên Razer Kiyo thật",
+  "drivers or kernel extensions installed": "trình điều khiển hoặc phần mở rộng kernel được cài",
+  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: terminal liệt kê Razer Kiyo, hiển thị các điều khiển, chuyển lấy nét tới 190 và đọc lại 190, sau đó 10 trên 10 lượt kiểm tra trực tiếp đạt.",
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
 }
