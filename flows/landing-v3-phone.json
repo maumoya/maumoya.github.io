@@ -1,0 +1,5 @@
+{"name":"landing-v3-phone","url":"/v3/","viewport":{"width":390,"height":800,"mobile":true},"steps":[
+{"do":"expect","expect":"visible","target":{"selector":".bar"},"claim":"sticky top bar on phone"}],
+"claims":[{"expect":"text","value":"Mauricio Moya","within":"aside","claim":"name shows on phone"},
+{"expect":"hidden","target":{"selector":".spy"},"claim":"desktop menu hidden on phone"},
+{"expect":"no_console_errors"}]}
