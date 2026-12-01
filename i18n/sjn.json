@@ -653,7 +653,6 @@
   "Finds which videos beat their own creator's normal, then tests title and hook rules across creators. Offline, no tracking.": "Hortha i vîd ar i vain o i certhor nín, a cetha i theinas i ethiri a hook. Ú ned, ú tíriad.",
   "Private until launch. No source code is published.": "Ned beth nu i dôl. Ú dolen i ruin.",
   "Razer Kiyo driver for Mac.": "Razer Kiyo driver an Mac.",
-  "Focus, exposure, white balance and zoom on a Mac. A system extension, no kernel extension, no admin. 10 of 10 live checks pass.": "Gonoded, nîn, amloth a zoom ned Mac. Er system extension, ú kernel extension, ú admin. 10 o 10 cethiad nîn tîr.",
   "Turns GitHub repos into a live portfolio page on GitHub Pages, with SEO, 10 languages, themes and search.": "Garo i GitHub repo ve lais i certh nâ ned GitHub Pages, ah SEO, 10 lamath, theinas a cened.",
   "A Chrome extension with 0 network calls: self-destructing LinkedIn messages.": "Er Chrome extension ah 0 network tôl: peth LinkedIn i ne dadol.",
   "Freed 21% of a real Mac mini disk (103.8 GB). It measures first, and you approve every delete.": "Ethennin 21% o Mac mini dist (103.8 GB). Nyth nuith, a alle i daf ilya cethad.",
@@ -671,9 +670,11 @@
   "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "Tamma an Mac · driver edrannen",
   "Your webcam's controls, back on the Mac.": "Tûr en-hen lîn, dan na Mac.",
-  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer ú-gâr app an Mac an i hen Kiyo; i dîr, i zoom, i galad a i nimp ú-genir. I damma dithen hen dan-anna hain, o thîr e-beth egor o app mi i-venu, a heria i thelu lîn an adui. Pêd na i hen bo vâd a ú-bana driver. Tôg hin USB edwen eithro.",
   "live checks pass on a real Razer Kiyo": "cened cuin trevedir bo Razer Kiyo thenin",
-  "drivers or kernel extensions installed": "driver panen",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "Demo: terminal têa Razer Kiyo, tana i dûr dîn, rada i dîr na 190 a henna 190 dan; ab 10 o 10 cened cuin trevedir.",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer ú-gâr app an Mac an i hen Kiyo; i dîr, i zoom, i galad a i nimp ú-genir. I damma hen dan-anna hain, o thîr e-beth egor o app mi i-venu, a nuta i dîr ú-thîn a ú-thôl, a heria i thelu lîn. Eithro anglenna Mac camera, Kiyo Pro, ar Zoom, Teams, Meet a FaceTime gar nad ae-ledir: system extension ar macOS bêd ach an alu, ú-vâth kernel extension. Anna effects ned i thúl, e-pân i privacy a i rann apps pennen, a tôg hin USB edwen eithro.",
+  "frames stay straight in a 120-second check": "i frames dortha nuin ned i 120 thîr hîr",
+  "kernel extensions installed": "kernel extension panen",
+  "Focus, exposure, white balance and zoom on a Mac, plus a Kiyo Pro camera for Zoom and Teams. A system extension, no kernel extension. 10 of 10 live checks pass.": "Gonoded, nîn, amloth a zoom ned Mac, a camera Kiyo Pro an Zoom a Teams. Er system extension, ú kernel extension. 10 o 10 cethiad nîn tîr.",
+  "Demo: the Razer Kiyo picture starts soft and crooked, kiyoctl straight sets the focus to 197 until every part of the frame reads even, then a live hold check keeps every frame straight.": "Demo: i hîr an Razer Kiyo dôl nîn a gwaew, kiyoctl straight rada i dîr na 197 ned i bân i frame cened bo, ab ner hold cuin tôg pân frame dhôr."
 }

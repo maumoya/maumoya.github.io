@@ -24,14 +24,16 @@
     s.querySelectorAll('.fx').forEach(function (el, i) { el.style.setProperty('--i', i); });
   });
 
-  // Reveal each scene once when a fifth of it is on screen.
+  // Reveal each scene once when a fifth of it, or a fifth of the screen, shows it
+  // (a scene taller than five screens never reaches a fifth of itself on a phone).
   var revealer = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
+      if (e.intersectionRatio < 0.2 && e.intersectionRect.height < innerHeight * 0.2) return;
       e.target.classList.add('in');
       revealer.unobserve(e.target);
     });
-  }, { threshold: 0.2 });
+  }, { threshold: [0, 0.02, 0.05, 0.1, 0.2] });
 
   // The scene crossing the middle line sets the theme and the rail position.
   var theme = new IntersectionObserver(function (entries) {
@@ -202,7 +204,7 @@ document.addEventListener('click', (e) => {
     set(card, false);
     card.classList.add('shut');
   });
-  function unshut(e) { var c = e.target.closest && e.target.closest('.rcard'); if (c && !c.contains(e.relatedTarget)) c.classList.remove('shut'); }
+  function unshut(e) { var c = e.target.closest && e.target.closest('.rcard'); if (c && e.relatedTarget && !c.contains(e.relatedTarget)) c.classList.remove('shut'); } // only when focus or the pointer really moves elsewhere
   document.addEventListener('pointerout', unshut);
   document.addEventListener('focusout', unshut);
 })();

@@ -653,7 +653,6 @@
   "Finds which videos beat their own creator's normal, then tests title and hook rules across creators. Offline, no tracking.": "پیدا می‌کند کدام ویدیوها از حد معمول خود سازنده‌شان بهتر عمل می‌کنند، سپس قواعد عنوان و hook را میان چند سازنده آزمایش می‌کند. آفلاین، بدون ردیابی.",
   "Private until launch. No source code is published.": "تا زمان عرضه خصوصی است. هیچ کد منبعی منتشر نمی‌شود.",
   "Razer Kiyo driver for Mac.": "درایور Razer Kiyo برای Mac.",
-  "Focus, exposure, white balance and zoom on a Mac. A system extension, no kernel extension, no admin. 10 of 10 live checks pass.": "فوکوس، نوردهی، تعادل رنگ سفید و زوم در Mac. یک system extension، بدون kernel extension و بدون نیاز به دسترسی admin. ۱۰ از ۱۰ بررسی زنده قبول شد.",
   "Turns GitHub repos into a live portfolio page on GitHub Pages, with SEO, 10 languages, themes and search.": "مخازن GitHub را به یک صفحه نمونه‌کار زنده روی GitHub Pages تبدیل می‌کند، با SEO، ۱۰ زبان، پوسته‌ها و جست‌وجو.",
   "A Chrome extension with 0 network calls: self-destructing LinkedIn messages.": "یک افزونه Chrome با ۰ فراخوانی شبکه: پیام‌های LinkedIn خودتخریب‌شونده.",
   "Freed 21% of a real Mac mini disk (103.8 GB). It measures first, and you approve every delete.": "۲۱٪ از دیسک یک Mac mini واقعی (103.8 GB) را آزاد کرد. اول اندازه می‌گیرد و هر حذف را شما تأیید می‌کنید.",
@@ -671,9 +670,11 @@
   "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "ابزار Mac · درایور متن‌باز",
   "Your webcam's controls, back on the Mac.": "کنترل‌های وب‌کم شما، دوباره روی Mac.",
-  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer برای وب‌کم Kiyo برنامهٔ Mac ندارد، پس فوکوس، زوم، نوردهی و تراز سفیدی آن در دسترس نیست. این ابزار کوچک آن‌ها را برمی‌گرداند، از خط فرمان یا از برنامه‌ای در نوار منو، و تنظیمات شما را ذخیره می‌کند تا بعداً دوباره بارگذاری شود. مستقیم با دوربین حرف می‌زند و هیچ درایور یا افزونهٔ هسته‌ای نصب نمی‌کند. با وب‌کم‌های USB دیگر هم کار می‌کند.",
   "live checks pass on a real Razer Kiyo": "بررسی زنده روی Razer Kiyo واقعی قبول شد",
-  "drivers or kernel extensions installed": "درایور یا افزونهٔ هسته نصب شد",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "نمایش: ترمینال Razer Kiyo را فهرست می‌کند، کنترل‌هایش را نشان می‌دهد، فوکوس را به 190 می‌برد و 190 را بازمی‌خواند، سپس 10 از 10 بررسی زنده قبول می‌شود.",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer برای وب‌کم Kiyo برنامهٔ Mac ندارد، پس فوکوس، زوم، نوردهی و تراز سفیدی آن در دسترس نیست. این ابزار آن‌ها را برمی‌گرداند، از خط فرمان یا از برنامه‌ای در نوار منو، فوکوس تار و کج را درست می‌کند و تنظیمات شما را ذخیره می‌کند. اکنون یک دوربین واقعی Mac به نام Kiyo Pro هم ارائه می‌دهد که Zoom، Teams، Meet و FaceTime می‌توانند انتخابش کنند: یک system extension که macOS از شما می‌خواهد اجازه‌اش را بدهید، نه هرگز افزونهٔ هسته. این ابزار جلوه‌های روی دستگاه، یک کلید قطع حریم خصوصی و فهرست برنامه‌های مجاز را اضافه می‌کند و با وب‌کم‌های USB دیگر هم کار می‌کند.",
+  "frames stay straight in a 120-second check": "فریم‌ها در یک بررسی ۱۲۰ ثانیه‌ای صاف می‌مانند",
+  "kernel extensions installed": "افزونهٔ هسته نصب شد",
+  "Focus, exposure, white balance and zoom on a Mac, plus a Kiyo Pro camera for Zoom and Teams. A system extension, no kernel extension. 10 of 10 live checks pass.": "فوکوس، نوردهی، تعادل رنگ سفید و زوم در Mac، به‌علاوهٔ دوربین Kiyo Pro برای Zoom و Teams. یک system extension، بدون kernel extension. ۱۰ از ۱۰ بررسی زنده قبول شد.",
+  "Demo: the Razer Kiyo picture starts soft and crooked, kiyoctl straight sets the focus to 197 until every part of the frame reads even, then a live hold check keeps every frame straight.": "نمایش: تصویر Razer Kiyo در ابتدا تار و کج است، kiyoctl straight فوکوس را روی 197 تنظیم می‌کند تا همهٔ بخش‌های کادر یکنواخت دیده شود، سپس یک بررسی زندهٔ پایداری هر فریم را صاف نگه می‌دارد."
 }

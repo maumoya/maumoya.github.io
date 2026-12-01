@@ -653,7 +653,6 @@
   "Finds which videos beat their own creator's normal, then tests title and hook rules across creators. Offline, no tracking.": "自分のクリエイターの通常値を上回った動画を見つけ、クリエイター横断でタイトルとフックのルールを検証します。オフライン、トラッキングなし。",
   "Private until launch. No source code is published.": "ローンチまで非公開。ソースコードは公開されていません。",
   "Razer Kiyo driver for Mac.": "Mac用Razer Kiyoドライバー。",
-  "Focus, exposure, white balance and zoom on a Mac. A system extension, no kernel extension, no admin. 10 of 10 live checks pass.": "Macでフォーカス、露出、ホワイトバランス、ズームを調整。システム拡張で、カーネル拡張も管理者権限も不要。ライブチェック10件中10件合格。",
   "Turns GitHub repos into a live portfolio page on GitHub Pages, with SEO, 10 languages, themes and search.": "GitHubリポジトリを、SEO、10言語、テーマ、検索付きのライブポートフォリオページとしてGitHub Pagesに公開します。",
   "A Chrome extension with 0 network calls: self-destructing LinkedIn messages.": "ネットワーク呼び出し0回のChrome拡張機能:自己消滅するLinkedInメッセージ。",
   "Freed 21% of a real Mac mini disk (103.8 GB). It measures first, and you approve every delete.": "実際のMac miniのディスクの21%(103.8 GB)を解放。まず測定し、削除はすべて承認制です。",
@@ -671,9 +670,11 @@
   "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "Mac ツール · オープンソースのドライバー",
   "Your webcam's controls, back on the Mac.": "ウェブカメラの操作を、Mac に取り戻す。",
-  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer は Kiyo ウェブカメラ用の Mac アプリを提供していないため、フォーカス、ズーム、露出、ホワイトバランスを調整できません。この小さなツールは、コマンドラインまたはメニューバーアプリからそれらを取り戻し、設定を保存して後で読み込めます。カメラと直接やり取りし、ドライバーもカーネル拡張もインストールしません。ほかの USB ウェブカメラでも動作します。",
   "live checks pass on a real Razer Kiyo": "件の実機チェックが本物の Razer Kiyo で合格",
-  "drivers or kernel extensions installed": "個のドライバーやカーネル拡張をインストール",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "デモ:ターミナルが Razer Kiyo を一覧表示し、操作項目を示し、フォーカスを 190 に動かして 190 を読み戻し、その後 10 件中 10 件の実機チェックが合格します。",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer は Kiyo ウェブカメラ用の Mac アプリを提供していないため、フォーカス、ズーム、露出、ホワイトバランスを調整できません。このツールは、コマンドラインまたはメニューバーアプリからそれらを取り戻し、ぼやけて傾いたフォーカスを修正し、設定を保存します。さらに本物の Mac カメラ Kiyo Pro を提供し、Zoom、Teams、Meet、FaceTime から選べます。macOS が許可を求めるシステム拡張であり、カーネル拡張ではありません。デバイス上のエフェクト、プライバシー用の緊急停止スイッチ、アプリの許可リストも加わり、ほかの USB ウェブカメラでも動作します。",
+  "frames stay straight in a 120-second check": "120 秒のチェックでもフレームがまっすぐに保たれる",
+  "kernel extensions installed": "個のカーネル拡張をインストール",
+  "Focus, exposure, white balance and zoom on a Mac, plus a Kiyo Pro camera for Zoom and Teams. A system extension, no kernel extension. 10 of 10 live checks pass.": "Mac でフォーカス、露出、ホワイトバランス、ズームを調整でき、Zoom と Teams 向けの Kiyo Pro カメラも使えます。システム拡張で、カーネル拡張は不要。ライブチェック10件中10件合格。",
+  "Demo: the Razer Kiyo picture starts soft and crooked, kiyoctl straight sets the focus to 197 until every part of the frame reads even, then a live hold check keeps every frame straight.": "デモ:Razer Kiyo の映像は最初ぼやけて傾いていますが、kiyoctl straight がフォーカスを 197 に設定し、フレームのどの部分も均一に見えるまで調整します。その後、ライブの保持チェックですべてのフレームがまっすぐに保たれます。"
 }

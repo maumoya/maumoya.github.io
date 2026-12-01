@@ -653,7 +653,6 @@
   "Finds which videos beat their own creator's normal, then tests title and hook rules across creators. Offline, no tracking.": "पता लगाता है कि कौन से वीडियो अपने क्रिएटर के सामान्य से बेहतर रहे, फिर क्रिएटर्स के बीच टाइटल और हुक के नियम परखता है। ऑफ़लाइन, कोई ट्रैकिंग नहीं।",
   "Private until launch. No source code is published.": "लॉन्च तक निजी। कोई सोर्स कोड प्रकाशित नहीं।",
   "Razer Kiyo driver for Mac.": "Mac के लिए Razer Kiyo ड्राइवर।",
-  "Focus, exposure, white balance and zoom on a Mac. A system extension, no kernel extension, no admin. 10 of 10 live checks pass.": "Mac पर फ़ोकस, एक्सपोज़र, व्हाइट बैलेंस और ज़ूम। एक सिस्टम एक्सटेंशन, कर्नेल एक्सटेंशन नहीं, एडमिन नहीं। 10 में से 10 लाइव जाँचें पास।",
   "Turns GitHub repos into a live portfolio page on GitHub Pages, with SEO, 10 languages, themes and search.": "GitHub रेपो को GitHub Pages पर लाइव पोर्टफ़ोलियो पेज में बदलता है, SEO, 10 भाषाओं, थीम और सर्च के साथ।",
   "A Chrome extension with 0 network calls: self-destructing LinkedIn messages.": "0 नेटवर्क कॉल वाला Chrome एक्सटेंशन: खुद नष्ट होने वाले LinkedIn संदेश।",
   "Freed 21% of a real Mac mini disk (103.8 GB). It measures first, and you approve every delete.": "असली Mac mini की 21% डिस्क (103.8 GB) खाली की। यह पहले मापता है, और हर डिलीट आप मंज़ूर करते हैं।",
@@ -671,9 +670,11 @@
   "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "Mac टूल · ओपन सोर्स ड्राइवर",
   "Your webcam's controls, back on the Mac.": "आपके वेबकैम के कंट्रोल, वापस Mac पर।",
-  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer के पास Kiyo वेबकैम के लिए कोई Mac ऐप नहीं है, इसलिए उसका फ़ोकस, ज़ूम, एक्सपोज़र और व्हाइट बैलेंस पहुँच से बाहर हैं। यह छोटा टूल उन्हें वापस देता है, कमांड लाइन से या मेनू-बार ऐप से, और आपकी सेटिंग्स सहेजता है ताकि बाद में फिर लोड हो सकें। यह कैमरे से सीधे बात करता है और कोई ड्राइवर या कर्नेल एक्सटेंशन इंस्टॉल नहीं करता। यह दूसरे USB वेबकैम पर भी चलता है।",
   "live checks pass on a real Razer Kiyo": "लाइव जाँचें असली Razer Kiyo पर पास",
-  "drivers or kernel extensions installed": "ड्राइवर या कर्नेल एक्सटेंशन इंस्टॉल हुए",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "डेमो: टर्मिनल Razer Kiyo को सूचीबद्ध करता है, उसके कंट्रोल दिखाता है, फ़ोकस को 190 पर ले जाता है और 190 वापस पढ़ता है, फिर 10 में से 10 लाइव जाँचें पास होती हैं।",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer के पास Kiyo वेबकैम के लिए कोई Mac ऐप नहीं है, इसलिए उसका फ़ोकस, ज़ूम, एक्सपोज़र और व्हाइट बैलेंस पहुँच से बाहर हैं। यह टूल उन्हें वापस देता है, कमांड लाइन से या मेनू-बार ऐप से, धुंधले और टेढ़े फ़ोकस को ठीक करता है और आपकी सेटिंग्स सहेजता है। अब यह एक असली Mac कैमरा, Kiyo Pro, भी देता है, जिसे Zoom, Teams, Meet और FaceTime चुन सकते हैं: एक सिस्टम एक्सटेंशन जिसे macOS आपसे अनुमति देने को कहता है, कभी कर्नेल एक्सटेंशन नहीं। यह डिवाइस पर चलने वाले इफ़ेक्ट, एक प्राइवेसी किल स्विच और ऐप की अनुमति-सूची जोड़ता है, और दूसरे USB वेबकैम पर भी चलता है।",
+  "frames stay straight in a 120-second check": "120 सेकंड की जाँच में फ़्रेम सीधे रहते हैं",
+  "kernel extensions installed": "कर्नेल एक्सटेंशन इंस्टॉल हुए",
+  "Focus, exposure, white balance and zoom on a Mac, plus a Kiyo Pro camera for Zoom and Teams. A system extension, no kernel extension. 10 of 10 live checks pass.": "Mac पर फ़ोकस, एक्सपोज़र, व्हाइट बैलेंस और ज़ूम, साथ में Zoom और Teams के लिए एक Kiyo Pro कैमरा। एक सिस्टम एक्सटेंशन, कर्नेल एक्सटेंशन नहीं। 10 में से 10 लाइव जाँचें पास।",
+  "Demo: the Razer Kiyo picture starts soft and crooked, kiyoctl straight sets the focus to 197 until every part of the frame reads even, then a live hold check keeps every frame straight.": "डेमो: Razer Kiyo की तस्वीर शुरू में धुंधली और टेढ़ी होती है, kiyoctl straight फ़ोकस को 197 पर सेट करता है जब तक फ़्रेम का हर हिस्सा एक-सा न दिखे, फिर एक लाइव होल्ड जाँच हर फ़्रेम को सीधा रखती है।"
 }

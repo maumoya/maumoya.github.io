@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=9a583ef0">
+<link rel="stylesheet" href="../../style.css?v=90e2e4ab">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -372,16 +372,17 @@
           <p class="eyebrow fx">Mac টুল · ওপেন সোর্স ড্রাইভার</p>
           <h3 id="kiyo-h" class="fx">Kiyo Studio for Mac</h3>
           <p class="tag fx">আপনার ওয়েবক্যামের নিয়ন্ত্রণ, আবার Mac-এ।</p>
-          <p class="fx">Kiyo ওয়েবক্যামের জন্য Razer-এর কোনো Mac অ্যাপ নেই, তাই এর ফোকাস, জুম, এক্সপোজার ও হোয়াইট ব্যালান্স নাগালের বাইরে থাকে। এই ছোট টুলটি সেগুলো ফিরিয়ে দেয়, কমান্ড লাইন বা মেনু-বার অ্যাপ থেকে, এবং আপনার সেটিংস সংরক্ষণ করে যাতে পরে আবার লোড করা যায়। এটি সরাসরি ক্যামেরার সঙ্গে কথা বলে এবং কোনো ড্রাইভার বা কার্নেল এক্সটেনশন ইনস্টল করে না। এটি অন্য USB ওয়েবক্যামেও কাজ করে।</p>
+          <p class="fx">Kiyo ওয়েবক্যামের জন্য Razer-এর কোনো Mac অ্যাপ নেই, তাই এর ফোকাস, জুম, এক্সপোজার ও হোয়াইট ব্যালান্স নাগালের বাইরে থাকে। এই টুলটি সেগুলো ফিরিয়ে দেয়, কমান্ড লাইন বা মেনু-বার অ্যাপ থেকে, ঝাপসা ও বাঁকা ফোকাস ঠিক করে এবং আপনার সেটিংস সংরক্ষণ করে। এখন এটি একটি সত্যিকারের Mac ক্যামেরা, Kiyo Pro, দেয়, যা Zoom, Teams, Meet ও FaceTime বেছে নিতে পারে: এটি একটি সিস্টেম এক্সটেনশন যা macOS আপনাকে অনুমতি দিতে বলে, কখনোই কার্নেল এক্সটেনশন নয়। এটি ডিভাইসেই ইফেক্ট, একটি প্রাইভেসি কিল সুইচ ও একটি অ্যাপ অ্যালাউ-লিস্ট যোগ করে, এবং অন্য USB ওয়েবক্যামেও কাজ করে।</p>
           <dl class="stats fx">
             <div><dt>লাইভ পরীক্ষা আসল Razer Kiyo-তে পাস</dt><dd>10/10</dd></div>
-            <div><dt>ড্রাইভার বা কার্নেল এক্সটেনশন ইনস্টল হয়েছে</dt><dd>0</dd></div>
+            <div><dt>১২০ সেকেন্ডের পরীক্ষায় ফ্রেমগুলো সোজা থাকে</dt><dd>228/228</dd></div>
+            <div><dt>কার্নেল এক্সটেনশন ইনস্টল হয়েছে</dt><dd>0</dd></div>
           </dl>
           <p class="links fx"><a class="btn" href="https://github.com/maumoya/Kiyo-Studio-MAC">রিপো দেখুন</a><a href="https://github.com/maumoya/Kiyo-Studio-MAC/releases">রিলিজ <span aria-hidden="true">›</span></a></p>
         </div>
         <figure class="media fx-media">
           <div class="screen wide">
-            <img src="../../media/kiyo-driver-demo.gif" width="720" height="456" loading="lazy" alt="ডেমো: একটি টার্মিনাল Razer Kiyo তালিকায় দেখায়, এর নিয়ন্ত্রণগুলো দেখায়, ফোকাস 190-এ সরায় এবং 190 পড়ে, তারপর 10টির মধ্যে 10টি লাইভ পরীক্ষা পাস করে।">
+            <img src="../../media/kiyo-studio-demo.gif" width="760" height="422" loading="lazy" alt="ডেমো: Razer Kiyo-র ছবি শুরুতে ঝাপসা ও বাঁকা থাকে, kiyoctl straight ফোকাস 197-এ সেট করে যতক্ষণ না ফ্রেমের প্রতিটি অংশ সমান দেখায়, তারপর একটি লাইভ হোল্ড চেক প্রতিটি ফ্রেম সোজা রাখে।">
           </div>
         </figure>
       </div>
@@ -564,7 +565,7 @@
   <p>© 2026 Mauricio Moya · MIT লাইসেন্সে ওপেন সোর্স · কোনো ট্র্যাকিং নেই, কোনো কুকি নেই।</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=5b484524" defer></script>
-<script src="../../app.js?v=1d4abb7a" defer></script>
+<script src="../../search.js?v=2bb6b8f3" defer></script>
+<script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>

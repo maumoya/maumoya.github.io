@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=9a583ef0">
+<link rel="stylesheet" href="../../style.css?v=90e2e4ab">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -372,16 +372,17 @@
           <p class="eyebrow fx">Инструмент для Mac · драйвер с открытым кодом</p>
           <h3 id="kiyo-h" class="fx">Kiyo Studio for Mac</h3>
           <p class="tag fx">Настройки вашей веб-камеры снова на Mac.</p>
-          <p class="fx">У Razer нет приложения для Mac под веб-камеру Kiyo, поэтому фокус, зум, экспозиция и баланс белого недоступны. Этот небольшой инструмент возвращает их: из командной строки или из приложения в строке меню, и сохраняет ваши настройки, чтобы загрузить их позже. Он общается с камерой напрямую и не устанавливает ни драйверов, ни расширений ядра. Работает и с другими USB-камерами.</p>
+          <p class="fx">У Razer нет приложения для Mac под веб-камеру Kiyo, поэтому фокус, зум, экспозиция и баланс белого недоступны. Этот инструмент возвращает их: из командной строки или из приложения в строке меню, исправляет размытый и кривой фокус и сохраняет ваши настройки. Теперь он поставляет настоящую камеру для Mac, Kiyo Pro, которую могут выбрать Zoom, Teams, Meet и FaceTime: это системное расширение, которое macOS просит вас разрешить, а не расширение ядра. Он добавляет эффекты на устройстве, выключатель приватности и список разрешённых приложений, а также работает с другими USB-камерами.</p>
           <dl class="stats fx">
             <div><dt>живых проверок пройдено на настоящей Razer Kiyo</dt><dd>10/10</dd></div>
-            <div><dt>драйверов или расширений ядра установлено</dt><dd>0</dd></div>
+            <div><dt>кадры остаются ровными в 120-секундной проверке</dt><dd>228/228</dd></div>
+            <div><dt>расширений ядра установлено</dt><dd>0</dd></div>
           </dl>
           <p class="links fx"><a class="btn" href="https://github.com/maumoya/Kiyo-Studio-MAC">Открыть репозиторий</a><a href="https://github.com/maumoya/Kiyo-Studio-MAC/releases">Релизы <span aria-hidden="true">›</span></a></p>
         </div>
         <figure class="media fx-media">
           <div class="screen wide">
-            <img src="../../media/kiyo-driver-demo.gif" width="720" height="456" loading="lazy" alt="Демо: терминал показывает Razer Kiyo в списке, выводит её настройки, переводит фокус на 190 и считывает 190 обратно, затем проходят 10 из 10 живых проверок.">
+            <img src="../../media/kiyo-studio-demo.gif" width="760" height="422" loading="lazy" alt="Демо: изображение Razer Kiyo сначала размытое и кривое, kiyoctl straight выставляет фокус на 197, пока все участки кадра не станут одинаково чёткими, затем живая проверка удержания сохраняет каждый кадр ровным.">
           </div>
         </figure>
       </div>
@@ -564,7 +565,7 @@
   <p>© 2026 Mauricio Moya · Открытый код под MIT · Без трекинга и cookie.</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=5b484524" defer></script>
-<script src="../../app.js?v=1d4abb7a" defer></script>
+<script src="../../search.js?v=2bb6b8f3" defer></script>
+<script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>

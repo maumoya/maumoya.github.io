@@ -653,7 +653,6 @@
   "Finds which videos beat their own creator's normal, then tests title and hook rules across creators. Offline, no tracking.": "找出哪些视频超过创作者自身的常态,并跨创作者测试标题和开头钩子规则。离线,无跟踪。",
   "Private until launch. No source code is published.": "上线前保持私有。不公开源代码。",
   "Razer Kiyo driver for Mac.": "适用于 Mac 的 Razer Kiyo 驱动。",
-  "Focus, exposure, white balance and zoom on a Mac. A system extension, no kernel extension, no admin. 10 of 10 live checks pass.": "在 Mac 上调节对焦、曝光、白平衡和变焦。系统扩展,无需内核扩展,无需管理员权限。10 项实时检查全部通过。",
   "Turns GitHub repos into a live portfolio page on GitHub Pages, with SEO, 10 languages, themes and search.": "将 GitHub 仓库生成 GitHub Pages 上的实时作品集页面,支持 SEO、10 种语言、主题和搜索。",
   "A Chrome extension with 0 network calls: self-destructing LinkedIn messages.": "零网络调用的 Chrome 扩展:自毁式 LinkedIn 消息。",
   "Freed 21% of a real Mac mini disk (103.8 GB). It measures first, and you approve every delete.": "释放了一台真实 Mac mini 21% 的磁盘空间(103.8 GB)。先测量,每次删除都由你批准。",
@@ -671,9 +670,11 @@
   "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "Mac 工具 · 开源驱动",
   "Your webcam's controls, back on the Mac.": "把摄像头的控制权带回 Mac。",
-  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "Razer 没有为 Kiyo 摄像头提供 Mac 应用,所以对焦、变焦、曝光和白平衡都无法调节。这个小工具把它们找回来,可以用命令行或菜单栏应用操作,还能保存设置以便日后载入。它直接与摄像头通信,不安装任何驱动或内核扩展。它也适用于其他 USB 摄像头。",
   "live checks pass on a real Razer Kiyo": "项实测检查在真实的 Razer Kiyo 上通过",
-  "drivers or kernel extensions installed": "个驱动或内核扩展被安装",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "演示:终端列出 Razer Kiyo,显示它的控制项,把对焦移到 190 并读回 190,随后 10 项实测检查全部通过。",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer 没有为 Kiyo 摄像头提供 Mac 应用,所以对焦、变焦、曝光和白平衡都无法调节。这个工具把它们找回来,可以用命令行或菜单栏应用操作,修复模糊、歪斜的对焦,还能保存设置。现在它还提供一个真正的 Mac 摄像头 Kiyo Pro,Zoom、Teams、Meet 和 FaceTime 都可以选用:这是需要你在 macOS 中允许的系统扩展,绝不是内核扩展。它还增加了设备端特效、隐私总开关和应用允许列表,也适用于其他 USB 摄像头。",
+  "frames stay straight in a 120-second check": "在 120 秒检查中画面始终保持水平",
+  "kernel extensions installed": "个内核扩展被安装",
+  "Focus, exposure, white balance and zoom on a Mac, plus a Kiyo Pro camera for Zoom and Teams. A system extension, no kernel extension. 10 of 10 live checks pass.": "在 Mac 上调节对焦、曝光、白平衡和变焦,另有适用于 Zoom 和 Teams 的 Kiyo Pro 摄像头。系统扩展,无需内核扩展。10 项实时检查全部通过。",
+  "Demo: the Razer Kiyo picture starts soft and crooked, kiyoctl straight sets the focus to 197 until every part of the frame reads even, then a live hold check keeps every frame straight.": "演示:Razer Kiyo 的画面起初模糊且歪斜,kiyoctl straight 把对焦设为 197,直到画面各处都清晰均匀,随后实时保持检查让每一帧都保持水平。"
 }

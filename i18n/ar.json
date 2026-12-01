@@ -653,7 +653,6 @@
   "Finds which videos beat their own creator's normal, then tests title and hook rules across creators. Offline, no tracking.": "يكتشف أي مقاطع الفيديو تتفوق على المعتاد لدى صانعها، ثم يختبر قواعد العنوان والافتتاحية عبر صانعين مختلفين. دون اتصال، دون تتبع.",
   "Private until launch. No source code is published.": "خاص حتى الإطلاق. لا يُنشر أي كود مصدري.",
   "Razer Kiyo driver for Mac.": "تعريف Razer Kiyo لنظام Mac.",
-  "Focus, exposure, white balance and zoom on a Mac. A system extension, no kernel extension, no admin. 10 of 10 live checks pass.": "التركيز والتعريض وتوازن اللون الأبيض والتقريب على Mac. امتداد نظام، دون امتداد نواة، ودون صلاحيات مسؤول. نجح 10 من 10 فحوص مباشرة.",
   "Turns GitHub repos into a live portfolio page on GitHub Pages, with SEO, 10 languages, themes and search.": "يحوّل مستودعات GitHub إلى صفحة معرض أعمال حية على GitHub Pages، مع SEO و10 لغات وسمات وبحث.",
   "A Chrome extension with 0 network calls: self-destructing LinkedIn messages.": "امتداد Chrome بلا أي استدعاء شبكة (0): رسائل LinkedIn ذاتية الحذف.",
   "Freed 21% of a real Mac mini disk (103.8 GB). It measures first, and you approve every delete.": "حرّر 21% من قرص Mac mini حقيقي (103.8 GB). يقيس أولًا، وأنت توافق على كل عملية حذف.",
@@ -671,9 +670,11 @@
   "Kiyo Studio": "Kiyo Studio",
   "Mac tool · open source driver": "أداة لنظام Mac · تعريف مفتوح المصدر",
   "Your webcam's controls, back on the Mac.": "عناصر التحكم في كاميرتك، تعود إلى Mac.",
-  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This small tool gives them back, from the command line or a menu-bar app, and saves your settings to load again later. It talks to the camera directly and installs no driver or kernel extension. It works on other USB webcams too.": "لا تقدّم Razer تطبيقًا لنظام Mac لكاميرا Kiyo، لذلك يبقى التركيز والتقريب والتعريض وتوازن اللون الأبيض خارج المتناول. هذه الأداة الصغيرة تعيدها إليك، من سطر الأوامر أو من تطبيق في شريط القوائم، وتحفظ إعداداتك لتحميلها لاحقًا. تتحدث مع الكاميرا مباشرة ولا تثبّت أي تعريف أو امتداد للنواة. وتعمل مع كاميرات USB أخرى أيضًا.",
   "live checks pass on a real Razer Kiyo": "فحوصات حية ناجحة على Razer Kiyo حقيقية",
-  "drivers or kernel extensions installed": "تعريفات أو امتدادات نواة مثبّتة",
-  "Demo: a terminal lists the Razer Kiyo, shows its controls, moves the focus to 190 and reads 190 back, then 10 of 10 live checks pass.": "عرض توضيحي: الطرفية تسرد Razer Kiyo وتعرض عناصر التحكم، ثم تنقل التركيز إلى 190 وتقرأ 190، وبعدها تنجح 10 من 10 فحوصات حية.",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac"
+  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
+  "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "لا تقدّم Razer تطبيقًا لنظام Mac لكاميرا Kiyo، لذلك يبقى التركيز والتقريب والتعريض وتوازن اللون الأبيض خارج المتناول. تعيدها هذه الأداة إليك، من سطر الأوامر أو من تطبيق في شريط القوائم، وتصلح التركيز الضبابي والمائل وتحفظ إعداداتك. وهي تقدّم الآن كاميرا Mac حقيقية هي Kiyo Pro، يمكن لـ Zoom وTeams وMeet وFaceTime اختيارها: امتداد نظام يطلب منك macOS السماح به، وليس امتداد نواة أبدًا. وتضيف مؤثرات على الجهاز ومفتاح إيقاف للخصوصية وقائمة تطبيقات مسموح بها، وتعمل مع كاميرات USB أخرى أيضًا.",
+  "frames stay straight in a 120-second check": "تبقى الإطارات مستقيمة في فحص مدته 120 ثانية",
+  "kernel extensions installed": "امتدادات نواة مثبّتة",
+  "Focus, exposure, white balance and zoom on a Mac, plus a Kiyo Pro camera for Zoom and Teams. A system extension, no kernel extension. 10 of 10 live checks pass.": "التركيز والتعريض وتوازن اللون الأبيض والتقريب على Mac، مع كاميرا Kiyo Pro لـ Zoom وTeams. امتداد نظام، دون امتداد نواة. نجح 10 من 10 فحوص مباشرة.",
+  "Demo: the Razer Kiyo picture starts soft and crooked, kiyoctl straight sets the focus to 197 until every part of the frame reads even, then a live hold check keeps every frame straight.": "عرض توضيحي: تبدأ صورة Razer Kiyo ضبابية ومائلة، ثم يضبط kiyoctl straight التركيز على 197 حتى تبدو كل أجزاء الإطار متساوية، وبعدها يُبقي فحص ثبات مباشر كل إطار مستقيمًا."
 }
