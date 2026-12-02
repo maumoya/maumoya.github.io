@@ -120,8 +120,8 @@ def pages():
     # brand/ holds internal logo review pages, not site pages, so they are not translated
     # <lang>/ folders are the static translations tools/seo.py writes from these pages
     # resume/ is English-only by design: recruiters and ATS parsers read it in English
-    # v2/ and v3/ are English-only, noindex landing previews under review
-    skip = {".claude", "brand", "resume", "v2", "v3"} | set(LANGS)
+    # v1/ (the earlier landing), v2/ and v3/ are English-only, noindex archives and previews
+    skip = {".claude", "brand", "resume", "v1", "v2", "v3"} | set(LANGS)
     return [p for p in sorted(ROOT.glob("**/index.html")) if not skip & set(p.relative_to(ROOT).parts)]
 
 

@@ -1,0 +1,3 @@
+{"name":"landing-v1","url":"/v1/","steps":[
+{"do":"expect","expect":"text","value":"Mauricio Moya","claim":"classic landing still opens at /v1/"}],
+"claims":[{"expect":"no_console_errors"},{"expect":"no_failed_requests"}]}

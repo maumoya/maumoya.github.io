@@ -1,0 +1,11 @@
+{"name":"landing-root","url":"/","steps":[
+{"do":"expect","expect":"text","value":"Director of Finance · FP&A and AI automation","claim":"role sits under the name"},
+{"do":"click","target":{"role":"link","text":"Experience"}},
+{"do":"wait","ms":900},
+{"do":"expect","expect":"count","selector":".spy a.on[href='#experience']","equals":1,"claim":"scroll-spy marks Experience active"},
+{"do":"click","target":{"role":"link","text":"Contact"}},
+{"do":"wait","ms":900},
+{"do":"expect","expect":"count","selector":".spy a.on[href='#contact']","equals":1,"claim":"scroll-spy marks Contact active"}],
+"claims":[{"expect":"text","value":"$60K","claim":"count-up ends on the real number"},
+{"expect":"count","selector":"#work .item","equals":5,"claim":"five work rows"},
+{"expect":"no_console_errors"},{"expect":"no_failed_requests"}]}
