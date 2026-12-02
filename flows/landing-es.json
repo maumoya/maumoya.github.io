@@ -1,0 +1,3 @@
+{"name":"landing-es","url":"/es/","steps":[
+{"do":"expect","expect":"count","selector":".spy a","equals":4,"claim":"Spanish page uses the new split layout"}],
+"claims":[{"expect":"no_console_errors"},{"expect":"no_failed_requests"}]}
