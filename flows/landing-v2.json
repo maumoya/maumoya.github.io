@@ -1,0 +1,9 @@
+{"name":"landing-v2","url":"/v2/","steps":[
+{"do":"expect","expect":"text","value":"I run finance and build","claim":"one headline names the role"},
+{"do":"click","target":{"role":"link","text":"Career"}},
+{"do":"expect","expect":"text","value":"Director of Finance · ECDC, Vermont","claim":"Career link lands on the dated career list"},
+{"do":"click","target":{"role":"link","text":"Work"}},
+{"do":"expect","expect":"count","selector":"#work .card","equals":6,"claim":"six selected-work cards"}],
+"claims":[{"expect":"count","selector":".hero .btn","equals":2,"claim":"exactly two hero CTAs"},
+{"expect":"text","value":"90 → 30 days","claim":"proof numbers visible"},
+{"expect":"no_console_errors"},{"expect":"no_failed_requests"}]}

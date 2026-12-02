@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark light">
+<title>Mauricio Moya, MBA · Director of Finance (preview v3)</title>
+<meta name="description" content="Preview v3 of the landing: split layout, scroll-spy menu, proof first.">
+<link rel="icon" href="../favicon.svg">
+<link rel="canonical" href="https://maumoya.github.io/">
+<style>
+:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--line:#2c2c2e;--accent:#2997ff;--card:#161617;--glow:rgba(41,151,255,.10);
+--font:"SF Pro Display","SF Pro Text",-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--accent:#0066cc;--card:#f5f5f7;--glow:rgba(0,102,204,.07);color-scheme:light}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(600px at var(--x,30%) var(--y,20%),var(--glow),transparent 80%)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.page{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:5fr 6fr;gap:64px}
+aside{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:88px 0 56px}
+aside h1{font-size:48px;line-height:1.05;letter-spacing:-.025em;margin:0}
+aside .role{font-size:20px;font-weight:600;margin:12px 0 0}
+aside .value{color:var(--muted);max-width:360px;margin:16px 0 0}
+.spy{list-style:none;padding:0;margin:48px 0 0}
+.spy a{display:flex;align-items:center;gap:14px;padding:9px 0;color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.spy a::before{content:"";height:1px;width:32px;background:var(--muted);transition:width .2s,background .2s}
+.spy a:hover,.spy a.on{color:var(--fg);text-decoration:none}.spy a:hover::before,.spy a.on::before{width:64px;background:var(--fg)}
+.ctas{display:flex;gap:10px;margin-top:auto;flex-wrap:wrap}
+.btn{display:inline-block;border-radius:980px;padding:10px 20px;font-weight:600;font-size:15px;background:var(--accent);color:#fff}
+.btn:hover{text-decoration:none;filter:brightness(1.1)}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--fg)}
+.avail{margin:18px 0 0;font-size:13px;color:var(--muted)}.avail::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#30d158;margin-right:8px}
+.social{display:flex;gap:18px;margin-top:14px;font-size:13px}.social a{color:var(--muted)}.social a:hover{color:var(--fg)}
+main{padding:88px 0 64px}
+main section{padding-bottom:96px;scroll-margin-top:24px}
+.label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);margin:0 0 24px}
+.about p{color:var(--muted);margin:0 0 16px}.about b{color:var(--fg);font-weight:600}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 0;padding:0;list-style:none}
+.stats li{border:1px solid var(--line);border-radius:14px;padding:18px}
+.stats b{display:block;font-size:28px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats li>span{font-size:13px;color:var(--muted)}
+.list{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:20px;margin:0 -20px;border-radius:14px;transition:background .2s,opacity .2s;color:var(--fg)}
+.list:hover .item{opacity:.5}.list .item:hover{opacity:1;background:var(--card);text-decoration:none}
+.item time,.item .k{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.item h3{margin:0;font-size:17px;font-weight:600}
+a.item:hover h3{color:var(--accent)}
+.item p{margin:6px 0 0;font-size:15px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips span{font-size:12px;padding:3px 10px;border-radius:980px;background:var(--glow);color:var(--accent)}
+.more{display:inline-block;margin-top:16px;font-weight:600}
+.hire{display:grid;gap:12px}
+.hire div{border:1px solid var(--line);border-radius:14px;padding:18px}
+.hire h3{margin:0;font-size:17px}.hire p{margin:6px 0 0;font-size:15px;color:var(--muted)}
+.close{border-top:1px solid var(--line);padding-top:40px;color:var(--muted);font-size:13px}
+.bar{display:none}
+@media (max-width:900px){
+.page{grid-template-columns:1fr;gap:0;padding:0 20px}
+aside{position:static;height:auto;padding:72px 0 8px}aside h1{font-size:40px}.spy{display:none}.ctas{margin-top:28px}
+main{padding-top:40px}
+.bar{display:flex;position:fixed;top:0;left:0;right:0;z-index:5;align-items:center;justify-content:space-between;padding:10px 20px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);font-weight:600}
+.bar .btn{padding:6px 14px;font-size:13px}
+.item{grid-template-columns:1fr;gap:2px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}body::before{display:none}}
+</style>
+</head>
+<body>
+<div class="bar"><span>Mauricio Moya</span><a class="btn" href="mailto:mmoyat@gmail.com">Hire me</a></div>
+<div class="page">
+<aside>
+<h1>Mauricio Moya</h1>
+<p class="role">Director of Finance · FP&amp;A and AI automation</p>
+<p class="value">I run finance and build the systems that run it: cash, budgets and audits, automated and measured.</p>
+<nav aria-label="Sections"><ul class="spy">
+<li><a href="#about" class="on">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav>
+<div class="ctas"><a class="btn" href="mailto:mmoyat@gmail.com">Hire me</a><a class="btn ghost" href="../resume.pdf">Resume (PDF)</a></div>
+<p class="avail">Open to Director, Controller and FP&amp;A roles · Remote or Vermont, USA</p>
+<div class="social"><a href="https://www.linkedin.com/in/mba-mmoyat/">LinkedIn</a><a href="https://github.com/maumoya">GitHub</a><a href="https://x.com/mau_amt">X</a><a href="https://www.youtube.com/@maumoya85">YouTube</a></div>
+</aside>
+
+<main>
+<section id="about" class="about">
+<h2 class="label">About</h2>
+<p>Twenty years across <b>finance, operations and technology</b>. Today I lead finance at a Vermont nonprofit, promoted twice in two years, where I replaced manual close and grant work with <b>automation and dashboards</b>.</p>
+<p>On the side I build <b>AI agent tools</b> that prove their own results: every repo ships tests and measured numbers.</p>
+<ul class="stats" aria-label="Results">
+<li><b><span class="n" data-to="30">30</span> days</b><span>reimbursement cycle, from 90+</span></li>
+<li><b>$<span class="n" data-to="60">60</span>K</b><span>receivables, from $300K+</span></li>
+<li><b><span class="n" data-to="3">3</span> hours</b><span>payroll allocation, from 16</span></li>
+<li><b>±<span class="n" data-to="2">2</span>%</b><span>budget variance, 48 funding sources</span></li>
+</ul>
+</section>
+
+<section id="experience">
+<h2 class="label">Experience</h2>
+<ol class="list">
+<li class="item"><time>2024 – 2026</time><div><h3>Director of Finance · ECDC, Vermont</h3><p>Promoted twice in two years. Cut receivables 80% and caught about $200K of unbudgeted cost.</p><div class="chips"><span>FP&amp;A</span><span>Grants</span><span>Audit</span><span>Automation</span></div></div></li>
+<li class="item"><time>2023 – 2025</time><div><h3>Teaching assistant · Hult</h3><p>AI and the Future of Work. Tutored 180+ students in data analysis.</p></div></li>
+<li class="item"><time>2022 – 2023</time><div><h3>Strategy · Lionchase North America</h3><p>Due diligence on a $100M private equity deal.</p></div></li>
+<li class="item"><time>2019 – 2021</time><div><h3>Finance and operations · Gestiona365</h3><p>Operating costs down 9% two years running, cash cycle down 30%.</p></div></li>
+<li class="item"><time>2008 – 2014</time><div><h3>Facility operations · JLL, Lima</h3><p>P&amp;G, GE and MSD: 17% under budget, 100% in audits.</p></div></li>
+</ol>
+<a class="more" href="../resume/">View full resume ›</a>
+</section>
+
+<section id="work">
+<h2 class="label">Selected work</h2>
+<ul class="list">
+<li><a class="item" href="../finance/"><span class="k">Finance</span><div><h3>Finance toolkit ›</h3><p>Reimbursement tracker, receivables watch, funder variance board, workforce stress test.</p></div></a></li>
+<li><a class="item" href="https://github.com/maumoya/truly-done"><span class="k">9 / 9 bugs</span><div><h3>truly-done ›</h3><p>Proves an agent's "done" in the running app with real clicks.</p></div></a></li>
+<li><a class="item" href="https://github.com/maumoya/adhd-status"><span class="k">96% vs 50%</span><div><h3>adhd-status ›</h3><p>A wall of agent output becomes one table and one next step.</p></div></a></li>
+<li><a class="item" href="https://github.com/maumoya/Kiyo-Studio-MAC"><span class="k">10 / 10 checks</span><div><h3>Kiyo Studio ›</h3><p>Razer Kiyo webcam controls on the Mac, plus a camera Zoom and Teams can pick.</p></div></a></li>
+<li><a class="item" href="https://github.com/maumoya/SignalForge"><span class="k">6,855 videos</span><div><h3>SignalForge ›</h3><p>Finds the videos that beat their creator's normal, from public metadata.</p></div></a></li>
+</ul>
+<a class="more" href="../development/">All projects ›</a>
+</section>
+
+<section id="contact">
+<h2 class="label">Work with me</h2>
+<div class="hire">
+<div><h3>Hiring</h3><p>Director, controller or FP&amp;A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).</p></div>
+<div><h3>Consulting</h3><p>Automation, dashboards and hardened AI agents for your finance process.</p></div>
+</div>
+<p class="ctas" style="margin-top:24px"><a class="btn" href="mailto:mmoyat@gmail.com">mmoyat@gmail.com</a></p>
+</section>
+<p class="close">© Mauricio Moya · Preview v3 · <a href="../">v1</a> · <a href="../v2/">v2</a></p>
+</main>
+</div>
+<script>
+(()=>{const links=[...document.querySelectorAll('.spy a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const spy=()=>{let i=0;secs.forEach((s,k)=>{if(s.getBoundingClientRect().top<innerHeight*.4)i=k});if(innerHeight+scrollY>=document.body.scrollHeight-4)i=secs.length-1;links.forEach((a,k)=>a.classList.toggle('on',k===i))};
+addEventListener('scroll',spy,{passive:true});spy();
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(matchMedia('(pointer:fine)').matches&&!calm)addEventListener('pointermove',e=>{document.body.style.setProperty('--x',e.clientX+'px');document.body.style.setProperty('--y',e.clientY+'px')},{passive:true});
+if(!calm&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,to=+el.dataset.to,t0=performance.now();
+const f=t=>{const p=Math.min(1,(t-t0)/900);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f);setTimeout(()=>el.textContent=to,1200)}),{threshold:.6});
+document.querySelectorAll('.n').forEach(n=>io.observe(n))}})();
+</script>
+</body>
+</html>
