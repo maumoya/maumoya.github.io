@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "kiyoctl yang sama, dibangun ulang untuk Windows. Alat ini membaca dan mengatur 18 kontrol kamera, menyimpan pengaturan Anda setelah dicolok ulang, dan meluruskan fokus yang buram. Satu perintah membangunnya, dan tidak memasang driver apa pun.",
   "focus moves land on target": "gerakan fokus yang tepat sasaran",
   "drivers installed": "driver terpasang",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: gambar Razer Kiyo awalnya buram dan miring, lalu kiyoctl straight mengatur fokus ke 197 hingga seluruh bingkai terlihat merata."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: gambar Razer Kiyo awalnya buram dan miring, lalu kiyoctl straight mengatur fokus ke 197 hingga seluruh bingkai terlihat merata.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Temukan skill. Jangan pasang apa pun.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Skill untuk Claude Code yang menjawab “apakah ada skill untuk X?” dari yang sudah Anda pasang. Temuan dari luar diberi label tidak tepercaya, dan pemeriksaan hanya-baca melaporkan risiko di folder skill sebelum Anda mempercayainya. Berjalan offline dan tidak pernah memasang atau menjalankan apa pun.",
+  "eval runs passed (67% without the skill)": "uji eval lulus (67% tanpa skill)",
+  "seconds per run (61 without the skill)": "detik per uji (61 tanpa skill)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: pencarian menemukan skill terpasang, lalu pemeriksaan folder melaporkan RISIKO TINGGI pada folder uji; tidak ada yang dipasang atau dijalankan.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Mencari di skill yang sudah Anda miliki, melabeli temuan dari luar sebagai tidak tepercaya dan memeriksa risiko folder skill. Hanya-baca, offline."
 }

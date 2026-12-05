@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "وہی kiyoctl، Windows کے لیے دوبارہ بنایا گیا۔ یہ کیمرے کے 18 کنٹرول پڑھتا اور سیٹ کرتا ہے، دوبارہ لگانے کے بعد آپ کی سیٹنگز برقرار رکھتا ہے اور دھندلا فوکس ٹھیک کرتا ہے۔ ایک کمانڈ سے بنتا ہے اور کوئی ڈرائیور انسٹال نہیں کرتا۔",
   "focus moves land on target": "فوکس کی حرکتیں جو ہدف پر پہنچیں",
   "drivers installed": "انسٹال شدہ ڈرائیور",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "ڈیمو: Razer Kiyo کی تصویر پہلے دھندلی اور ٹیڑھی ہے، پھر kiyoctl straight فوکس کو 197 پر سیٹ کرتا ہے یہاں تک کہ پورا فریم یکساں نظر آئے۔"
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "ڈیمو: Razer Kiyo کی تصویر پہلے دھندلی اور ٹیڑھی ہے، پھر kiyoctl straight فوکس کو 197 پر سیٹ کرتا ہے یہاں تک کہ پورا فریم یکساں نظر آئے۔",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "اسکل تلاش کریں۔ کچھ انسٹال نہ کریں۔",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Claude Code کے لیے ایک اسکل جو «کیا X کے لیے کوئی اسکل ہے؟» کا جواب آپ کے پہلے سے انسٹال کردہ اسکلز سے دیتی ہے۔ باہر سے ملنے والی چیزوں پر ناقابلِ اعتبار کا نشان لگتا ہے، اور بھروسا کرنے سے پہلے صرف پڑھنے والی جانچ اسکل فولڈر کے خطرات بتاتی ہے۔ یہ آف لائن چلتی ہے اور کبھی کچھ انسٹال یا چلاتی نہیں۔",
+  "eval runs passed (67% without the skill)": "ایول رنز پاس ہوئے (اسکل کے بغیر 67%)",
+  "seconds per run (61 without the skill)": "فی رن سیکنڈ (اسکل کے بغیر 61)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "ڈیمو: تلاش ایک انسٹال شدہ اسکل ڈھونڈتی ہے، پھر فولڈر کی جانچ ایک ٹیسٹ فولڈر پر زیادہ خطرہ بتاتی ہے؛ کچھ انسٹال یا چلایا نہیں جاتا۔",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "آپ کے پاس موجود اسکلز میں تلاش کرتی ہے، باہر سے ملنے والی چیزوں کو ناقابلِ اعتبار نشان زد کرتی ہے اور اسکل فولڈر کے خطرات جانچتی ہے۔ صرف پڑھنے والی، آف لائن۔"
 }

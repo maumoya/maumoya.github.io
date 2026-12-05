@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Kikin kiyoctl, Windowspaq musuqmanta ruwasqa. 18 kamarapa kamachinankunata ñawirin, churantaq, watiqmanta tinkichisqa qhipaman churasqaykikunata waqaychan, mana sut'i enfoqueta allichantaq. Huk kamachiywan ruwakun, manataq ima driverta churanchu.",
   "focus moves land on target": "enfoque kuyuykuna chimpaman chayan",
   "drivers installed": "driver churasqa",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Qhawachiy: Razer Kiyopa siq'in mana sut'i, q'iwisqa qallarin, chaymanta kiyoctl straight enfoqueta 197man churan, tukuy siq'i kikinlla rikukunankama."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Qhawachiy: Razer Kiyopa siq'in mana sut'i, q'iwisqa qallarin, chaymanta kiyoctl straight enfoqueta 197man churan, tukuy siq'i kikinlla rikukunankama.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Yachayta maskay. Ama imatapas churaychu.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Claude Code nisqapaq yachay: «¿X nisqapaq yachay kanchu?» nispa kutichin, kunanpa churasqayki yachaykunamanta. Hawamanta tarisqakunataqa mana hapipakuy atina nispa sananchan, hinallataq ñawiriylla qhawariyqa yachay-wasipi ñawpaqmanta yuyaychan, manaraq hapipakushaspa. Internet mana kaptinpas llamkan, manataqmi imatapas churanchu nitaq akllanchu.",
+  "eval runs passed (67% without the skill)": "evaluación llamkaykuna allinta pasarqan (67% mana yachaywan)",
+  "seconds per run (61 without the skill)": "sapa llamkaypi sekundukuna (61 mana yachaywan)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Rikuchiy: maskayqa churasqa yachayta tarin, chaymanta wasi-qhawariyqa pruebapaq wasipi ancha yanqa ñawpaqta willan; manam imapas churasqachu nitaq akllasqachu.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Kunanpa yachaykuna ukhupi maskan, hawamanta tarisqakunata mana hapipakuy atina nispa sananchan, yachay-wasipi ñawpaqta qhawan. Ñawiriylla, internet mana."
 }

@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Ang parehong kiyoctl, binuo muli para sa Windows. Binabasa at itinatakda nito ang 18 kontrol ng camera, pinapanatili ang settings mo pagkatapos isaksak muli at inaayos ang malabong focus. Isang command lang ang bumubuo nito, at wala itong ini-install na driver.",
   "focus moves land on target": "mga galaw ng focus na tumatama sa target",
   "drivers installed": "mga driver na naka-install",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: malabo at tabingi ang larawan ng Razer Kiyo sa simula, saka itinatakda ng kiyoctl straight ang focus sa 197 hanggang pantay ang buong frame."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: malabo at tabingi ang larawan ng Razer Kiyo sa simula, saka itinatakda ng kiyoctl straight ang focus sa 197 hanggang pantay ang buong frame.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Maghanap ng skill. Huwag mag-install ng kahit ano.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Isang skill para sa Claude Code na sumasagot sa “may skill ba para sa X?” mula sa mga naka-install mo na. Ang mga nakita sa labas ay minamarkahang hindi mapagkakatiwalaan, at ang read-only na pagsusuri ay nag-uulat ng mga panganib sa folder ng skill bago mo ito pagkatiwalaan. Gumagana ito offline at hindi kailanman nag-i-install o nagpapatakbo ng anuman.",
+  "eval runs passed (67% without the skill)": "mga eval run na pumasa (67% kung walang skill)",
+  "seconds per run (61 without the skill)": "segundo bawat run (61 kung walang skill)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: may nahanap na naka-install na skill ang paghahanap, saka iniulat ng pagsusuri ng folder ang MATAAS NA PANGANIB sa isang test folder; walang ini-install o pinapatakbo.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Naghahanap sa mga skill na mayroon ka na, minamarkahang hindi mapagkakatiwalaan ang mga galing sa labas at sinusuri ang mga panganib ng folder ng skill. Read-only, offline."
 }

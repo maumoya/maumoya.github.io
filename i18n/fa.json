@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "همان kiyoctl، از نو برای Windows ساخته شده. ۱۸ کنترل دوربین را می‌خواند و تنظیم می‌کند، تنظیمات شما را پس از اتصال دوباره نگه می‌دارد و فوکوس تار را درست می‌کند. با یک فرمان ساخته می‌شود و هیچ درایوری نصب نمی‌کند.",
   "focus moves land on target": "حرکت‌های فوکوس که به هدف می‌رسند",
   "drivers installed": "درایورهای نصب‌شده",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "نمایش: تصویر Razer Kiyo اول تار و کج است، سپس kiyoctl straight فوکوس را روی 197 می‌گذارد تا کل کادر یکنواخت شود."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "نمایش: تصویر Razer Kiyo اول تار و کج است، سپس kiyoctl straight فوکوس را روی 197 می‌گذارد تا کل کادر یکنواخت شود.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "یک اسکیل پیدا کنید. چیزی نصب نکنید.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "اسکیلی برای Claude Code که به «آیا اسکیلی برای X هست؟» از میان آنچه از قبل نصب کرده‌اید پاسخ می‌دهد. یافته‌های بیرونی نامعتبر برچسب می‌خورند و یک بررسی فقط‌خواندنی پیش از آنکه اعتماد کنید خطرهای پوشه اسکیل را گزارش می‌دهد. آفلاین کار می‌کند و هرگز چیزی نصب یا اجرا نمی‌کند.",
+  "eval runs passed (67% without the skill)": "اجراهای ارزیابی موفق (۶۷٪ بدون اسکیل)",
+  "seconds per run (61 without the skill)": "ثانیه در هر اجرا (۶۱ بدون اسکیل)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "دمو: جست‌وجو یک اسکیل نصب‌شده را پیدا می‌کند، سپس بررسی پوشه روی یک پوشه آزمایشی خطر بالا گزارش می‌دهد؛ چیزی نصب یا اجرا نمی‌شود.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "در اسکیل‌هایی که دارید جست‌وجو می‌کند، یافته‌های بیرونی را نامعتبر برچسب می‌زند و خطرهای پوشه اسکیل را بررسی می‌کند. فقط‌خواندنی، آفلاین."
 }

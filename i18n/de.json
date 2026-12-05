@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Dasselbe kiyoctl, neu gebaut für Windows. Es liest und setzt 18 Kamerasteuerungen, behält deine Einstellungen nach dem erneuten Einstecken und korrigiert unscharfen Fokus. Ein Befehl baut es, und es installiert keinen Treiber.",
   "focus moves land on target": "Fokusbewegungen, die das Ziel treffen",
   "drivers installed": "installierte Treiber",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: Das Bild der Razer Kiyo ist zuerst unscharf und schief, dann setzt kiyoctl straight den Fokus auf 197, bis das ganze Bild gleichmäßig wirkt."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: Das Bild der Razer Kiyo ist zuerst unscharf und schief, dann setzt kiyoctl straight den Fokus auf 197, bis das ganze Bild gleichmäßig wirkt.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Skill finden. Nichts installieren.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Ein Skill für Claude Code, der „Gibt es einen Skill für X?“ aus dem beantwortet, was Sie schon installiert haben. Funde von außen werden als nicht vertrauenswürdig markiert, und eine Prüfung nur mit Lesezugriff meldet die Risiken eines Skill-Ordners, bevor Sie ihm vertrauen. Er läuft offline und installiert oder startet nie etwas.",
+  "eval runs passed (67% without the skill)": "bestandene Eval-Läufe (67 % ohne den Skill)",
+  "seconds per run (61 without the skill)": "Sekunden pro Lauf (61 ohne den Skill)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: Eine Suche findet einen installierten Skill, dann meldet die Ordnerprüfung HOHES RISIKO für einen Testordner; nichts wird installiert oder ausgeführt.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Durchsucht die Skills, die Sie schon haben, markiert Funde von außen als nicht vertrauenswürdig und prüft einen Skill-Ordner auf Risiken. Nur Lesezugriff, offline."
 }
