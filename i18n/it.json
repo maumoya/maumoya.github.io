@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "I sette giorni della Creazione per bambini da 5 a 10 anni, letti ad alta voce in inglese e spagnolo, per due giocatori, offline.",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Quiz biblico per bambini da 5 a 10 anni su Genesi 1-2, in inglese e spagnolo.",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "Strumento per Mac · driver open source",
+  "Mac version · open source driver": "Versione per Mac · driver open source",
   "Your webcam's controls, back on the Mac.": "I controlli della tua webcam, di nuovo sul Mac.",
   "live checks pass on a real Razer Kiyo": "controlli dal vivo superati su una vera Razer Kiyo",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer non ha un'app per Mac per la webcam Kiyo, quindi messa a fuoco, zoom, esposizione e bilanciamento del bianco restano fuori portata. Questo strumento te li restituisce, dalla riga di comando o da un'app nella barra dei menu, corregge la messa a fuoco sfocata e storta e salva le tue impostazioni. Ora include una vera camera per Mac, Kiyo Pro, che Zoom, Teams, Meet e FaceTime possono scegliere: un'estensione di sistema che macOS ti chiede di consentire, mai un'estensione del kernel. Aggiunge effetti sul dispositivo, un interruttore di privacy e un elenco di app consentite, e funziona anche con altre webcam USB.",
   "frames stay straight in a 120-second check": "i fotogrammi restano dritti in un controllo di 120 secondi",
   "kernel extensions installed": "estensioni del kernel installate",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Ruoli di Director, Controller o FP&A in cui la finanza governa automazione e dati. Autorizzato a lavorare negli USA (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Automazione, dashboard e agenti AI rafforzati per il vostro processo finanziario.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Versione classica"
+  "Classic version": "Versione classica",
+  "Kiyo Studio platforms": "Piattaforme di Kiyo Studio",
+  "Previous platform": "Piattaforma precedente",
+  "Next platform": "Piattaforma successiva",
+  "Windows version · open source": "Versione per Windows · open source",
+  "The same controls, now on Windows.": "Gli stessi controlli, ora su Windows.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Lo stesso kiyoctl, ricostruito per Windows. Legge e imposta 18 controlli della videocamera, mantiene le impostazioni dopo averla ricollegata e corregge la messa a fuoco sfocata. Si compila con un solo comando e non installa alcun driver.",
+  "focus moves land on target": "spostamenti di messa a fuoco che centrano l'obiettivo",
+  "drivers installed": "driver installati",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: l'immagine della Razer Kiyo parte sfocata e storta, poi kiyoctl straight imposta la messa a fuoco a 197 finché tutto il fotogramma appare uniforme."
 }

@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "Kamaypa qanchis p'unchawnin 5-10 watayuq wawakunapaq, inglés hinaspa español simipi liyisqa, iskay pukllaqpaq, mana internetniyuq.",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "5-10 watayuq wawakunapaq Biblia trivia Génesis 1-2 nisqamanta, inglés hinaspa español simipi.",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "Mac llamk'ana · kichasqa driver",
+  "Mac version · open source driver": "Mac nisqapaq · kichasqa driver",
   "Your webcam's controls, back on the Mac.": "Webcamniykipa kamachinankuna, Macman kutimun.",
   "live checks pass on a real Razer Kiyo": "kawsaq chiqaqchaykuna chiqap Razer Kiyopi atipasqa",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer mana Mac appta Kiyo webcampaq kanchu, chayrayku enfoque, zoom, k'anchay hinallataq yuraq kuskachay mana hap'iy atikunchu. Kay llamk'ana kutichipun, kamachiy siq'imanta utaq menú barra appmanta, mana allin, q'umu enfoquetapas allichan, hinaspa allichasqaykikunata waqaychan. Kunanqa cheqaq Mac camarata, Kiyo Protapas apamun, Zoom, Teams, Meet hinaspa FaceTime akllayta atinku: sistema extensión, macOS saqichiyta mañakun, manataq haykapipas kernel mast'ariy. Aparatupi efectokunata, privacidad tantiq chinkachina llavita, hinaspa saqisqa appkuna listatapas yapan, huk USB webcamkunawanpas llamk'allantaq.",
   "frames stay straight in a 120-second check": "frameskuna 120 sekundo qhawarisqapi chiqan kachkanku",
   "kernel extensions installed": "kernel mast'ariykuna churasqa",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Director, controller utaq FP&A llank'aykuna, maypichus finanzas automatización hinaspa willaykunata apan. USA-pi llank'ayta atini (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Automatización, tablerokuna hinaspa sinchi waqaychasqa AI agentekuna finanzas ruwaykipaq.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Ñawpaq versión"
+  "Classic version": "Ñawpaq versión",
+  "Kiyo Studio platforms": "Kiyo Studio nisqapa plataformankuna",
+  "Previous platform": "Ñawpaq plataforma",
+  "Next platform": "Qatiq plataforma",
+  "Windows version · open source": "Windows nisqapaq · kichasqa",
+  "The same controls, now on Windows.": "Kikin kamachinakuna, kunan Windowspi.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Kikin kiyoctl, Windowspaq musuqmanta ruwasqa. 18 kamarapa kamachinankunata ñawirin, churantaq, watiqmanta tinkichisqa qhipaman churasqaykikunata waqaychan, mana sut'i enfoqueta allichantaq. Huk kamachiywan ruwakun, manataq ima driverta churanchu.",
+  "focus moves land on target": "enfoque kuyuykuna chimpaman chayan",
+  "drivers installed": "driver churasqa",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Qhawachiy: Razer Kiyopa siq'in mana sut'i, q'iwisqa qallarin, chaymanta kiyoctl straight enfoqueta 197man churan, tukuy siq'i kikinlla rikukunankama."
 }

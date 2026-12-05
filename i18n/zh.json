@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "面向 5-10 岁儿童的创世七天,英语和西班牙语朗读,双人,离线。",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "面向 5-10 岁儿童的《创世记》1-2 章圣经问答,英语和西班牙语。",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "Mac 工具 · 开源驱动",
+  "Mac version · open source driver": "Mac 版 · 开源驱动",
   "Your webcam's controls, back on the Mac.": "把摄像头的控制权带回 Mac。",
   "live checks pass on a real Razer Kiyo": "项实测检查在真实的 Razer Kiyo 上通过",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer 没有为 Kiyo 摄像头提供 Mac 应用,所以对焦、变焦、曝光和白平衡都无法调节。这个工具把它们找回来,可以用命令行或菜单栏应用操作,修复模糊、歪斜的对焦,还能保存设置。现在它还提供一个真正的 Mac 摄像头 Kiyo Pro,Zoom、Teams、Meet 和 FaceTime 都可以选用:这是需要你在 macOS 中允许的系统扩展,绝不是内核扩展。它还增加了设备端特效、隐私总开关和应用允许列表,也适用于其他 USB 摄像头。",
   "frames stay straight in a 120-second check": "在 120 秒检查中画面始终保持水平",
   "kernel extensions installed": "个内核扩展被安装",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "寻找财务主管负责自动化与数据的总监、Controller 或 FP&A 职位。具美国工作资格（F-1 STEM OPT）。",
   "Automation, dashboards and hardened AI agents for your finance process.": "为您的财务流程提供自动化、仪表盘和加固的 AI 智能体。",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "经典版"
+  "Classic version": "经典版",
+  "Kiyo Studio platforms": "Kiyo Studio 平台",
+  "Previous platform": "上一个平台",
+  "Next platform": "下一个平台",
+  "Windows version · open source": "Windows 版 · 开源",
+  "The same controls, now on Windows.": "同样的控制，现在登陆 Windows。",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "同一个 kiyoctl，为 Windows 重新构建。它可读取和设置 18 项摄像头控制，重新插拔后保留你的设置，并修正模糊的对焦。一条命令即可构建，不安装任何驱动。",
+  "focus moves land on target": "对焦移动命中目标",
+  "drivers installed": "安装的驱动",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "演示：Razer Kiyo 画面起初模糊且歪斜，随后 kiyoctl straight 将对焦设为 197，直到整个画面均匀清晰。"
 }

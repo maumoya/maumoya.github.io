@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=ea9c0a3f">
+<link rel="stylesheet" href="../../style.css?v=8e656588">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -517,11 +517,14 @@
       </div>
     </section>
 
-    <section id="kiyo" class="scene project" data-scene="kiyo" aria-labelledby="kiyo-h">
+    <section id="kiyo" class="scene project fam" data-scene="kiyo" aria-label="Plateformes de Kiyo Studio">
+      <div class="wrap fam-nav fx"><button class="fam-arrow" type="button" data-dir="-1" aria-label="Plateforme précédente">‹</button><button class="fam-tab" type="button" aria-controls="kiyo-mac" translate="no">Mac</button><button class="fam-tab" type="button" aria-controls="kiyo-win" translate="no">Windows</button><button class="fam-arrow" type="button" data-dir="1" aria-label="Plateforme suivante">›</button></div>
+      <div class="fam-track" tabindex="0" aria-label="Plateformes de Kiyo Studio">
+        <div id="kiyo-mac" class="fam-slide" data-scene="kiyo" role="group" aria-roledescription="slide" aria-labelledby="kiyo-h">
       <div class="wrap split rev">
         <div class="copy">
-          <p class="eyebrow fx">Outil Mac · pilote open source</p>
-          <h3 id="kiyo-h" class="fx">Kiyo Studio for Mac</h3>
+          <p class="eyebrow fx">Version Mac · pilote open source</p>
+          <h3 id="kiyo-h" class="fx">Kiyo Studio</h3>
           <p class="tag fx">Les réglages de votre webcam, de retour sur le Mac.</p>
           <p class="fx">Razer ne propose aucune app Mac pour la webcam Kiyo : la mise au point, le zoom, l'exposition et la balance des blancs restent donc hors de portée. Cet outil vous les rend, en ligne de commande ou depuis une app de la barre des menus, corrige la mise au point floue et de travers et enregistre vos réglages. Il fournit désormais une vraie caméra Mac, Kiyo Pro, que Zoom, Teams, Meet et FaceTime peuvent choisir : une extension système que macOS vous demande d'autoriser, jamais une extension du noyau. Il ajoute des effets sur l'appareil, un interrupteur de confidentialité et une liste d'apps autorisées, et fonctionne aussi avec d'autres webcams USB.</p>
           <dl class="stats fx">
@@ -533,9 +536,34 @@
         </div>
         <figure class="media fx-media">
           <div class="screen wide">
+            <span class="os-logo" role="img" aria-label="macOS" translate="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></span>
             <img src="../../media/kiyo-studio-demo.gif" width="760" height="422" loading="lazy" alt="Démo : l&#x27;image de la Razer Kiyo commence floue et de travers, kiyoctl straight règle la mise au point à 197 jusqu&#x27;à ce que toutes les zones de l&#x27;image soient nettes, puis un contrôle de maintien en direct garde chaque image droite.">
           </div>
         </figure>
+      </div>
+        </div>
+        <div id="kiyo-win" class="fam-slide" data-scene="kiyowin" role="group" aria-roledescription="slide" aria-labelledby="kiyo-win-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">Version Windows · open source</p>
+          <h3 id="kiyo-win-h" class="fx">Kiyo Studio</h3>
+          <p class="tag fx">Les mêmes réglages, désormais sur Windows.</p>
+          <p class="fx">Le même kiyoctl, reconstruit pour Windows. Il lit et règle 18 commandes de la caméra, garde vos réglages après un rebranchement et corrige la mise au point floue. Une seule commande le compile, et il n'installe aucun pilote.</p>
+          <dl class="stats fx">
+            <div><dt>tests en direct réussis sur une vraie Razer Kiyo</dt><dd>9/9</dd></div>
+            <div><dt>mises au point qui atteignent la cible</dt><dd>3/3</dd></div>
+            <div><dt>pilotes installés</dt><dd>0</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/Kiyo-Studio-WIN">Voir le dépôt</a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <span class="os-logo" role="img" aria-label="Windows" translate="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M0 0h11.4v11.4H0zM12.6 0H24v11.4H12.6zM0 12.6h11.4V24H0zM12.6 12.6H24V24H12.6z"/></svg></span>
+            <img src="../../media/kiyo-win-demo.gif" width="760" height="422" loading="lazy" alt="Démo : l&#x27;image de la Razer Kiyo commence floue et de travers, puis kiyoctl straight règle la mise au point sur 197 jusqu&#x27;à ce que toute l&#x27;image soit uniforme.">
+          </div>
+        </figure>
+      </div>
+        </div>
       </div>
     </section>
 
@@ -716,7 +744,7 @@
   <p>© 2026 Mauricio Moya · Open source sous licence MIT · Aucun traçage, aucun cookie.</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=9cb641f2" defer></script>
+<script src="../../search.js?v=552e23cd" defer></script>
 <script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>

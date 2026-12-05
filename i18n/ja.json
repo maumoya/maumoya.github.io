@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "5〜10歳向けの天地創造の7日間を、英語とスペイン語で読み上げ。2人プレイ、オフライン。",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "5〜10歳向けの創世記1〜2章の聖書クイズ。英語とスペイン語対応。",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "Mac ツール · オープンソースのドライバー",
+  "Mac version · open source driver": "Mac 版 · オープンソースのドライバー",
   "Your webcam's controls, back on the Mac.": "ウェブカメラの操作を、Mac に取り戻す。",
   "live checks pass on a real Razer Kiyo": "件の実機チェックが本物の Razer Kiyo で合格",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer は Kiyo ウェブカメラ用の Mac アプリを提供していないため、フォーカス、ズーム、露出、ホワイトバランスを調整できません。このツールは、コマンドラインまたはメニューバーアプリからそれらを取り戻し、ぼやけて傾いたフォーカスを修正し、設定を保存します。さらに本物の Mac カメラ Kiyo Pro を提供し、Zoom、Teams、Meet、FaceTime から選べます。macOS が許可を求めるシステム拡張であり、カーネル拡張ではありません。デバイス上のエフェクト、プライバシー用の緊急停止スイッチ、アプリの許可リストも加わり、ほかの USB ウェブカメラでも動作します。",
   "frames stay straight in a 120-second check": "120 秒のチェックでもフレームがまっすぐに保たれる",
   "kernel extensions installed": "個のカーネル拡張をインストール",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "財務が自動化とデータを担うディレクター、コントローラー、FP&A のポジションを希望。米国での就労許可あり(F-1 STEM OPT)。",
   "Automation, dashboards and hardened AI agents for your finance process.": "貴社の財務プロセスに、自動化、ダッシュボード、堅牢な AI エージェントを提供します。",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "クラシック版"
+  "Classic version": "クラシック版",
+  "Kiyo Studio platforms": "Kiyo Studio のプラットフォーム",
+  "Previous platform": "前のプラットフォーム",
+  "Next platform": "次のプラットフォーム",
+  "Windows version · open source": "Windows 版 · オープンソース",
+  "The same controls, now on Windows.": "同じ操作が、Windows でも。",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "同じ kiyoctl を Windows 向けに作り直しました。18 項目のカメラ設定を読み書きし、挿し直した後も設定を保ち、ぼやけたピントを直します。コマンド 1 つでビルドでき、ドライバーは一切インストールしません。",
+  "focus moves land on target": "目標に届いたピント移動",
+  "drivers installed": "インストールされたドライバー",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "デモ：Razer Kiyo の映像は最初ぼやけて傾いていますが、kiyoctl straight がピントを 197 に合わせ、画面全体が均一になるまで調整します。"
 }

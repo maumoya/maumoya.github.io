@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "เจ็ดวันแห่งการทรงสร้างสำหรับเด็ก 5-10 ขวบ อ่านออกเสียงเป็นภาษาอังกฤษและสเปน เล่นสองคน ออฟไลน์",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "เกมตอบคำถามพระคัมภีร์สำหรับเด็ก 5-10 ขวบ เรื่องปฐมกาล 1-2 เป็นภาษาอังกฤษและสเปน",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "เครื่องมือสำหรับ Mac · ไดรเวอร์โอเพนซอร์ส",
+  "Mac version · open source driver": "เวอร์ชัน Mac · ไดรเวอร์โอเพนซอร์ส",
   "Your webcam's controls, back on the Mac.": "ตัวควบคุมเว็บแคมของคุณ กลับมาบน Mac",
   "live checks pass on a real Razer Kiyo": "การตรวจสอบสดผ่านบน Razer Kiyo ของจริง",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer ไม่มีแอป Mac สำหรับเว็บแคม Kiyo ทำให้ปรับโฟกัส ซูม การรับแสง และไวต์บาลานซ์ไม่ได้ เครื่องมือนี้นำกลับมาให้ ผ่านบรรทัดคำสั่งหรือแอปบนแถบเมนู แก้โฟกัสที่เบลอและเอียง และบันทึกการตั้งค่าของคุณ ตอนนี้ยังมีกล้อง Mac ตัวจริงอย่าง Kiyo Pro ให้ Zoom, Teams, Meet และ FaceTime เลือกใช้ได้ เป็น system extension ที่ macOS ขอให้คุณอนุญาต ไม่ใช่ส่วนขยายเคอร์เนล เพิ่มเอฟเฟกต์บนอุปกรณ์ สวิตช์ปิดฉุกเฉินเพื่อความเป็นส่วนตัว และรายการแอปที่อนุญาต และใช้กับเว็บแคม USB อื่นได้ด้วย",
   "frames stay straight in a 120-second check": "เฟรมยังตรงในการตรวจสอบ 120 วินาที",
   "kernel extensions installed": "ส่วนขยายเคอร์เนลที่ติดตั้ง",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "ตำแหน่งผู้อำนวยการ คอนโทรลเลอร์ หรือ FP&A ที่ฝ่ายการเงินเป็นเจ้าของระบบอัตโนมัติและข้อมูล มีสิทธิ์ทำงานในสหรัฐฯ (F-1 STEM OPT)",
   "Automation, dashboards and hardened AI agents for your finance process.": "ระบบอัตโนมัติ แดชบอร์ด และเอเจนต์ AI ที่เสริมความปลอดภัยสำหรับกระบวนการการเงินของคุณ",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "เวอร์ชันคลาสสิก"
+  "Classic version": "เวอร์ชันคลาสสิก",
+  "Kiyo Studio platforms": "แพลตฟอร์มของ Kiyo Studio",
+  "Previous platform": "แพลตฟอร์มก่อนหน้า",
+  "Next platform": "แพลตฟอร์มถัดไป",
+  "Windows version · open source": "เวอร์ชัน Windows · โอเพนซอร์ส",
+  "The same controls, now on Windows.": "การควบคุมเดิม ตอนนี้บน Windows",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "kiyoctl ตัวเดิม สร้างใหม่สำหรับ Windows อ่านและตั้งค่าการควบคุมกล้อง 18 รายการ เก็บการตั้งค่าไว้หลังเสียบใหม่ และแก้โฟกัสที่เบลอ สร้างได้ด้วยคำสั่งเดียว และไม่ติดตั้งไดรเวอร์ใด ๆ",
+  "focus moves land on target": "การขยับโฟกัสที่เข้าเป้า",
+  "drivers installed": "ไดรเวอร์ที่ติดตั้ง",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "เดโม: ภาพจาก Razer Kiyo เริ่มต้นเบลอและเอียง จากนั้น kiyoctl straight ตั้งโฟกัสที่ 197 จนทั้งเฟรมดูเท่ากัน"
 }

@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "Ang pitong araw ng Paglikha para sa mga batang 5-10, binabasa nang malakas sa Ingles at Espanyol, para sa dalawang manlalaro, offline.",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Bible trivia para sa mga batang 5-10 tungkol sa Genesis 1-2, sa Ingles at Espanyol.",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "Tool para sa Mac · open source na driver",
+  "Mac version · open source driver": "Bersyon para sa Mac · open source na driver",
   "Your webcam's controls, back on the Mac.": "Ang mga kontrol ng webcam mo, balik sa Mac.",
   "live checks pass on a real Razer Kiyo": "live na pagsusuri ang pumasa sa totoong Razer Kiyo",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Walang Mac app ang Razer para sa Kiyo webcam, kaya hindi maabot ang focus, zoom, exposure at white balance nito. Ibinabalik ng tool na ito ang mga iyon, mula sa command line o sa isang menu-bar app, inaayos ang malabo at baluktot na focus, at sine-save ang mga setting mo. Nagbibigay na rin ito ng tunay na Mac camera, ang Kiyo Pro, na mapipili ng Zoom, Teams, Meet at FaceTime: isang system extension na hihilingin ng macOS na payagan mo, hindi kailanman kernel extension. Nagdaragdag ito ng mga effect sa device, isang privacy kill switch at isang allow-list ng mga app, at gumagana rin ito sa ibang USB webcam.",
   "frames stay straight in a 120-second check": "nananatiling tuwid ang mga frame sa 120-segundong check",
   "kernel extensions installed": "kernel extension na na-install",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Mga posisyong Director, Controller o FP&A kung saan hawak ng pananalapi ang automation at datos. May awtorisasyong magtrabaho sa US (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Automation, mga dashboard at pinatibay na AI agent para sa iyong proseso sa pananalapi.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Klasikong bersyon"
+  "Classic version": "Klasikong bersyon",
+  "Kiyo Studio platforms": "Mga platform ng Kiyo Studio",
+  "Previous platform": "Nakaraang platform",
+  "Next platform": "Susunod na platform",
+  "Windows version · open source": "Bersyon para sa Windows · open source",
+  "The same controls, now on Windows.": "Parehong mga kontrol, ngayon sa Windows.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Ang parehong kiyoctl, binuo muli para sa Windows. Binabasa at itinatakda nito ang 18 kontrol ng camera, pinapanatili ang settings mo pagkatapos isaksak muli at inaayos ang malabong focus. Isang command lang ang bumubuo nito, at wala itong ini-install na driver.",
+  "focus moves land on target": "mga galaw ng focus na tumatama sa target",
+  "drivers installed": "mga driver na naka-install",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: malabo at tabingi ang larawan ng Razer Kiyo sa simula, saka itinatakda ng kiyoctl straight ang focus sa 197 hanggang pantay ang buong frame."
 }

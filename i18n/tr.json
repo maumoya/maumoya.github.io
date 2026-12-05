@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "5-10 yaş çocuklar için Yaratılış'ın yedi günü, İngilizce ve İspanyolca sesli okunur, iki oyunculu, çevrimdışı.",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "5-10 yaş çocuklar için Yaratılış 1-2 üzerine İncil bilgi yarışması, İngilizce ve İspanyolca.",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "Mac aracı · açık kaynak sürücü",
+  "Mac version · open source driver": "Mac sürümü · açık kaynak sürücü",
   "Your webcam's controls, back on the Mac.": "Web kameranızın kontrolleri yeniden Mac'te.",
   "live checks pass on a real Razer Kiyo": "canlı kontrol gerçek bir Razer Kiyo'da geçti",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer'ın Kiyo web kamerası için bir Mac uygulaması yok; bu yüzden odak, yakınlaştırma, pozlama ve beyaz dengesi erişilemez kalıyor. Bu araç onları komut satırından veya bir menü çubuğu uygulamasından geri verir, bulanık ve eğri odağı düzeltir ve ayarlarınızı kaydeder. Artık gerçek bir Mac kamerası olan Kiyo Pro'yu da sunuyor; Zoom, Teams, Meet ve FaceTime bunu seçebilir: macOS'un izin vermenizi istediği bir sistem uzantısı, asla bir çekirdek uzantısı değil. Cihaz üzerinde efektler, bir gizlilik kesme anahtarı ve bir uygulama izin listesi ekler; diğer USB web kameralarında da çalışır.",
   "frames stay straight in a 120-second check": "120 saniyelik bir kontrolde kareler düz kalıyor",
   "kernel extensions installed": "çekirdek uzantısı kuruldu",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Finansın otomasyon ve verinin sahibi olduğu direktör, kontrolör veya FP&A rolleri. ABD'de çalışma izni var (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Finans süreciniz için otomasyon, panolar ve sağlamlaştırılmış yapay zekâ ajanları.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Klasik sürüm"
+  "Classic version": "Klasik sürüm",
+  "Kiyo Studio platforms": "Kiyo Studio platformları",
+  "Previous platform": "Önceki platform",
+  "Next platform": "Sonraki platform",
+  "Windows version · open source": "Windows sürümü · açık kaynak",
+  "The same controls, now on Windows.": "Aynı kontroller, artık Windows'ta.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Aynı kiyoctl, Windows için yeniden derlendi. 18 kamera kontrolünü okur ve ayarlar, yeniden takınca ayarlarınızı korur ve bulanık odağı düzeltir. Tek komutla derlenir ve hiçbir sürücü kurmaz.",
+  "focus moves land on target": "hedefe ulaşan odak hareketleri",
+  "drivers installed": "kurulan sürücü",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: Razer Kiyo görüntüsü önce bulanık ve eğik başlar, ardından kiyoctl straight odağı tüm kare eşit görünene kadar 197'ye ayarlar."
 }

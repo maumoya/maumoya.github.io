@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "Tujuh hari Penciptaan untuk anak usia 5-10 tahun, dibacakan dalam bahasa Inggris dan Spanyol, untuk dua pemain, offline.",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Kuis Alkitab untuk anak usia 5-10 tahun tentang Kejadian 1-2, dalam bahasa Inggris dan Spanyol.",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "Alat Mac · driver sumber terbuka",
+  "Mac version · open source driver": "Versi Mac · driver sumber terbuka",
   "Your webcam's controls, back on the Mac.": "Kontrol webcam Anda, kembali di Mac.",
   "live checks pass on a real Razer Kiyo": "pemeriksaan langsung lulus pada Razer Kiyo asli",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer tidak punya aplikasi Mac untuk webcam Kiyo, sehingga fokus, zoom, eksposur, dan white balance tidak terjangkau. Alat ini mengembalikannya, lewat baris perintah atau aplikasi bilah menu, memperbaiki fokus yang buram dan miring, serta menyimpan pengaturan Anda. Kini alat ini menyertakan kamera Mac sungguhan, Kiyo Pro, yang bisa dipilih Zoom, Teams, Meet, dan FaceTime: ekstensi sistem yang diminta macOS untuk Anda izinkan, bukan ekstensi kernel. Alat ini menambahkan efek di perangkat, sakelar pemutus privasi, dan daftar izin aplikasi, serta bekerja pada webcam USB lain juga.",
   "frames stay straight in a 120-second check": "bingkai tetap lurus dalam pengecekan 120 detik",
   "kernel extensions installed": "ekstensi kernel terpasang",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Peran Direktur, controller, atau FP&A di mana keuangan memegang otomasi dan data. Berizin kerja di AS (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Otomasi, dasbor, dan agen AI yang diperkuat untuk proses keuangan Anda.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Versi klasik"
+  "Classic version": "Versi klasik",
+  "Kiyo Studio platforms": "Platform Kiyo Studio",
+  "Previous platform": "Platform sebelumnya",
+  "Next platform": "Platform berikutnya",
+  "Windows version · open source": "Versi Windows · sumber terbuka",
+  "The same controls, now on Windows.": "Kontrol yang sama, kini di Windows.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "kiyoctl yang sama, dibangun ulang untuk Windows. Alat ini membaca dan mengatur 18 kontrol kamera, menyimpan pengaturan Anda setelah dicolok ulang, dan meluruskan fokus yang buram. Satu perintah membangunnya, dan tidak memasang driver apa pun.",
+  "focus moves land on target": "gerakan fokus yang tepat sasaran",
+  "drivers installed": "driver terpasang",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: gambar Razer Kiyo awalnya buram dan miring, lalu kiyoctl straight mengatur fokus ke 197 hingga seluruh bingkai terlihat merata."
 }

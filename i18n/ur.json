@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "5-10 سال کے بچوں کے لیے تخلیق کے سات دن، انگریزی اور ہسپانوی میں بلند آواز سے پڑھے گئے، دو کھلاڑیوں کے لیے، آف لائن۔",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "5-10 سال کے بچوں کے لیے پیدائش 1-2 پر بائبل ٹریویا، انگریزی اور ہسپانوی میں۔",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "Mac ٹول · اوپن سورس ڈرائیور",
+  "Mac version · open source driver": "Mac ورژن · اوپن سورس ڈرائیور",
   "Your webcam's controls, back on the Mac.": "آپ کے ویب کیم کے کنٹرول، واپس Mac پر۔",
   "live checks pass on a real Razer Kiyo": "لائیو جانچیں اصلی Razer Kiyo پر پاس",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer کے پاس Kiyo ویب کیم کے لیے کوئی Mac ایپ نہیں، اس لیے اس کا فوکس، زوم، ایکسپوژر اور وائٹ بیلنس پہنچ سے باہر ہیں۔ یہ ٹول انہیں واپس دیتا ہے، کمانڈ لائن سے یا مینو بار ایپ سے، دھندلے اور ٹیڑھے فوکس کو ٹھیک کرتا ہے اور آپ کی ترتیبات محفوظ کرتا ہے۔ اب یہ ایک حقیقی Mac کیمرا، Kiyo Pro، بھی فراہم کرتا ہے جسے Zoom، Teams، Meet اور FaceTime منتخب کر سکتے ہیں: ایک سسٹم ایکسٹینشن جس کی اجازت دینے کو macOS آپ سے کہتا ہے، کبھی کرنل ایکسٹینشن نہیں۔ یہ ڈیوائس پر ایفیکٹس، ایک پرائیویسی کل سوئچ اور ایپس کی اجازت فہرست شامل کرتا ہے، اور دوسرے USB ویب کیمز پر بھی چلتا ہے۔",
   "frames stay straight in a 120-second check": "120 سیکنڈ کی جانچ میں فریم سیدھے رہتے ہیں",
   "kernel extensions installed": "کرنل ایکسٹینشنز انسٹال ہوئیں",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "ڈائریکٹر، کنٹرولر یا FP&A کے کردار جہاں فنانس آٹومیشن اور ڈیٹا کا ذمہ دار ہو۔ امریکہ میں کام کی اجازت حاصل (F-1 STEM OPT)۔",
   "Automation, dashboards and hardened AI agents for your finance process.": "آپ کے فنانس عمل کے لیے آٹومیشن، ڈیش بورڈز اور محفوظ بنائے گئے اے آئی ایجنٹس۔",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "کلاسک ورژن"
+  "Classic version": "کلاسک ورژن",
+  "Kiyo Studio platforms": "Kiyo Studio پلیٹ فارمز",
+  "Previous platform": "پچھلا پلیٹ فارم",
+  "Next platform": "اگلا پلیٹ فارم",
+  "Windows version · open source": "Windows ورژن · اوپن سورس",
+  "The same controls, now on Windows.": "وہی کنٹرول، اب Windows پر۔",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "وہی kiyoctl، Windows کے لیے دوبارہ بنایا گیا۔ یہ کیمرے کے 18 کنٹرول پڑھتا اور سیٹ کرتا ہے، دوبارہ لگانے کے بعد آپ کی سیٹنگز برقرار رکھتا ہے اور دھندلا فوکس ٹھیک کرتا ہے۔ ایک کمانڈ سے بنتا ہے اور کوئی ڈرائیور انسٹال نہیں کرتا۔",
+  "focus moves land on target": "فوکس کی حرکتیں جو ہدف پر پہنچیں",
+  "drivers installed": "انسٹال شدہ ڈرائیور",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "ڈیمو: Razer Kiyo کی تصویر پہلے دھندلی اور ٹیڑھی ہے، پھر kiyoctl straight فوکس کو 197 پر سیٹ کرتا ہے یہاں تک کہ پورا فریم یکساں نظر آئے۔"
 }

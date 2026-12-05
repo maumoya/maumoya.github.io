@@ -668,10 +668,9 @@
   "The seven days of Creation for kids 5-10, read aloud in English and Spanish, for two players, offline.": "Bảy ngày Sáng Thế dành cho trẻ 5-10 tuổi, đọc to bằng tiếng Anh và tiếng Tây Ban Nha, cho hai người chơi, ngoại tuyến.",
   "Bible trivia for kids 5-10 on Genesis 1-2, in English and Spanish.": "Đố vui Kinh Thánh cho trẻ 5-10 tuổi về Sáng Thế Ký 1-2, bằng tiếng Anh và tiếng Tây Ban Nha.",
   "Kiyo Studio": "Kiyo Studio",
-  "Mac tool · open source driver": "Công cụ cho Mac · trình điều khiển mã nguồn mở",
+  "Mac version · open source driver": "Phiên bản Mac · driver mã nguồn mở",
   "Your webcam's controls, back on the Mac.": "Các điều khiển webcam của bạn, trở lại trên Mac.",
   "live checks pass on a real Razer Kiyo": "lượt kiểm tra trực tiếp đạt trên Razer Kiyo thật",
-  "Kiyo Studio for Mac": "Kiyo Studio for Mac",
   "Razer has no Mac app for the Kiyo webcam, so its focus, zoom, exposure and white balance are out of reach. This tool gives them back, from the command line or a menu-bar app, fixes the blurry, crooked focus and saves your settings. It now ships a real Mac camera, Kiyo Pro, that Zoom, Teams, Meet and FaceTime can pick: a system extension macOS asks you to allow, never a kernel extension. It adds on-device effects, a privacy kill switch and an app allow-list, and works on other USB webcams too.": "Razer không có ứng dụng Mac cho webcam Kiyo, nên lấy nét, thu phóng, phơi sáng và cân bằng trắng đều nằm ngoài tầm với. Công cụ này trả chúng lại, qua dòng lệnh hoặc một ứng dụng trên thanh menu, sửa lỗi lấy nét mờ và lệch, và lưu cài đặt của bạn. Giờ đây nó kèm theo một camera Mac thật, Kiyo Pro, mà Zoom, Teams, Meet và FaceTime có thể chọn: một system extension mà macOS yêu cầu bạn cho phép, không bao giờ là kernel extension. Nó thêm hiệu ứng ngay trên thiết bị, công tắc ngắt vì quyền riêng tư và danh sách ứng dụng được phép, đồng thời cũng chạy với các webcam USB khác.",
   "frames stay straight in a 120-second check": "khung hình vẫn thẳng trong lần kiểm tra 120 giây",
   "kernel extensions installed": "phần mở rộng kernel được cài",
@@ -771,5 +770,14 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Vai trò Giám đốc, Kiểm soát viên hoặc FP&A nơi tài chính sở hữu tự động hóa và dữ liệu. Được phép làm việc tại Hoa Kỳ (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Tự động hóa, bảng điều khiển và tác tử AI được củng cố cho quy trình tài chính của bạn.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Phiên bản cổ điển"
+  "Classic version": "Phiên bản cổ điển",
+  "Kiyo Studio platforms": "Các nền tảng của Kiyo Studio",
+  "Previous platform": "Nền tảng trước",
+  "Next platform": "Nền tảng tiếp theo",
+  "Windows version · open source": "Phiên bản Windows · mã nguồn mở",
+  "The same controls, now on Windows.": "Vẫn những điều khiển ấy, nay trên Windows.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Vẫn là kiyoctl, được xây dựng lại cho Windows. Nó đọc và đặt 18 điều khiển camera, giữ cài đặt của bạn sau khi cắm lại và sửa lấy nét bị mờ. Chỉ một lệnh để build, và không cài driver nào.",
+  "focus moves land on target": "lần chỉnh nét trúng mục tiêu",
+  "drivers installed": "driver được cài",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: hình của Razer Kiyo lúc đầu mờ và lệch, rồi kiyoctl straight đặt lấy nét ở 197 cho đến khi cả khung hình đều nhau."
 }
