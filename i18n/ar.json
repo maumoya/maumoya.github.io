@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "نفس kiyoctl، أُعيد بناؤه لـ Windows. يقرأ ويضبط 18 عنصر تحكم في الكاميرا، ويحتفظ بإعداداتك بعد إعادة التوصيل، ويصلح التركيز الضبابي. يُبنى بأمر واحد ولا يثبّت أي تعريف.",
   "focus moves land on target": "حركات تركيز تصيب الهدف",
   "drivers installed": "التعريفات المثبّتة",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "عرض: تبدأ صورة Razer Kiyo ضبابية ومائلة، ثم يضبط kiyoctl straight التركيز على 197 حتى يبدو الإطار كله متساويًا."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "عرض: تبدأ صورة Razer Kiyo ضبابية ومائلة، ثم يضبط kiyoctl straight التركيز على 197 حتى يبدو الإطار كله متساويًا.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "اعثر على مهارة. لا تثبّت شيئًا.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "مهارة لـ Claude Code تجيب عن «هل توجد مهارة لـ X؟» من المهارات المثبّتة لديك أصلًا. ما يأتي من الخارج يُوسَم بأنه غير موثوق، وفحص للقراءة فقط يبلّغ عن المخاطر في مجلد المهارة قبل أن تثق به. تعمل دون اتصال ولا تثبّت ولا تشغّل أي شيء.",
+  "eval runs passed (67% without the skill)": "تشغيلات التقييم الناجحة (٦٧٪ بدون المهارة)",
+  "seconds per run (61 without the skill)": "ثوانٍ لكل تشغيل (٦١ بدون المهارة)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "عرض: يعثر البحث على مهارة مثبّتة، ثم يبلّغ فحص المجلد عن خطورة عالية في مجلد اختبار؛ لا يُثبَّت ولا يُشغَّل شيء.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "يبحث في المهارات التي لديك، ويوسم ما يأتي من الخارج بأنه غير موثوق ويفحص مخاطر مجلد المهارة. للقراءة فقط، دون اتصال."
 }

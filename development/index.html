@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=8e656588">
+<link rel="stylesheet" href="../style.css?v=72249d3f">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=localStorage.getItem("mm-lang");if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -112,6 +112,7 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +212,12 @@
           <p class="rc-tag">Know your tokens before you compact.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="What this shows"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">Shows context fill, turns left before compaction and what each instruction file and skill costs per call. Read only, offline.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Find a skill. Install nothing.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="What this shows"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -517,6 +524,27 @@
       </div>
     </section>
 
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">Agent skill · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">Find a skill. Install nothing.</p>
+          <p class="fx">A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.</p>
+          <dl class="stats fx">
+            <div><dt>eval runs passed (67% without the skill)</dt><dd>100%</dd></div>
+            <div><dt>seconds per run (61 without the skill)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">View repo</a><a href="https://github.com/maumoya/skill-search/releases">Releases <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="kiyo" class="scene project fam" data-scene="kiyo" aria-label="Kiyo Studio platforms">
       <div class="wrap fam-nav fx"><button class="fam-arrow" type="button" data-dir="-1" aria-label="Previous platform">‹</button><button class="fam-tab" type="button" aria-controls="kiyo-mac" translate="no">Mac</button><button class="fam-tab" type="button" aria-controls="kiyo-win" translate="no">Windows</button><button class="fam-arrow" type="button" data-dir="1" aria-label="Next platform">›</button></div>
       <div class="fam-track" tabindex="0" aria-label="Kiyo Studio platforms">
@@ -744,7 +772,7 @@
   <p>© 2026 Mauricio Moya · Open source under MIT · No tracking, no cookies.</p>
 </footer>
 <script src="../options.js?v=939e4b13" defer></script>
-<script src="../search.js?v=552e23cd" defer></script>
+<script src="../search.js?v=cde705b2" defer></script>
 <script src="../app.js?v=0d916652" defer></script>
 </body>
 </html>

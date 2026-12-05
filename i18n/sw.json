@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "kiyoctl ileile, imejengwa upya kwa Windows. Inasoma na kuweka vidhibiti 18 vya kamera, inahifadhi mipangilio yako baada ya kuichomeka upya na inanyoosha fokasi iliyofifia. Amri moja inaijenga, na haisakinishi kiendeshi chochote.",
   "focus moves land on target": "miondoko ya fokasi inayofika lengo",
   "drivers installed": "viendeshi vilivyosakinishwa",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Onyesho: picha ya Razer Kiyo inaanza ikiwa imefifia na imepinda, kisha kiyoctl straight inaweka fokasi kwenye 197 hadi fremu nzima ionekane sawa."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Onyesho: picha ya Razer Kiyo inaanza ikiwa imefifia na imepinda, kisha kiyoctl straight inaweka fokasi kwenye 197 hadi fremu nzima ionekane sawa.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Tafuta skill. Usisakinishe chochote.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Skill ya Claude Code inayojibu “je, kuna skill ya X?” kutoka kwa ulichokisakinisha tayari. Vitu vya nje huwekewa alama ya kutoaminika, na ukaguzi wa kusoma tu huripoti hatari kwenye folda ya skill kabla hujaiamini. Hufanya kazi nje ya mtandao na haisakinishi wala kuendesha chochote.",
+  "eval runs passed (67% without the skill)": "mizunguko ya tathmini iliyofaulu (67% bila skill)",
+  "seconds per run (61 without the skill)": "sekunde kwa kila mzunguko (61 bila skill)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Onyesho: utafutaji unapata skill iliyosakinishwa, kisha ukaguzi wa folda unaripoti HATARI KUBWA kwenye folda ya majaribio; hakuna kinachosakinishwa wala kuendeshwa.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Hutafuta kwenye skill ulizo nazo tayari, huweka alama ya kutoaminika kwa vya nje na hukagua hatari za folda ya skill. Kusoma tu, nje ya mtandao."
 }

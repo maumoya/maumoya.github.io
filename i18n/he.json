@@ -777,5 +777,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "אותו kiyoctl, נבנה מחדש עבור Windows. הוא קורא וקובע 18 בקרות מצלמה, שומר את ההגדרות שלך אחרי חיבור מחדש ומתקן מיקוד מטושטש. פקודה אחת בונה אותו, והוא לא מתקין שום דרייבר.",
   "focus moves land on target": "תנועות מיקוד שפוגעות ביעד",
   "drivers installed": "דרייברים מותקנים",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "הדגמה: התמונה של Razer Kiyo מתחילה מטושטשת ועקומה, ואז kiyoctl straight קובע את המיקוד על 197 עד שכל הפריים נראה אחיד."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "הדגמה: התמונה של Razer Kiyo מתחילה מטושטשת ועקומה, ואז kiyoctl straight קובע את המיקוד על 197 עד שכל הפריים נראה אחיד.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "מצאו סקיל. אל תתקינו כלום.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "סקיל ל-Claude Code שעונה על «יש סקיל ל-X?» ממה שכבר מותקן אצלכם. מה שמגיע מבחוץ מסומן כלא מהימן, ובדיקה לקריאה בלבד מדווחת על סיכונים בתיקיית סקיל לפני שתסמכו עליה. היא פועלת ללא חיבור ולעולם לא מתקינה או מריצה דבר.",
+  "eval runs passed (67% without the skill)": "ריצות הערכה שעברו (67% בלי הסקיל)",
+  "seconds per run (61 without the skill)": "שניות לכל ריצה (61 בלי הסקיל)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "הדגמה: חיפוש מוצא סקיל מותקן, ואז בדיקת התיקייה מדווחת על סיכון גבוה בתיקיית בדיקה; דבר לא מותקן ולא מורץ.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "מחפש בסקילים שכבר יש לכם, מסמן ממצאים מבחוץ כלא מהימנים ובודק סיכונים בתיקיית סקיל. לקריאה בלבד, ללא חיבור."
 }

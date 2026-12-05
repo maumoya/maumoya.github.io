@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Тот же kiyoctl, пересобранный для Windows. Он читает и задаёт 18 параметров камеры, сохраняет ваши настройки после переподключения и исправляет размытый фокус. Собирается одной командой и не устанавливает никаких драйверов.",
   "focus moves land on target": "перемещения фокуса, попавшие в цель",
   "drivers installed": "установленных драйверов",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Демо: изображение Razer Kiyo сначала размытое и перекошенное, затем kiyoctl straight ставит фокус на 197, пока весь кадр не станет ровным."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Демо: изображение Razer Kiyo сначала размытое и перекошенное, затем kiyoctl straight ставит фокус на 197, пока весь кадр не станет ровным.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Найдите навык. Ничего не устанавливайте.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Навык для Claude Code, который отвечает на вопрос «есть ли навык для X?» по тому, что у вас уже установлено. Всё, что найдено снаружи, помечается как недоверенное, а проверка только на чтение сообщает о рисках в папке навыка, прежде чем вы ей доверитесь. Работает офлайн и ничего не устанавливает и не запускает.",
+  "eval runs passed (67% without the skill)": "пройдено прогонов оценки (67% без навыка)",
+  "seconds per run (61 without the skill)": "секунд на прогон (61 без навыка)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Демо: поиск находит установленный навык, затем проверка папки сообщает о ВЫСОКОМ РИСКЕ в тестовой папке; ничего не устанавливается и не запускается.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Ищет среди уже имеющихся навыков, помечает найденное снаружи как недоверенное и проверяет папку навыка на риски. Только чтение, офлайн."
 }

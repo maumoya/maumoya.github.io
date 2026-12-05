@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Aynı kiyoctl, Windows için yeniden derlendi. 18 kamera kontrolünü okur ve ayarlar, yeniden takınca ayarlarınızı korur ve bulanık odağı düzeltir. Tek komutla derlenir ve hiçbir sürücü kurmaz.",
   "focus moves land on target": "hedefe ulaşan odak hareketleri",
   "drivers installed": "kurulan sürücü",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: Razer Kiyo görüntüsü önce bulanık ve eğik başlar, ardından kiyoctl straight odağı tüm kare eşit görünene kadar 197'ye ayarlar."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: Razer Kiyo görüntüsü önce bulanık ve eğik başlar, ardından kiyoctl straight odağı tüm kare eşit görünene kadar 197'ye ayarlar.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Bir skill bul. Hiçbir şey kurma.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Claude Code için, “X için bir skill var mı?” sorusunu zaten kurduklarınızdan yanıtlayan bir skill. Dışarıdan bulunanlar güvenilmez olarak etiketlenir ve salt okunur bir denetim, siz güvenmeden önce skill klasöründeki riskleri bildirir. Çevrimdışı çalışır ve hiçbir şeyi kurmaz ya da çalıştırmaz.",
+  "eval runs passed (67% without the skill)": "geçen değerlendirme çalıştırmaları (skill olmadan %67)",
+  "seconds per run (61 without the skill)": "çalıştırma başına saniye (skill olmadan 61)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: bir arama kurulu bir skill bulur, ardından klasör denetimi bir test klasöründe YÜKSEK RİSK bildirir; hiçbir şey kurulmaz ya da çalıştırılmaz.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Zaten sahip olduğunuz skill'lerde arar, dışarıdan bulunanları güvenilmez diye etiketler ve bir skill klasörünün risklerini denetler. Salt okunur, çevrimdışı."
 }

@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Vẫn là kiyoctl, được xây dựng lại cho Windows. Nó đọc và đặt 18 điều khiển camera, giữ cài đặt của bạn sau khi cắm lại và sửa lấy nét bị mờ. Chỉ một lệnh để build, và không cài driver nào.",
   "focus moves land on target": "lần chỉnh nét trúng mục tiêu",
   "drivers installed": "driver được cài",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: hình của Razer Kiyo lúc đầu mờ và lệch, rồi kiyoctl straight đặt lấy nét ở 197 cho đến khi cả khung hình đều nhau."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: hình của Razer Kiyo lúc đầu mờ và lệch, rồi kiyoctl straight đặt lấy nét ở 197 cho đến khi cả khung hình đều nhau.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Tìm một skill. Không cài gì cả.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Một skill cho Claude Code trả lời “có skill nào cho X không?” từ những gì bạn đã cài. Thứ tìm được từ bên ngoài được gắn nhãn không đáng tin, và một bước kiểm tra chỉ đọc báo các rủi ro trong thư mục skill trước khi bạn tin nó. Chạy ngoại tuyến và không bao giờ cài hay chạy bất cứ thứ gì.",
+  "eval runs passed (67% without the skill)": "lượt chạy đánh giá đạt (67% khi không có skill)",
+  "seconds per run (61 without the skill)": "giây mỗi lượt chạy (61 khi không có skill)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: một lần tìm thấy skill đã cài, rồi bước kiểm tra thư mục báo RỦI RO CAO trên một thư mục thử; không có gì được cài hay chạy.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Tìm trong các skill bạn đã có, gắn nhãn không đáng tin cho thứ từ bên ngoài và kiểm tra rủi ro của thư mục skill. Chỉ đọc, ngoại tuyến."
 }

@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "I hen kiyoctl, adcarnen an Windows. Gennas ar tegi 18 tûr en-hen, heria lîn tegil ab ad-govad, ar tortha i hîth lithui. Pedo min ganna, ar driver ú-panna.",
   "focus moves land on target": "tegil hîth i nadha i nîr",
   "drivers installed": "driver panen",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Tíriel: i emmen Razer Kiyo lithui ar raeg, ar kiyoctl straight panna i hîth na 197 tenn i emmen pân thenin."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Tíriel: i emmen Razer Kiyo lithui ar raeg, ar kiyoctl straight panna i hîth na 197 tenn i emmen pân thenin.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Cenio dagor. Ú-vedo ni.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Dagor ven Claude Code ar nin «Ma ennyn dagor an X?» o ethir ci vedant ndagor. I vae o nin ná lom ú-nathren, ar thiad pedo-ar-cened presta ven dagor-bar nó nathlam ha vedo. Cheno ú nórnen ar ú-vedo ar ú-nordo ni.",
+  "eval runs passed (67% without the skill)": "nordaid cenia (67% ú dagor)",
+  "seconds per run (61 without the skill)": "lefnaid ar nordo (61 ú dagor)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Cened: ceniad canna dagor vedant, tho thiad dagor-bar cened haer; ni ú-vedo ar ú-nordo.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Cenio dagor ci vedant, lom i vae o nin ná ú-nathren ar thiad dagor-bar. Pedo-ar-cened, ú nórnen."
 }

@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "वही kiyoctl, Windows के लिए फिर से बनाया गया। यह 18 कैमरा कंट्रोल पढ़ता और सेट करता है, दोबारा प्लग करने के बाद आपकी सेटिंग्स बनाए रखता है और धुंधला फ़ोकस ठीक करता है। एक कमांड से बनता है और कोई ड्राइवर इंस्टॉल नहीं करता।",
   "focus moves land on target": "फ़ोकस मूव जो लक्ष्य पर पहुँचे",
   "drivers installed": "इंस्टॉल किए गए ड्राइवर",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "डेमो: Razer Kiyo की तस्वीर पहले धुंधली और टेढ़ी है, फिर kiyoctl straight फ़ोकस को 197 पर सेट करता है जब तक पूरा फ़्रेम एक समान न दिखे।"
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "डेमो: Razer Kiyo की तस्वीर पहले धुंधली और टेढ़ी है, फिर kiyoctl straight फ़ोकस को 197 पर सेट करता है जब तक पूरा फ़्रेम एक समान न दिखे।",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "स्किल खोजें। कुछ इंस्टॉल न करें।",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Claude Code की एक स्किल जो “क्या X के लिए कोई स्किल है?” का जवाब आपके पहले से इंस्टॉल स्किल्स से देती है। बाहर से मिली चीज़ें अविश्वसनीय चिह्नित होती हैं, और भरोसा करने से पहले केवल-पढ़ने वाली जाँच स्किल फ़ोल्डर के जोखिम बताती है। यह ऑफ़लाइन चलती है और कुछ भी इंस्टॉल या रन नहीं करती।",
+  "eval runs passed (67% without the skill)": "इवल रन पास हुए (स्किल के बिना 67%)",
+  "seconds per run (61 without the skill)": "प्रति रन सेकंड (स्किल के बिना 61)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "डेमो: खोज एक इंस्टॉल स्किल ढूँढती है, फिर फ़ोल्डर जाँच एक टेस्ट फ़ोल्डर पर HIGH RISK बताती है; कुछ भी इंस्टॉल या रन नहीं होता।",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "आपके पास पहले से मौजूद स्किल्स में खोजती है, बाहर से मिली चीज़ों को अविश्वसनीय चिह्नित करती है और स्किल फ़ोल्डर के जोखिम जाँचती है। केवल-पढ़ना, ऑफ़लाइन।"
 }

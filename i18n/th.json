@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "kiyoctl ตัวเดิม สร้างใหม่สำหรับ Windows อ่านและตั้งค่าการควบคุมกล้อง 18 รายการ เก็บการตั้งค่าไว้หลังเสียบใหม่ และแก้โฟกัสที่เบลอ สร้างได้ด้วยคำสั่งเดียว และไม่ติดตั้งไดรเวอร์ใด ๆ",
   "focus moves land on target": "การขยับโฟกัสที่เข้าเป้า",
   "drivers installed": "ไดรเวอร์ที่ติดตั้ง",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "เดโม: ภาพจาก Razer Kiyo เริ่มต้นเบลอและเอียง จากนั้น kiyoctl straight ตั้งโฟกัสที่ 197 จนทั้งเฟรมดูเท่ากัน"
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "เดโม: ภาพจาก Razer Kiyo เริ่มต้นเบลอและเอียง จากนั้น kiyoctl straight ตั้งโฟกัสที่ 197 จนทั้งเฟรมดูเท่ากัน",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "ค้นหาสกิล ไม่ต้องติดตั้งอะไร",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "สกิลสำหรับ Claude Code ที่ตอบคำถาม “มีสกิลสำหรับ X ไหม” จากสิ่งที่คุณติดตั้งไว้แล้ว ของที่หามาจากภายนอกจะถูกติดป้ายว่าไม่น่าเชื่อถือ และการตรวจแบบอ่านอย่างเดียวจะรายงานความเสี่ยงในโฟลเดอร์สกิลก่อนที่คุณจะไว้ใจ ทำงานแบบออฟไลน์และไม่เคยติดตั้งหรือรันอะไรเลย",
+  "eval runs passed (67% without the skill)": "รอบประเมินที่ผ่าน (67% เมื่อไม่มีสกิล)",
+  "seconds per run (61 without the skill)": "วินาทีต่อรอบ (61 เมื่อไม่มีสกิล)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "เดโม: การค้นหาพบสกิลที่ติดตั้งไว้ จากนั้นการตรวจโฟลเดอร์รายงานความเสี่ยงสูงในโฟลเดอร์ทดสอบ ไม่มีอะไรถูกติดตั้งหรือรัน",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "ค้นในสกิลที่คุณมีอยู่แล้ว ติดป้ายของจากภายนอกว่าไม่น่าเชื่อถือ และตรวจความเสี่ยงของโฟลเดอร์สกิล อ่านอย่างเดียว ออฟไลน์"
 }

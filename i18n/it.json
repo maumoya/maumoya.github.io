@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Lo stesso kiyoctl, ricostruito per Windows. Legge e imposta 18 controlli della videocamera, mantiene le impostazioni dopo averla ricollegata e corregge la messa a fuoco sfocata. Si compila con un solo comando e non installa alcun driver.",
   "focus moves land on target": "spostamenti di messa a fuoco che centrano l'obiettivo",
   "drivers installed": "driver installati",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: l'immagine della Razer Kiyo parte sfocata e storta, poi kiyoctl straight imposta la messa a fuoco a 197 finché tutto il fotogramma appare uniforme."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: l'immagine della Razer Kiyo parte sfocata e storta, poi kiyoctl straight imposta la messa a fuoco a 197 finché tutto il fotogramma appare uniforme.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Trova una skill. Non installare nulla.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Una skill per Claude Code che risponde a «esiste una skill per X?» partendo da ciò che hai già installato. Quello che arriva da fuori è etichettato come non affidabile, e un controllo in sola lettura segnala i rischi di una cartella di skill prima che tu ti fidi. Funziona offline e non installa né esegue mai nulla.",
+  "eval runs passed (67% without the skill)": "esecuzioni di valutazione superate (67% senza la skill)",
+  "seconds per run (61 without the skill)": "secondi per esecuzione (61 senza la skill)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: una ricerca trova una skill installata, poi il controllo della cartella segnala RISCHIO ALTO su una cartella di prova; nulla viene installato o eseguito.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Cerca tra le skill che hai già, etichetta come non affidabile ciò che arriva da fuori e controlla i rischi di una cartella di skill. Sola lettura, offline."
 }

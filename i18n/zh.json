@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "同一个 kiyoctl，为 Windows 重新构建。它可读取和设置 18 项摄像头控制，重新插拔后保留你的设置，并修正模糊的对焦。一条命令即可构建，不安装任何驱动。",
   "focus moves land on target": "对焦移动命中目标",
   "drivers installed": "安装的驱动",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "演示：Razer Kiyo 画面起初模糊且歪斜，随后 kiyoctl straight 将对焦设为 197，直到整个画面均匀清晰。"
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "演示：Razer Kiyo 画面起初模糊且歪斜，随后 kiyoctl straight 将对焦设为 197，直到整个画面均匀清晰。",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "找技能,什么都不装。",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "一个 Claude Code 技能:先从你已安装的技能里回答“有没有做 X 的技能?”。外部找到的一律标为不可信,并在你信任之前,用只读检查报告技能文件夹里的风险。离线运行,从不安装或运行任何东西。",
+  "eval runs passed (67% without the skill)": "评测通过率(不用该技能为 67%)",
+  "seconds per run (61 without the skill)": "每次运行的秒数(不用该技能为 61)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "演示:搜索找到一个已安装的技能,随后文件夹检查在测试文件夹上报告高风险;没有安装或运行任何东西。",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "搜索你已有的技能,把外部找到的标为不可信,并检查技能文件夹的风险。只读,离线。"
 }

@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "같은 kiyoctl을 Windows용으로 다시 만들었습니다. 카메라 설정 18가지를 읽고 바꾸며, 다시 꽂은 뒤에도 설정을 유지하고 흐린 초점을 바로잡습니다. 명령 하나로 빌드되고 드라이버는 하나도 설치하지 않습니다.",
   "focus moves land on target": "목표에 도달한 초점 이동",
   "drivers installed": "설치된 드라이버",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "데모: Razer Kiyo 화면이 처음에는 흐리고 기울어져 있다가, kiyoctl straight가 초점을 197로 맞춰 화면 전체가 고르게 보일 때까지 조정합니다."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "데모: Razer Kiyo 화면이 처음에는 흐리고 기울어져 있다가, kiyoctl straight가 초점을 197로 맞춰 화면 전체가 고르게 보일 때까지 조정합니다.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "스킬을 찾으세요. 아무것도 설치하지 마세요.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "“X용 스킬이 있나요?”라는 질문에 이미 설치된 스킬로 답하는 Claude Code용 스킬입니다. 외부에서 찾은 것은 신뢰할 수 없음으로 표시하고, 믿기 전에 읽기 전용 검사로 스킬 폴더의 위험을 알려 줍니다. 오프라인으로 작동하며 아무것도 설치하거나 실행하지 않습니다.",
+  "eval runs passed (67% without the skill)": "통과한 평가 실행(스킬 없이는 67%)",
+  "seconds per run (61 without the skill)": "실행당 초(스킬 없이는 61)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "데모: 검색이 설치된 스킬을 찾고, 폴더 검사가 테스트 폴더에서 높은 위험을 보고합니다. 아무것도 설치되거나 실행되지 않습니다.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "이미 가진 스킬에서 검색하고, 외부에서 찾은 것을 신뢰할 수 없음으로 표시하며, 스킬 폴더의 위험을 검사합니다. 읽기 전용, 오프라인."
 }

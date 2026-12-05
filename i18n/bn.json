@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "একই kiyoctl, Windows-এর জন্য নতুন করে তৈরি। এটি ক্যামেরার 18টি কন্ট্রোল পড়ে ও সেট করে, আবার প্লাগ করার পরেও আপনার সেটিংস রাখে এবং ঝাপসা ফোকাস ঠিক করে। একটি কমান্ডে তৈরি হয়, আর কোনো ড্রাইভার ইনস্টল করে না।",
   "focus moves land on target": "ফোকাস মুভ যা লক্ষ্যে পৌঁছায়",
   "drivers installed": "ইনস্টল করা ড্রাইভার",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "ডেমো: Razer Kiyo-র ছবি শুরুতে ঝাপসা ও বাঁকা, তারপর kiyoctl straight ফোকাস 197-এ সেট করে যতক্ষণ না পুরো ফ্রেম সমান দেখায়।"
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "ডেমো: Razer Kiyo-র ছবি শুরুতে ঝাপসা ও বাঁকা, তারপর kiyoctl straight ফোকাস 197-এ সেট করে যতক্ষণ না পুরো ফ্রেম সমান দেখায়।",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "স্কিল খুঁজুন। কিছু ইনস্টল করবেন না।",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Claude Code-এর একটি স্কিল, যা «X-এর জন্য কোনো স্কিল আছে কি?» প্রশ্নের উত্তর দেয় আপনার ইতিমধ্যে ইনস্টল করা স্কিল থেকে। বাইরে থেকে পাওয়া জিনিস অবিশ্বস্ত হিসেবে চিহ্নিত হয়, আর আপনি ভরসা করার আগে শুধু-পঠনযোগ্য পরীক্ষা স্কিল ফোল্ডারের ঝুঁকি জানায়। এটি অফলাইনে চলে এবং কখনও কিছু ইনস্টল বা চালায় না।",
+  "eval runs passed (67% without the skill)": "ইভাল রান পাস করেছে (স্কিল ছাড়া ৬৭%)",
+  "seconds per run (61 without the skill)": "প্রতি রানে সেকেন্ড (স্কিল ছাড়া ৬১)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "ডেমো: খোঁজ একটি ইনস্টল করা স্কিল পায়, তারপর ফোল্ডার পরীক্ষা একটি টেস্ট ফোল্ডারে উচ্চ ঝুঁকি জানায়; কিছুই ইনস্টল বা চালানো হয় না।",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "আপনার থাকা স্কিলগুলোতে খোঁজে, বাইরে থেকে পাওয়াগুলো অবিশ্বস্ত হিসেবে চিহ্নিত করে এবং স্কিল ফোল্ডারের ঝুঁকি পরীক্ষা করে। শুধু-পঠনযোগ্য, অফলাইন।"
 }

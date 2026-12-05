@@ -779,5 +779,12 @@
   "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "La sama kiyoctl, rekonstruita por Windows. Ĝi legas kaj agordas 18 kameraajn regilojn, tenas viajn agordojn post rekonekto kaj rektigas malklaran fokuson. Unu komando konstruas ĝin, kaj ĝi instalas neniun pelilon.",
   "focus moves land on target": "fokusaj movoj trafas la celon",
   "drivers installed": "peliloj instalitaj",
-  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: la bildo de la Razer Kiyo komenciĝas malklara kaj kurba, poste kiyoctl straight agordas la fokuson al 197 ĝis la tuta kadro aspektas egala."
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: la bildo de la Razer Kiyo komenciĝas malklara kaj kurba, poste kiyoctl straight agordas la fokuson al 197 ĝis la tuta kadro aspektas egala.",
+  "skill-search": "skill-search",
+  "Find a skill. Install nothing.": "Trovu kapablon. Instalu nenion.",
+  "A skill for Claude Code that answers “is there a skill for X?” from what you already have installed. Outside finds are labelled untrusted, and a read-only check reports risks in a skill folder before you trust it. It runs offline and never installs or runs anything.": "Kapablo por Claude Code, kiu respondas al «ĉu ekzistas kapablo por X?» el tio, kion vi jam instalis. Eksteraj trovaĵoj estas markitaj kiel nefidindaj, kaj nurlega kontrolo raportas riskojn en kapablo-dosierujo antaŭ ol vi fidas ĝin. Ĝi funkcias eksterrete kaj neniam instalas nek rulas ion ajn.",
+  "eval runs passed (67% without the skill)": "sukcesaj taksaj rulaĵoj (67% sen la kapablo)",
+  "seconds per run (61 without the skill)": "sekundoj po rulaĵo (61 sen la kapablo)",
+  "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: serĉo trovas instalitan kapablon, poste la dosieruja kontrolo raportas ALTAN RISKON en provdosierujo; nenio estas instalita nek rulata.",
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Serĉas inter la kapabloj, kiujn vi jam havas, markas eksterajn trovaĵojn kiel nefidindajn kaj kontrolas riskojn en kapablo-dosierujo. Nurlega, eksterreta."
 }
