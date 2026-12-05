@@ -771,5 +771,15 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Director, controller utaq FP&A llank'aykuna, maypichus finanzas automatización hinaspa willaykunata apan. USA-pi llank'ayta atini (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Automatización, tablerokuna hinaspa sinchi waqaychasqa AI agentekuna finanzas ruwaykipaq.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Ñawpaq versión"
+  "Classic version": "Ñawpaq versión",
+  "Kiyo Studio platforms": "Kiyo Studio nisqapa plataformankuna",
+  "Previous platform": "Ñawpaq plataforma",
+  "Next platform": "Qatiq plataforma",
+  "Windows tool · open source": "Windows llamk'ana · kichasqa",
+  "Kiyo Studio for Windows": "Kiyo Studio for Windows",
+  "The same controls, now on Windows.": "Kikin kamachinakuna, kunan Windowspi.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Kikin kiyoctl, Windowspaq musuqmanta ruwasqa. 18 kamarapa kamachinankunata ñawirin, churantaq, watiqmanta tinkichisqa qhipaman churasqaykikunata waqaychan, mana sut'i enfoqueta allichantaq. Huk kamachiywan ruwakun, manataq ima driverta churanchu.",
+  "focus moves land on target": "enfoque kuyuykuna chimpaman chayan",
+  "drivers installed": "driver churasqa",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Qhawachiy: Razer Kiyopa siq'in mana sut'i, q'iwisqa qallarin, chaymanta kiyoctl straight enfoqueta 197man churan, tukuy siq'i kikinlla rikukunankama."
 }

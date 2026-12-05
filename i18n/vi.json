@@ -771,5 +771,15 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Vai trò Giám đốc, Kiểm soát viên hoặc FP&A nơi tài chính sở hữu tự động hóa và dữ liệu. Được phép làm việc tại Hoa Kỳ (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Tự động hóa, bảng điều khiển và tác tử AI được củng cố cho quy trình tài chính của bạn.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Phiên bản cổ điển"
+  "Classic version": "Phiên bản cổ điển",
+  "Kiyo Studio platforms": "Các nền tảng của Kiyo Studio",
+  "Previous platform": "Nền tảng trước",
+  "Next platform": "Nền tảng tiếp theo",
+  "Windows tool · open source": "Công cụ Windows · mã nguồn mở",
+  "Kiyo Studio for Windows": "Kiyo Studio for Windows",
+  "The same controls, now on Windows.": "Vẫn những điều khiển ấy, nay trên Windows.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Vẫn là kiyoctl, được xây dựng lại cho Windows. Nó đọc và đặt 18 điều khiển camera, giữ cài đặt của bạn sau khi cắm lại và sửa lấy nét bị mờ. Chỉ một lệnh để build, và không cài driver nào.",
+  "focus moves land on target": "lần chỉnh nét trúng mục tiêu",
+  "drivers installed": "driver được cài",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: hình của Razer Kiyo lúc đầu mờ và lệch, rồi kiyoctl straight đặt lấy nét ở 197 cho đến khi cả khung hình đều nhau."
 }

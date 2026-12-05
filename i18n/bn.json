@@ -771,5 +771,15 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "ডিরেক্টর, কন্ট্রোলার বা FP&A ভূমিকা, যেখানে ফাইন্যান্স অটোমেশন ও ডেটার দায়িত্বে থাকে। যুক্তরাষ্ট্রে কাজের অনুমতি আছে (F-1 STEM OPT)।",
   "Automation, dashboards and hardened AI agents for your finance process.": "আপনার ফাইন্যান্স প্রক্রিয়ার জন্য অটোমেশন, ড্যাশবোর্ড ও সুরক্ষিত এআই এজেন্ট।",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "ক্লাসিক সংস্করণ"
+  "Classic version": "ক্লাসিক সংস্করণ",
+  "Kiyo Studio platforms": "Kiyo Studio প্ল্যাটফর্ম",
+  "Previous platform": "আগের প্ল্যাটফর্ম",
+  "Next platform": "পরের প্ল্যাটফর্ম",
+  "Windows tool · open source": "Windows টুল · ওপেন সোর্স",
+  "Kiyo Studio for Windows": "Kiyo Studio for Windows",
+  "The same controls, now on Windows.": "একই কন্ট্রোল, এখন Windows-এ।",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "একই kiyoctl, Windows-এর জন্য নতুন করে তৈরি। এটি ক্যামেরার 18টি কন্ট্রোল পড়ে ও সেট করে, আবার প্লাগ করার পরেও আপনার সেটিংস রাখে এবং ঝাপসা ফোকাস ঠিক করে। একটি কমান্ডে তৈরি হয়, আর কোনো ড্রাইভার ইনস্টল করে না।",
+  "focus moves land on target": "ফোকাস মুভ যা লক্ষ্যে পৌঁছায়",
+  "drivers installed": "ইনস্টল করা ড্রাইভার",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "ডেমো: Razer Kiyo-র ছবি শুরুতে ঝাপসা ও বাঁকা, তারপর kiyoctl straight ফোকাস 197-এ সেট করে যতক্ষণ না পুরো ফ্রেম সমান দেখায়।"
 }

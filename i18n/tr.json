@@ -771,5 +771,15 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Finansın otomasyon ve verinin sahibi olduğu direktör, kontrolör veya FP&A rolleri. ABD'de çalışma izni var (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Finans süreciniz için otomasyon, panolar ve sağlamlaştırılmış yapay zekâ ajanları.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Klasik sürüm"
+  "Classic version": "Klasik sürüm",
+  "Kiyo Studio platforms": "Kiyo Studio platformları",
+  "Previous platform": "Önceki platform",
+  "Next platform": "Sonraki platform",
+  "Windows tool · open source": "Windows aracı · açık kaynak",
+  "Kiyo Studio for Windows": "Kiyo Studio for Windows",
+  "The same controls, now on Windows.": "Aynı kontroller, artık Windows'ta.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "Aynı kiyoctl, Windows için yeniden derlendi. 18 kamera kontrolünü okur ve ayarlar, yeniden takınca ayarlarınızı korur ve bulanık odağı düzeltir. Tek komutla derlenir ve hiçbir sürücü kurmaz.",
+  "focus moves land on target": "hedefe ulaşan odak hareketleri",
+  "drivers installed": "kurulan sürücü",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Demo: Razer Kiyo görüntüsü önce bulanık ve eğik başlar, ardından kiyoctl straight odağı tüm kare eşit görünene kadar 197'ye ayarlar."
 }

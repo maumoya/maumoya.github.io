@@ -771,5 +771,15 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "寻找财务主管负责自动化与数据的总监、Controller 或 FP&A 职位。具美国工作资格（F-1 STEM OPT）。",
   "Automation, dashboards and hardened AI agents for your finance process.": "为您的财务流程提供自动化、仪表盘和加固的 AI 智能体。",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "经典版"
+  "Classic version": "经典版",
+  "Kiyo Studio platforms": "Kiyo Studio 平台",
+  "Previous platform": "上一个平台",
+  "Next platform": "下一个平台",
+  "Windows tool · open source": "Windows 工具 · 开源",
+  "Kiyo Studio for Windows": "Kiyo Studio for Windows",
+  "The same controls, now on Windows.": "同样的控制，现在登陆 Windows。",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "同一个 kiyoctl，为 Windows 重新构建。它可读取和设置 18 项摄像头控制，重新插拔后保留你的设置，并修正模糊的对焦。一条命令即可构建，不安装任何驱动。",
+  "focus moves land on target": "对焦移动命中目标",
+  "drivers installed": "安装的驱动",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "演示：Razer Kiyo 画面起初模糊且歪斜，随后 kiyoctl straight 将对焦设为 197，直到整个画面均匀清晰。"
 }

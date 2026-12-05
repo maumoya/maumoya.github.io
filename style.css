@@ -36,6 +36,7 @@
 [data-scene="truly-done"] { --s-bg: #0f1730; --s-fg: #eef6ff; --s-muted: #a9c1e6; --s-accent: #22d3ee; --s-btn: #22d3ee; --s-btn-fg: #06202a; --s-line: #263a66; }
 [data-scene="token-meter"] { --s-bg: #12122a; --s-fg: #f4f2ff; --s-muted: #bdb6e8; --s-accent: #a78bfa; --s-btn: #a78bfa; --s-btn-fg: #12122a; --s-line: #33305c; }
 [data-scene="kiyo"] { --s-bg: #0c1f12; --s-fg: #f1fff4; --s-muted: #a9dcb6; --s-accent: #44d62c; --s-btn: #44d62c; --s-btn-fg: #06200c; --s-line: #1f4a2b; }
+[data-scene="kiyowin"] { --s-bg: #071a2c; --s-fg: #f0f8ff; --s-muted: #a9cbe6; --s-accent: #3aa0ff; --s-btn: #3aa0ff; --s-btn-fg: #021629; --s-line: #17395a; }
 [data-scene="authorship"] { --s-bg: #1b1240; --s-fg: #f5f3ff; --s-muted: #c9b8ff; --s-accent: #c9b8ff; --s-btn: #c9b8ff; --s-btn-fg: #1b1240; --s-line: #3a2d70; }
 [data-scene="ghost"]  { --s-bg: #0b1f33; --s-fg: #f2f8ff; --s-muted: #b8d4ee; --s-accent: #3fa9f5; --s-btn: #3fa9f5; --s-btn-fg: #04223a; --s-line: #1f4266; }
 [data-scene="trivia"] { --s-bg: #0b1424; --s-fg: #f3f7ff; --s-muted: #c9d3ea; --s-accent: #ffc93c; --s-btn: #ffc93c; --s-btn-fg: #1b2340; --s-line: #24345c; }
@@ -387,6 +388,10 @@ h3 { font-size: clamp(36px, 5.5vw, 64px); letter-spacing: -0.03em; line-height: 
 .fam-track::-webkit-scrollbar { display: none; }
 .fam-track:focus-visible { outline: 2px solid var(--s-accent); outline-offset: -2px; }
 .fam-slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; background: var(--s-bg); color: var(--s-fg); }
+/* Platform logo over a demo card (Kiyo Studio Mac / Windows). */
+.screen { position: relative; }
+.os-logo { position: absolute; top: 12px; right: 12px; z-index: 2; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: rgba(0,0,0,.55); color: #fff; backdrop-filter: blur(6px); }
+.os-logo svg { width: 22px; height: 22px; }
 @media (prefers-reduced-motion: reduce) { .fam-track { scroll-behavior: auto; } }
 @media (max-width: 860px) {
   .split, .split:has(.wide), .split.rev:has(.wide) { grid-template-columns: 1fr; gap: 48px; }

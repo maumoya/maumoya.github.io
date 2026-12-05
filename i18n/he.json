@@ -769,5 +769,15 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "תפקידי מנהל, קונטרולר או FP&A שבהם הכספים אחראים לאוטומציה ולנתונים. אישור עבודה בארה״ב (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "אוטומציה, לוחות מחוונים וסוכני AI מוקשחים לתהליך הכספים שלכם.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "גרסה קלאסית"
+  "Classic version": "גרסה קלאסית",
+  "Kiyo Studio platforms": "הפלטפורמות של Kiyo Studio",
+  "Previous platform": "הפלטפורמה הקודמת",
+  "Next platform": "הפלטפורמה הבאה",
+  "Windows tool · open source": "כלי ל-Windows · קוד פתוח",
+  "Kiyo Studio for Windows": "Kiyo Studio for Windows",
+  "The same controls, now on Windows.": "אותן בקרות, עכשיו ב-Windows.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "אותו kiyoctl, נבנה מחדש עבור Windows. הוא קורא וקובע 18 בקרות מצלמה, שומר את ההגדרות שלך אחרי חיבור מחדש ומתקן מיקוד מטושטש. פקודה אחת בונה אותו, והוא לא מתקין שום דרייבר.",
+  "focus moves land on target": "תנועות מיקוד שפוגעות ביעד",
+  "drivers installed": "דרייברים מותקנים",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "הדגמה: התמונה של Razer Kiyo מתחילה מטושטשת ועקומה, ואז kiyoctl straight קובע את המיקוד על 197 עד שכל הפריים נראה אחיד."
 }

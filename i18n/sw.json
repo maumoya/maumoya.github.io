@@ -771,5 +771,15 @@
   "Director, controller or FP&A roles where finance owns automation and data. US work authorized (F-1 STEM OPT).": "Nafasi za Mkurugenzi, Mdhibiti wa Fedha au FP&A ambapo fedha inamiliki otomatiki na data. Nina ruhusa ya kufanya kazi Marekani (F-1 STEM OPT).",
   "Automation, dashboards and hardened AI agents for your finance process.": "Otomatiki, dashibodi na mawakala wa AI walioimarishwa usalama kwa mchakato wako wa fedha.",
   "© Mauricio Moya · {0}": "© Mauricio Moya · {0}",
-  "Classic version": "Toleo la zamani"
+  "Classic version": "Toleo la zamani",
+  "Kiyo Studio platforms": "Majukwaa ya Kiyo Studio",
+  "Previous platform": "Jukwaa lililotangulia",
+  "Next platform": "Jukwaa linalofuata",
+  "Windows tool · open source": "Zana ya Windows · chanzo huria",
+  "Kiyo Studio for Windows": "Kiyo Studio for Windows",
+  "The same controls, now on Windows.": "Vidhibiti vilevile, sasa kwenye Windows.",
+  "The same kiyoctl, rebuilt for Windows. It reads and sets 18 camera controls, keeps your settings after a replug and straightens soft focus. One command builds it, and it installs no driver.": "kiyoctl ileile, imejengwa upya kwa Windows. Inasoma na kuweka vidhibiti 18 vya kamera, inahifadhi mipangilio yako baada ya kuichomeka upya na inanyoosha fokasi iliyofifia. Amri moja inaijenga, na haisakinishi kiendeshi chochote.",
+  "focus moves land on target": "miondoko ya fokasi inayofika lengo",
+  "drivers installed": "viendeshi vilivyosakinishwa",
+  "Demo: the Razer Kiyo picture starts soft and crooked, then kiyoctl straight sets the focus to 197 until the whole frame reads even.": "Onyesho: picha ya Razer Kiyo inaanza ikiwa imefifia na imepinda, kisha kiyoctl straight inaweka fokasi kwenye 197 hadi fremu nzima ionekane sawa."
 }
