@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "execuções de avaliação aprovadas (67% sem a skill)",
   "seconds per run (61 without the skill)": "segundos por execução (61 sem a skill)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: uma busca encontra uma skill instalada e depois a verificação de pasta aponta ALTO RISCO em uma pasta de teste; nada é instalado nem executado.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Busca entre as skills que você já tem, marca como não confiável o que vem de fora e verifica os riscos de uma pasta de skill. Somente leitura, offline."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Busca entre as skills que você já tem, marca como não confiável o que vem de fora e verifica os riscos de uma pasta de skill. Somente leitura, offline.",
+  "All features {0}": "Todos os recursos {0}"
 }

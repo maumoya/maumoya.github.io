@@ -784,5 +784,6 @@
   "eval runs passed (67% without the skill)": "ריצות הערכה שעברו (67% בלי הסקיל)",
   "seconds per run (61 without the skill)": "שניות לכל ריצה (61 בלי הסקיל)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "הדגמה: חיפוש מוצא סקיל מותקן, ואז בדיקת התיקייה מדווחת על סיכון גבוה בתיקיית בדיקה; דבר לא מותקן ולא מורץ.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "מחפש בסקילים שכבר יש לכם, מסמן ממצאים מבחוץ כלא מהימנים ובודק סיכונים בתיקיית סקיל. לקריאה בלבד, ללא חיבור."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "מחפש בסקילים שכבר יש לכם, מסמן ממצאים מבחוץ כלא מהימנים ובודק סיכונים בתיקיית סקיל. לקריאה בלבד, ללא חיבור.",
+  "All features {0}": "כל התכונות {0}"
 }

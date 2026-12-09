@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "통과한 평가 실행(스킬 없이는 67%)",
   "seconds per run (61 without the skill)": "실행당 초(스킬 없이는 61)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "데모: 검색이 설치된 스킬을 찾고, 폴더 검사가 테스트 폴더에서 높은 위험을 보고합니다. 아무것도 설치되거나 실행되지 않습니다.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "이미 가진 스킬에서 검색하고, 외부에서 찾은 것을 신뢰할 수 없음으로 표시하며, 스킬 폴더의 위험을 검사합니다. 읽기 전용, 오프라인."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "이미 가진 스킬에서 검색하고, 외부에서 찾은 것을 신뢰할 수 없음으로 표시하며, 스킬 폴더의 위험을 검사합니다. 읽기 전용, 오프라인.",
+  "All features {0}": "모든 기능 {0}"
 }

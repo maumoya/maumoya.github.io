@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "ইভাল রান পাস করেছে (স্কিল ছাড়া ৬৭%)",
   "seconds per run (61 without the skill)": "প্রতি রানে সেকেন্ড (স্কিল ছাড়া ৬১)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "ডেমো: খোঁজ একটি ইনস্টল করা স্কিল পায়, তারপর ফোল্ডার পরীক্ষা একটি টেস্ট ফোল্ডারে উচ্চ ঝুঁকি জানায়; কিছুই ইনস্টল বা চালানো হয় না।",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "আপনার থাকা স্কিলগুলোতে খোঁজে, বাইরে থেকে পাওয়াগুলো অবিশ্বস্ত হিসেবে চিহ্নিত করে এবং স্কিল ফোল্ডারের ঝুঁকি পরীক্ষা করে। শুধু-পঠনযোগ্য, অফলাইন।"
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "আপনার থাকা স্কিলগুলোতে খোঁজে, বাইরে থেকে পাওয়াগুলো অবিশ্বস্ত হিসেবে চিহ্নিত করে এবং স্কিল ফোল্ডারের ঝুঁকি পরীক্ষা করে। শুধু-পঠনযোগ্য, অফলাইন।",
+  "All features {0}": "সব ফিচার {0}"
 }

@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "تشغيلات التقييم الناجحة (٦٧٪ بدون المهارة)",
   "seconds per run (61 without the skill)": "ثوانٍ لكل تشغيل (٦١ بدون المهارة)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "عرض: يعثر البحث على مهارة مثبّتة، ثم يبلّغ فحص المجلد عن خطورة عالية في مجلد اختبار؛ لا يُثبَّت ولا يُشغَّل شيء.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "يبحث في المهارات التي لديك، ويوسم ما يأتي من الخارج بأنه غير موثوق ويفحص مخاطر مجلد المهارة. للقراءة فقط، دون اتصال."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "يبحث في المهارات التي لديك، ويوسم ما يأتي من الخارج بأنه غير موثوق ويفحص مخاطر مجلد المهارة. للقراءة فقط، دون اتصال.",
+  "All features {0}": "كل الميزات {0}"
 }

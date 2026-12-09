@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "评测通过率(不用该技能为 67%)",
   "seconds per run (61 without the skill)": "每次运行的秒数(不用该技能为 61)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "演示:搜索找到一个已安装的技能,随后文件夹检查在测试文件夹上报告高风险;没有安装或运行任何东西。",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "搜索你已有的技能,把外部找到的标为不可信,并检查技能文件夹的风险。只读,离线。"
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "搜索你已有的技能,把外部找到的标为不可信,并检查技能文件夹的风险。只读,离线。",
+  "All features {0}": "全部功能 {0}"
 }

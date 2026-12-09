@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "mizunguko ya tathmini iliyofaulu (67% bila skill)",
   "seconds per run (61 without the skill)": "sekunde kwa kila mzunguko (61 bila skill)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Onyesho: utafutaji unapata skill iliyosakinishwa, kisha ukaguzi wa folda unaripoti HATARI KUBWA kwenye folda ya majaribio; hakuna kinachosakinishwa wala kuendeshwa.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Hutafuta kwenye skill ulizo nazo tayari, huweka alama ya kutoaminika kwa vya nje na hukagua hatari za folda ya skill. Kusoma tu, nje ya mtandao."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Hutafuta kwenye skill ulizo nazo tayari, huweka alama ya kutoaminika kwa vya nje na hukagua hatari za folda ya skill. Kusoma tu, nje ya mtandao.",
+  "All features {0}": "Vipengele vyote {0}"
 }

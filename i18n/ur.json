@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "ایول رنز پاس ہوئے (اسکل کے بغیر 67%)",
   "seconds per run (61 without the skill)": "فی رن سیکنڈ (اسکل کے بغیر 61)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "ڈیمو: تلاش ایک انسٹال شدہ اسکل ڈھونڈتی ہے، پھر فولڈر کی جانچ ایک ٹیسٹ فولڈر پر زیادہ خطرہ بتاتی ہے؛ کچھ انسٹال یا چلایا نہیں جاتا۔",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "آپ کے پاس موجود اسکلز میں تلاش کرتی ہے، باہر سے ملنے والی چیزوں کو ناقابلِ اعتبار نشان زد کرتی ہے اور اسکل فولڈر کے خطرات جانچتی ہے۔ صرف پڑھنے والی، آف لائن۔"
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "آپ کے پاس موجود اسکلز میں تلاش کرتی ہے، باہر سے ملنے والی چیزوں کو ناقابلِ اعتبار نشان زد کرتی ہے اور اسکل فولڈر کے خطرات جانچتی ہے۔ صرف پڑھنے والی، آف لائن۔",
+  "All features {0}": "تمام فیچرز {0}"
 }

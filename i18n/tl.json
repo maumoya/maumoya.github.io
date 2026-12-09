@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "mga eval run na pumasa (67% kung walang skill)",
   "seconds per run (61 without the skill)": "segundo bawat run (61 kung walang skill)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: may nahanap na naka-install na skill ang paghahanap, saka iniulat ng pagsusuri ng folder ang MATAAS NA PANGANIB sa isang test folder; walang ini-install o pinapatakbo.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Naghahanap sa mga skill na mayroon ka na, minamarkahang hindi mapagkakatiwalaan ang mga galing sa labas at sinusuri ang mga panganib ng folder ng skill. Read-only, offline."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Naghahanap sa mga skill na mayroon ka na, minamarkahang hindi mapagkakatiwalaan ang mga galing sa labas at sinusuri ang mga panganib ng folder ng skill. Read-only, offline.",
+  "All features {0}": "Lahat ng feature {0}"
 }

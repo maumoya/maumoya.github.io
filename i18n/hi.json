@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "इवल रन पास हुए (स्किल के बिना 67%)",
   "seconds per run (61 without the skill)": "प्रति रन सेकंड (स्किल के बिना 61)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "डेमो: खोज एक इंस्टॉल स्किल ढूँढती है, फिर फ़ोल्डर जाँच एक टेस्ट फ़ोल्डर पर HIGH RISK बताती है; कुछ भी इंस्टॉल या रन नहीं होता।",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "आपके पास पहले से मौजूद स्किल्स में खोजती है, बाहर से मिली चीज़ों को अविश्वसनीय चिह्नित करती है और स्किल फ़ोल्डर के जोखिम जाँचती है। केवल-पढ़ना, ऑफ़लाइन।"
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "आपके पास पहले से मौजूद स्किल्स में खोजती है, बाहर से मिली चीज़ों को अविश्वसनीय चिह्नित करती है और स्किल फ़ोल्डर के जोखिम जाँचती है। केवल-पढ़ना, ऑफ़लाइन।",
+  "All features {0}": "सभी सुविधाएँ {0}"
 }

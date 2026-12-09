@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "sukcesaj taksaj rulaĵoj (67% sen la kapablo)",
   "seconds per run (61 without the skill)": "sekundoj po rulaĵo (61 sen la kapablo)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: serĉo trovas instalitan kapablon, poste la dosieruja kontrolo raportas ALTAN RISKON en provdosierujo; nenio estas instalita nek rulata.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Serĉas inter la kapabloj, kiujn vi jam havas, markas eksterajn trovaĵojn kiel nefidindajn kaj kontrolas riskojn en kapablo-dosierujo. Nurlega, eksterreta."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Serĉas inter la kapabloj, kiujn vi jam havas, markas eksterajn trovaĵojn kiel nefidindajn kaj kontrolas riskojn en kapablo-dosierujo. Nurlega, eksterreta.",
+  "All features {0}": "Ĉiuj funkcioj {0}"
 }

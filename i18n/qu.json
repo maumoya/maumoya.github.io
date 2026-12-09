@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "evaluación llamkaykuna allinta pasarqan (67% mana yachaywan)",
   "seconds per run (61 without the skill)": "sapa llamkaypi sekundukuna (61 mana yachaywan)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Rikuchiy: maskayqa churasqa yachayta tarin, chaymanta wasi-qhawariyqa pruebapaq wasipi ancha yanqa ñawpaqta willan; manam imapas churasqachu nitaq akllasqachu.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Kunanpa yachaykuna ukhupi maskan, hawamanta tarisqakunata mana hapipakuy atina nispa sananchan, yachay-wasipi ñawpaqta qhawan. Ñawiriylla, internet mana."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Kunanpa yachaykuna ukhupi maskan, hawamanta tarisqakunata mana hapipakuy atina nispa sananchan, yachay-wasipi ñawpaqta qhawan. Ñawiriylla, internet mana.",
+  "All features {0}": "Llapan ruraykuna {0}"
 }
