@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "пройдено прогонов оценки (67% без навыка)",
   "seconds per run (61 without the skill)": "секунд на прогон (61 без навыка)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Демо: поиск находит установленный навык, затем проверка папки сообщает о ВЫСОКОМ РИСКЕ в тестовой папке; ничего не устанавливается и не запускается.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Ищет среди уже имеющихся навыков, помечает найденное снаружи как недоверенное и проверяет папку навыка на риски. Только чтение, офлайн."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Ищет среди уже имеющихся навыков, помечает найденное снаружи как недоверенное и проверяет папку навыка на риски. Только чтение, офлайн.",
+  "All features {0}": "Все функции {0}"
 }

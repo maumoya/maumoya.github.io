@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "uji eval lulus (67% tanpa skill)",
   "seconds per run (61 without the skill)": "detik per uji (61 tanpa skill)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: pencarian menemukan skill terpasang, lalu pemeriksaan folder melaporkan RISIKO TINGGI pada folder uji; tidak ada yang dipasang atau dijalankan.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Mencari di skill yang sudah Anda miliki, melabeli temuan dari luar sebagai tidak tepercaya dan memeriksa risiko folder skill. Hanya-baca, offline."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Mencari di skill yang sudah Anda miliki, melabeli temuan dari luar sebagai tidak tepercaya dan memeriksa risiko folder skill. Hanya-baca, offline.",
+  "All features {0}": "Semua fitur {0}"
 }

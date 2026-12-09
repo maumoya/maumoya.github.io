@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "geçen değerlendirme çalıştırmaları (skill olmadan %67)",
   "seconds per run (61 without the skill)": "çalıştırma başına saniye (skill olmadan 61)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: bir arama kurulu bir skill bulur, ardından klasör denetimi bir test klasöründe YÜKSEK RİSK bildirir; hiçbir şey kurulmaz ya da çalıştırılmaz.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Zaten sahip olduğunuz skill'lerde arar, dışarıdan bulunanları güvenilmez diye etiketler ve bir skill klasörünün risklerini denetler. Salt okunur, çevrimdışı."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Zaten sahip olduğunuz skill'lerde arar, dışarıdan bulunanları güvenilmez diye etiketler ve bir skill klasörünün risklerini denetler. Salt okunur, çevrimdışı.",
+  "All features {0}": "Tüm özellikler {0}"
 }

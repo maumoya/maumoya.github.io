@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "評価ランの合格率(スキルなしでは 67%)",
   "seconds per run (61 without the skill)": "1 回あたりの秒数(スキルなしでは 61)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "デモ:検索でインストール済みのスキルが見つかり、続いてフォルダチェックがテスト用フォルダを高リスクと報告します。何もインストールも実行もされません。",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "すでにあるスキルを検索し、外部で見つけたものを信頼できないものとして表示し、スキルフォルダのリスクを確認します。読み取り専用、オフライン。"
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "すでにあるスキルを検索し、外部で見つけたものを信頼できないものとして表示し、スキルフォルダのリスクを確認します。読み取り専用、オフライン。",
+  "All features {0}": "すべての機能 {0}"
 }

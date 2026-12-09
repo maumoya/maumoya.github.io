@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "lượt chạy đánh giá đạt (67% khi không có skill)",
   "seconds per run (61 without the skill)": "giây mỗi lượt chạy (61 khi không có skill)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Demo: một lần tìm thấy skill đã cài, rồi bước kiểm tra thư mục báo RỦI RO CAO trên một thư mục thử; không có gì được cài hay chạy.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Tìm trong các skill bạn đã có, gắn nhãn không đáng tin cho thứ từ bên ngoài và kiểm tra rủi ro của thư mục skill. Chỉ đọc, ngoại tuyến."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Tìm trong các skill bạn đã có, gắn nhãn không đáng tin cho thứ từ bên ngoài và kiểm tra rủi ro của thư mục skill. Chỉ đọc, ngoại tuyến.",
+  "All features {0}": "Tất cả tính năng {0}"
 }

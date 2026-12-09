@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "nordaid cenia (67% ú dagor)",
   "seconds per run (61 without the skill)": "lefnaid ar nordo (61 ú dagor)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Cened: ceniad canna dagor vedant, tho thiad dagor-bar cened haer; ni ú-vedo ar ú-nordo.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Cenio dagor ci vedant, lom i vae o nin ná ú-nathren ar thiad dagor-bar. Pedo-ar-cened, ú nórnen."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Cenio dagor ci vedant, lom i vae o nin ná ú-nathren ar thiad dagor-bar. Pedo-ar-cened, ú nórnen.",
+  "All features {0}": "Ilyë tiriel {0}"
 }

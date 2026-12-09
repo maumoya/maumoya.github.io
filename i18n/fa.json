@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "اجراهای ارزیابی موفق (۶۷٪ بدون اسکیل)",
   "seconds per run (61 without the skill)": "ثانیه در هر اجرا (۶۱ بدون اسکیل)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "دمو: جست‌وجو یک اسکیل نصب‌شده را پیدا می‌کند، سپس بررسی پوشه روی یک پوشه آزمایشی خطر بالا گزارش می‌دهد؛ چیزی نصب یا اجرا نمی‌شود.",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "در اسکیل‌هایی که دارید جست‌وجو می‌کند، یافته‌های بیرونی را نامعتبر برچسب می‌زند و خطرهای پوشه اسکیل را بررسی می‌کند. فقط‌خواندنی، آفلاین."
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "در اسکیل‌هایی که دارید جست‌وجو می‌کند، یافته‌های بیرونی را نامعتبر برچسب می‌زند و خطرهای پوشه اسکیل را بررسی می‌کند. فقط‌خواندنی، آفلاین.",
+  "All features {0}": "همه ویژگی‌ها {0}"
 }

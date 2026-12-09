@@ -786,5 +786,6 @@
   "eval runs passed (67% without the skill)": "รอบประเมินที่ผ่าน (67% เมื่อไม่มีสกิล)",
   "seconds per run (61 without the skill)": "วินาทีต่อรอบ (61 เมื่อไม่มีสกิล)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "เดโม: การค้นหาพบสกิลที่ติดตั้งไว้ จากนั้นการตรวจโฟลเดอร์รายงานความเสี่ยงสูงในโฟลเดอร์ทดสอบ ไม่มีอะไรถูกติดตั้งหรือรัน",
-  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "ค้นในสกิลที่คุณมีอยู่แล้ว ติดป้ายของจากภายนอกว่าไม่น่าเชื่อถือ และตรวจความเสี่ยงของโฟลเดอร์สกิล อ่านอย่างเดียว ออฟไลน์"
+  "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "ค้นในสกิลที่คุณมีอยู่แล้ว ติดป้ายของจากภายนอกว่าไม่น่าเชื่อถือ และตรวจความเสี่ยงของโฟลเดอร์สกิล อ่านอย่างเดียว ออฟไลน์",
+  "All features {0}": "ฟีเจอร์ทั้งหมด {0}"
 }
