@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">压缩之前，先看清你的 token。</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="亮点"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">显示上下文占用、压缩前剩余轮次,以及每个指令文件和 skill 每次调用的成本。只读,离线。</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">找技能,什么都不装。</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="亮点"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">搜索你已有的技能,把外部找到的标为不可信,并检查技能文件夹的风险。只读,离线。</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">付钱之前，先筛查品牌名。</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="亮点"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">用公开来源在 8 个方面筛查 1 到 3 个品牌名。只读：查询失败会显示为“未检查”，绝不会当作好消息。</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -512,6 +526,49 @@
         <figure class="media fx-media">
           <div class="screen wide">
             <img src="../../media/token-meter-demo.gif" width="720" height="405" loading="lazy" alt="演示：每一轮都向水箱倒入更多上下文；计量器统计填充量和剩余轮数，把缓存标为 COLD，越过 92% 自动压缩线时 CI 闸门盖上 FAIL，然后建议模式提出可以削减的内容。">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">智能体技能 · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">找技能,什么都不装。</p>
+          <p class="fx">一个 Claude Code 技能:先从你已安装的技能里回答“有没有做 X 的技能?”。外部找到的一律标为不可信,并在你信任之前,用只读检查报告技能文件夹里的风险。离线运行,从不安装或运行任何东西。</p>
+          <dl class="stats fx">
+            <div><dt>评测通过率(不用该技能为 67%)</dt><dd>100%</dd></div>
+            <div><dt>每次运行的秒数(不用该技能为 61)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">查看仓库</a><a href="https://github.com/maumoya/skill-search/releases">发布版本 <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="演示:搜索找到一个已安装的技能,随后文件夹检查在测试文件夹上报告高风险;没有安装或运行任何东西。">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">智能体技能 · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">付钱之前，先筛查品牌名。</p>
+          <p class="fx">一个 Claude Code 技能，面向正在为公司、产品或应用取名的创始人。它用公开来源在 8 个方面筛查 1 到 3 个名字：域名、公司名称、DBA、商标、专利、标志和标语、账号名和应用商店，以及实际使用情况。它是只读的：从不购买、注册、提交申请或开通任何账号。查询失败、超时或被拦截时显示为“未检查”，绝不会当作好消息。仅作筛查，不构成法律意见。</p>
+          <p class="fx">在无网络条件下测得：<!--fact:nc_unit_tests-->69<!--/fact--> 个单元测试通过，裁定规则在 <!--fact:nc_verdict_combos-->65,536<!--/fact--> 种各方面结果的组合中出现 <!--fact:nc_verdict_fg-->0<!--/fact--> 个假绿灯。</p>
+          <dl class="stats fx">
+            <div><dt>个假绿灯，共重放 <!--fact:nc_cases_after-->40<!--/fact--> 个坏响应（第一版：<!--fact:nc_cases_before-->24<!--/fact--> 个中有 <!--fact:nc_fg_before-->3<!--/fact--> 个）</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>读音相近和外观相近的名称对判断正确</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">查看仓库</a><a href="https://github.com/maumoya/name-clearance/releases">发布版本 <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="演示：命令 /name-clearance YourName 用指示灯填满一张 8 个方面的表格（所列搜索中无命中、需复核、未检查），最后给出裁定：暂时推进，需复核。示例为虚构。">
           </div>
         </figure>
       </div>

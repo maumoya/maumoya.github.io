@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">Знайте свои токены до сжатия.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="Что это показывает"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">Показывает заполнение контекста, число ходов до сжатия и стоимость каждого файла инструкций и навыка за вызов. Только чтение, офлайн.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Найдите навык. Ничего не устанавливайте.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="Что это показывает"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">Ищет среди уже имеющихся навыков, помечает найденное снаружи как недоверенное и проверяет папку навыка на риски. Только чтение, офлайн.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Проверьте название бренда, прежде чем платить за него.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="Что это показывает"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">Проверяет от 1 до 3 названий бренда в 8 областях по открытым источникам. Только чтение: неудавшийся запрос показывается как «не проверено», а не как хорошая новость.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -512,6 +526,49 @@
         <figure class="media fx-media">
           <div class="screen wide">
             <img src="../../media/token-meter-demo.gif" width="720" height="405" loading="lazy" alt="Демо: каждый ход вливает в бак больше контекста; счётчик считает заполнение и оставшиеся ходы, помечает кэш как COLD, шлюз CI ставит FAIL за линией автосжатия 92%, затем режим советов предлагает, что урезать.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">Навык агента · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">Найдите навык. Ничего не устанавливайте.</p>
+          <p class="fx">Навык для Claude Code, который отвечает на вопрос «есть ли навык для X?» по тому, что у вас уже установлено. Всё, что найдено снаружи, помечается как недоверенное, а проверка только на чтение сообщает о рисках в папке навыка, прежде чем вы ей доверитесь. Работает офлайн и ничего не устанавливает и не запускает.</p>
+          <dl class="stats fx">
+            <div><dt>пройдено прогонов оценки (67% без навыка)</dt><dd>100%</dd></div>
+            <div><dt>секунд на прогон (61 без навыка)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">Открыть репозиторий</a><a href="https://github.com/maumoya/skill-search/releases">Релизы <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="Демо: поиск находит установленный навык, затем проверка папки сообщает о ВЫСОКОМ РИСКЕ в тестовой папке; ничего не устанавливается и не запускается.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">Навык агента · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">Проверьте название бренда, прежде чем платить за него.</p>
+          <p class="fx">Навык для Claude Code для основателей, которые выбирают название компании, продукта или приложения. Он проверяет от 1 до 3 названий в 8 областях по открытым источникам: домены, название компании, DBA, товарные знаки, патенты, логотипы и слоганы, имена аккаунтов и магазины приложений, а также реальное использование. Он работает только на чтение: ничего не покупает, не регистрирует, не подает и нигде не заводит учетную запись. Запрос, который завершился ошибкой, не уложился во время или был заблокирован, показывается как «не проверено», а не как хорошая новость. Это только предварительная проверка, не юридическая консультация.</p>
+          <p class="fx">Измерено без сети: <!--fact:nc_unit_tests-->69<!--/fact--> модульных тестов проходят, а правило вердикта дает <!--fact:nc_verdict_fg-->0<!--/fact--> ложных зеленых на <!--fact:nc_verdict_combos-->65,536<!--/fact--> комбинациях результатов по областям.</p>
+          <dl class="stats fx">
+            <div><dt>ложных зеленых на <!--fact:nc_cases_after-->40<!--/fact--> воспроизведенных плохих ответах (первая версия: <!--fact:nc_fg_before-->3<!--/fact--> из <!--fact:nc_cases_before-->24<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>пар, похожих по звучанию и по написанию, определено верно</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">Открыть репозиторий</a><a href="https://github.com/maumoya/name-clearance/releases">Релизы <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="Демо: команда /name-clearance YourName заполняет таблицу из 8 областей индикаторами (нет совпадений в перечисленных поисках, проверить, не проверено) и завершается вердиктом: предварительно продолжать, с проверкой. Пример выдуманный.">
           </div>
         </figure>
       </div>

@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">圧縮する前に、トークンを知ろう。</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="これが示すもの"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">コンテキストの使用量、圧縮までの残りターン数、各指示ファイルとスキルの呼び出しごとのコストを表示します。読み取り専用、オフライン。</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">スキルを探す。何もインストールしない。</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="これが示すもの"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">すでにあるスキルを検索し、外部で見つけたものを信頼できないものとして表示し、スキルフォルダのリスクを確認します。読み取り専用、オフライン。</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">お金を払う前に、ブランド名を調べる。</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="これが示すもの"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">公開情報をもとに、1 から 3 個のブランド名を 8 つの領域で調べます。読み取り専用で、失敗した照会は「未確認」と表示され、良い知らせとして扱われることはありません。</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -512,6 +526,49 @@
         <figure class="media fx-media">
           <div class="screen wide">
             <img src="../../media/token-meter-demo.gif" width="720" height="405" loading="lazy" alt="デモ：ターンごとにタンクへコンテキストが注がれ、メーターが充填率と残りターンを数え、キャッシュを COLD と表示し、92% の自動圧縮ラインを超えると CI ゲートが FAIL を押し、最後にアドバイスモードが削る点を提案します。">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">エージェントスキル · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">スキルを探す。何もインストールしない。</p>
+          <p class="fx">「X 用のスキルはある?」という問いに、すでにインストール済みのスキルから答える Claude Code 用スキルです。外部で見つけたものは信頼できないものとして表示し、信頼する前に読み取り専用のチェックでスキルフォルダのリスクを報告します。オフラインで動き、何もインストールも実行もしません。</p>
+          <dl class="stats fx">
+            <div><dt>評価ランの合格率(スキルなしでは 67%)</dt><dd>100%</dd></div>
+            <div><dt>1 回あたりの秒数(スキルなしでは 61)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">リポジトリを見る</a><a href="https://github.com/maumoya/skill-search/releases">リリース <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="デモ:検索でインストール済みのスキルが見つかり、続いてフォルダチェックがテスト用フォルダを高リスクと報告します。何もインストールも実行もされません。">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">エージェントスキル · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">お金を払う前に、ブランド名を調べる。</p>
+          <p class="fx">会社名、製品名、アプリ名を選ぶ創業者のための Claude Code 用スキルです。公開情報をもとに、1 から 3 個の名前を 8 つの領域で調べます。ドメイン、会社名、DBA、商標、特許、ロゴとスローガン、アカウント名とアプリストア、実際の使用状況です。読み取り専用で、購入、登録、出願、申し込みは一切行いません。失敗した照会、タイムアウトした照会、ブロックされた照会は「未確認」と表示され、良い知らせとして扱われることはありません。簡易な調査であり、法的助言ではありません。</p>
+          <p class="fx">ネットワークなしで計測: ユニットテスト <!--fact:nc_unit_tests-->69<!--/fact--> 件が合格し、判定ルールは領域ごとの結果の組み合わせ <!--fact:nc_verdict_combos-->65,536<!--/fact--> 通りで偽の緑が <!--fact:nc_verdict_fg-->0<!--/fact--> 件です。</p>
+          <dl class="stats fx">
+            <div><dt>偽の緑の件数、再生した不正な応答 <!--fact:nc_cases_after-->40<!--/fact--> 件中(最初のバージョン: <!--fact:nc_cases_before-->24<!--/fact--> 件中 <!--fact:nc_fg_before-->3<!--/fact--> 件)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>音が似た名前と見た目が似た名前の組を正しく判定</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">リポジトリを見る</a><a href="https://github.com/maumoya/name-clearance/releases">リリース <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="デモ: コマンド /name-clearance YourName が 8 領域の表をランプで埋め(記載の検索で該当なし、要確認、未確認)、判定「暫定的に進める、要確認」で終わります。架空の例です。">
           </div>
         </figure>
       </div>

@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">Nắm rõ token trước khi compact.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="Điều này cho thấy gì"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">Hiển thị mức đầy ngữ cảnh, số lượt còn lại trước khi nén và chi phí mỗi lần gọi của từng tệp hướng dẫn và skill. Chỉ đọc, ngoại tuyến.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Tìm một skill. Không cài gì cả.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="Điều này cho thấy gì"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">Tìm trong các skill bạn đã có, gắn nhãn không đáng tin cho thứ từ bên ngoài và kiểm tra rủi ro của thư mục skill. Chỉ đọc, ngoại tuyến.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Rà soát tên thương hiệu trước khi bạn trả tiền cho nó.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="Điều này cho thấy gì"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">Rà soát 1 đến 3 tên thương hiệu trên 8 lĩnh vực từ nguồn công khai. Chỉ đọc: một lần tra cứu thất bại hiện là “chưa kiểm tra”, không bao giờ là tin tốt.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -512,6 +526,49 @@
         <figure class="media fx-media">
           <div class="screen wide">
             <img src="../../media/token-meter-demo.gif" width="720" height="405" loading="lazy" alt="Demo: mỗi lượt đổ thêm context vào bồn; đồng hồ đếm mức đầy và số lượt còn lại, đánh dấu cache COLD, cổng CI đóng dấu FAIL khi vượt ngưỡng tự động compact 92%, rồi chế độ tư vấn đề xuất nên cắt gì.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">Agent skill · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">Tìm một skill. Không cài gì cả.</p>
+          <p class="fx">Một skill cho Claude Code trả lời “có skill nào cho X không?” từ những gì bạn đã cài. Thứ tìm được từ bên ngoài được gắn nhãn không đáng tin, và một bước kiểm tra chỉ đọc báo các rủi ro trong thư mục skill trước khi bạn tin nó. Chạy ngoại tuyến và không bao giờ cài hay chạy bất cứ thứ gì.</p>
+          <dl class="stats fx">
+            <div><dt>lượt chạy đánh giá đạt (67% khi không có skill)</dt><dd>100%</dd></div>
+            <div><dt>giây mỗi lượt chạy (61 khi không có skill)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">Xem kho mã</a><a href="https://github.com/maumoya/skill-search/releases">Bản phát hành <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="Demo: một lần tìm thấy skill đã cài, rồi bước kiểm tra thư mục báo RỦI RO CAO trên một thư mục thử; không có gì được cài hay chạy.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">Agent skill · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">Rà soát tên thương hiệu trước khi bạn trả tiền cho nó.</p>
+          <p class="fx">Một skill cho Claude Code dành cho nhà sáng lập đang chọn tên công ty, sản phẩm hoặc ứng dụng. Skill rà soát 1 đến 3 tên trên 8 lĩnh vực từ nguồn công khai: tên miền, tên công ty, DBA, nhãn hiệu, bằng sáng chế, logo và khẩu hiệu, tên tài khoản và cửa hàng ứng dụng, và việc sử dụng thực tế. Skill chỉ đọc: không bao giờ mua, đăng ký, nộp đơn hay tạo tài khoản ở bất cứ đâu. Một lần tra cứu thất bại, hết thời gian chờ hoặc bị chặn hiện là “chưa kiểm tra”, không bao giờ là tin tốt. Chỉ là rà soát sơ bộ, không phải tư vấn pháp lý.</p>
+          <p class="fx">Đo khi không có mạng: <!--fact:nc_unit_tests-->69<!--/fact--> bài kiểm thử đơn vị đạt, và quy tắc kết luận cho <!--fact:nc_verdict_fg-->0<!--/fact--> tín hiệu xanh sai trên <!--fact:nc_verdict_combos-->65,536<!--/fact--> tổ hợp kết quả theo lĩnh vực.</p>
+          <dl class="stats fx">
+            <div><dt>tín hiệu xanh sai trên <!--fact:nc_cases_after-->40<!--/fact--> phản hồi lỗi được phát lại (phiên bản đầu: <!--fact:nc_fg_before-->3<!--/fact--> trên <!--fact:nc_cases_before-->24<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>cặp tên đọc giống nhau và trông giống nhau được đánh giá đúng</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">Xem kho mã</a><a href="https://github.com/maumoya/name-clearance/releases">Bản phát hành <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="Demo: lệnh /name-clearance YourName điền một bảng 8 lĩnh vực bằng các đèn (không có kết quả trong các tìm kiếm đã liệt kê, cần xem lại, chưa kiểm tra) và kết thúc bằng kết luận: tạm thời tiến tiếp, có xem lại. Ví dụ tự đặt.">
           </div>
         </figure>
       </div>

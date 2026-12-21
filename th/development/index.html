@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">รู้จักโทเคนของคุณก่อน compact</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">แสดงระดับ context ที่ใช้ไป จำนวนรอบที่เหลือก่อนบีบอัด และต้นทุนต่อการเรียกใช้ของไฟล์คำสั่งและ skill แต่ละรายการ อ่านอย่างเดียว ออฟไลน์</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">ค้นหาสกิล ไม่ต้องติดตั้งอะไร</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">ค้นในสกิลที่คุณมีอยู่แล้ว ติดป้ายของจากภายนอกว่าไม่น่าเชื่อถือ และตรวจความเสี่ยงของโฟลเดอร์สกิล อ่านอย่างเดียว ออฟไลน์</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">ตรวจชื่อแบรนด์ก่อนจ่ายเงินให้กับมัน</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="สิ่งนี้แสดงให้เห็น"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">ตรวจชื่อแบรนด์ 1 ถึง 3 ชื่อใน 8 ด้านจากแหล่งข้อมูลสาธารณะ อ่านอย่างเดียว: การค้นที่ล้มเหลวจะแสดงเป็น “ยังไม่ได้ตรวจ” ไม่มีทางแสดงเป็นข่าวดี</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -512,6 +526,49 @@
         <figure class="media fx-media">
           <div class="screen wide">
             <img src="../../media/token-meter-demo.gif" width="720" height="405" loading="lazy" alt="เดโม: ทุกเทิร์นเท context เพิ่มลงในถัง มิเตอร์นับระดับที่เต็มและเทิร์นที่เหลือ ทำเครื่องหมายแคชว่า COLD ด่าน CI ประทับ FAIL เมื่อเลยเส้น auto-compact 92% จากนั้นโหมด advise เสนอว่าควรตัดอะไร">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">สกิล Agent · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">ค้นหาสกิล ไม่ต้องติดตั้งอะไร</p>
+          <p class="fx">สกิลสำหรับ Claude Code ที่ตอบคำถาม “มีสกิลสำหรับ X ไหม” จากสิ่งที่คุณติดตั้งไว้แล้ว ของที่หามาจากภายนอกจะถูกติดป้ายว่าไม่น่าเชื่อถือ และการตรวจแบบอ่านอย่างเดียวจะรายงานความเสี่ยงในโฟลเดอร์สกิลก่อนที่คุณจะไว้ใจ ทำงานแบบออฟไลน์และไม่เคยติดตั้งหรือรันอะไรเลย</p>
+          <dl class="stats fx">
+            <div><dt>รอบประเมินที่ผ่าน (67% เมื่อไม่มีสกิล)</dt><dd>100%</dd></div>
+            <div><dt>วินาทีต่อรอบ (61 เมื่อไม่มีสกิล)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">ดูรีโพ</a><a href="https://github.com/maumoya/skill-search/releases">รีลีส <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="เดโม: การค้นหาพบสกิลที่ติดตั้งไว้ จากนั้นการตรวจโฟลเดอร์รายงานความเสี่ยงสูงในโฟลเดอร์ทดสอบ ไม่มีอะไรถูกติดตั้งหรือรัน">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">สกิล Agent · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">ตรวจชื่อแบรนด์ก่อนจ่ายเงินให้กับมัน</p>
+          <p class="fx">สกิลสำหรับ Claude Code สำหรับผู้ก่อตั้งที่กำลังเลือกชื่อบริษัท ผลิตภัณฑ์ หรือแอป ตรวจ 1 ถึง 3 ชื่อใน 8 ด้านจากแหล่งข้อมูลสาธารณะ: โดเมน ชื่อบริษัท DBA เครื่องหมายการค้า สิทธิบัตร โลโก้และสโลแกน ชื่อบัญชีและแอปสโตร์ และการใช้งานจริง ทำงานแบบอ่านอย่างเดียว: ไม่ซื้อ ไม่จดทะเบียน ไม่ยื่นคำขอ และไม่สมัครอะไรทั้งสิ้น การค้นที่ล้มเหลว หมดเวลา หรือถูกบล็อกจะแสดงเป็น “ยังไม่ได้ตรวจ” ไม่มีทางแสดงเป็นข่าวดี เป็นเพียงการคัดกรองเบื้องต้น ไม่ใช่คำแนะนำทางกฎหมาย</p>
+          <p class="fx">วัดโดยไม่ใช้เครือข่าย: unit test ผ่าน <!--fact:nc_unit_tests-->69<!--/fact--> รายการ และกฎการตัดสินให้ไฟเขียวปลอม <!--fact:nc_verdict_fg-->0<!--/fact--> ครั้งจาก <!--fact:nc_verdict_combos-->65,536<!--/fact--> ชุดผลลัพธ์ของแต่ละด้าน</p>
+          <dl class="stats fx">
+            <div><dt>ไฟเขียวปลอม จากคำตอบเสีย <!--fact:nc_cases_after-->40<!--/fact--> รายการที่นำมาเล่นซ้ำ (เวอร์ชันแรก: <!--fact:nc_fg_before-->3<!--/fact--> จาก <!--fact:nc_cases_before-->24<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>คู่ชื่อที่ออกเสียงคล้ายและหน้าตาคล้ายตัดสินถูก</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">ดูรีโพ</a><a href="https://github.com/maumoya/name-clearance/releases">รีลีส <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="เดโม: คำสั่ง /name-clearance YourName เติมตาราง 8 ด้านด้วยไฟสถานะ (ไม่พบในการค้นที่ระบุ, ต้องทบทวน, ยังไม่ได้ตรวจ) และจบด้วยคำตัดสิน: เดินหน้าชั่วคราว พร้อมการทบทวน เป็นตัวอย่างที่สมมติขึ้น">
           </div>
         </figure>
       </div>

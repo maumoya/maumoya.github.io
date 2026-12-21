@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">Konu viajn ĵetonojn antaŭ kompaktigo.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="Kion tio montras"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">Montras plenigon de kunteksto, restantajn vicojn antaŭ kompaktigo kaj kiom kostas ĉiu instrukcia dosiero kaj lerto por voko. Nur legebla, senrete.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Trovu kapablon. Instalu nenion.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="Kion tio montras"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">Serĉas inter la kapabloj, kiujn vi jam havas, markas eksterajn trovaĵojn kiel nefidindajn kaj kontrolas riskojn en kapablo-dosierujo. Nurlega, eksterreta.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Kontrolu markonomon antaŭ ol vi pagos por ĝi.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="Kion tio montras"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">Kontrolas 1 ĝis 3 markonomojn en 8 kampoj el publikaj fontoj. Nurlega: malsukcesa serĉo aperas kiel nekontrolita, neniam kiel bona novaĵo.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -512,6 +526,49 @@
         <figure class="media fx-media">
           <div class="screen wide">
             <img src="../../media/token-meter-demo.gif" width="720" height="405" loading="lazy" alt="Demo: ĉiu vico verŝas pli da kunteksto en tankon; la mezurilo kalkulas la plenecon kaj la restantajn vicojn, markas la kaŝmemoron COLD, la CI-pordo stampas FAIL preter la 92%-a linio de aŭtomata kompaktigo, poste la konsila reĝimo proponas kion tranĉi.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">Agenta kapablo · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">Trovu kapablon. Instalu nenion.</p>
+          <p class="fx">Kapablo por Claude Code, kiu respondas al «ĉu ekzistas kapablo por X?» el tio, kion vi jam instalis. Eksteraj trovaĵoj estas markitaj kiel nefidindaj, kaj nurlega kontrolo raportas riskojn en kapablo-dosierujo antaŭ ol vi fidas ĝin. Ĝi funkcias eksterrete kaj neniam instalas nek rulas ion ajn.</p>
+          <dl class="stats fx">
+            <div><dt>sukcesaj taksaj rulaĵoj (67% sen la kapablo)</dt><dd>100%</dd></div>
+            <div><dt>sekundoj po rulaĵo (61 sen la kapablo)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">Vidi deponejon</a><a href="https://github.com/maumoya/skill-search/releases">Eldonoj <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="Demo: serĉo trovas instalitan kapablon, poste la dosieruja kontrolo raportas ALTAN RISKON en provdosierujo; nenio estas instalita nek rulata.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">Agenta kapablo · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">Kontrolu markonomon antaŭ ol vi pagos por ĝi.</p>
+          <p class="fx">Kapablo por Claude Code por fondintoj, kiuj elektas nomon por firmao, produkto aŭ aplikaĵo. Ĝi kontrolas 1 ĝis 3 nomojn en 8 kampoj el publikaj fontoj: retregionoj, firmaonomo, DBA, varmarkoj, patentoj, emblemoj kaj sloganoj, uzantnomoj kaj aplikaĵaj vendejoj, kaj reala uzo. Ĝi estas nurlega: ĝi neniam aĉetas, registras, enmetas peton aŭ aliĝas al io ajn. Serĉo, kiu malsukcesis, tro longe daŭris aŭ estis blokita, aperas kiel «nekontrolita», neniam kiel bona novaĵo. Nur antaŭkontrolo, ne jura konsilo.</p>
+          <p class="fx">Mezurite sen reto: <!--fact:nc_unit_tests-->69<!--/fact--> unuotestoj sukcesas, kaj la verdikta regulo donas <!--fact:nc_verdict_fg-->0<!--/fact--> falsajn verdojn tra <!--fact:nc_verdict_combos-->65,536<!--/fact--> kombinoj de kampaj rezultoj.</p>
+          <dl class="stats fx">
+            <div><dt>falsaj verdoj en <!--fact:nc_cases_after-->40<!--/fact--> reluditaj malbonaj respondoj (la unua versio: <!--fact:nc_fg_before-->3<!--/fact--> el <!--fact:nc_cases_before-->24<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>simile sonantaj kaj simile aspektantaj paroj ĝuste juĝitaj</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">Vidi deponejon</a><a href="https://github.com/maumoya/name-clearance/releases">Eldonoj <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="Demo: la komando /name-clearance YourName plenigas tabelon de 8 kampoj per lumoj (neniu trafo en la listigitaj serĉoj, kontrolenda, nekontrolita) kaj finiĝas per la verdikto: provizore antaŭeniri, kun kontrolo. Elpensita ekzemplo.">
           </div>
         </figure>
       </div>
