@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=72249d3f">
+<link rel="stylesheet" href="../../style.css?v=c5917ca0">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">Kenne deine Tokens, bevor du kompaktierst.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="Was das zeigt"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">Zeigt Kontextfüllung, verbleibende Turns vor der Kompaktierung und die Kosten jeder Instruktionsdatei und jedes Skills pro Aufruf. Nur lesend, offline.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Skill finden. Nichts installieren.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="Was das zeigt"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">Durchsucht die Skills, die Sie schon haben, markiert Funde von außen als nicht vertrauenswürdig und prüft einen Skill-Ordner auf Risiken. Nur Lesezugriff, offline.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Prüfe einen Markennamen, bevor du für ihn bezahlst.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="Was das zeigt"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">Prüft 1 bis 3 Markennamen in 8 Bereichen aus öffentlichen Quellen. Nur lesend: Eine fehlgeschlagene Abfrage erscheint als nicht geprüft, nie als gute Nachricht.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -517,6 +531,49 @@
       </div>
     </section>
 
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">Agent-Skill · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">Skill finden. Nichts installieren.</p>
+          <p class="fx">Ein Skill für Claude Code, der „Gibt es einen Skill für X?“ aus dem beantwortet, was Sie schon installiert haben. Funde von außen werden als nicht vertrauenswürdig markiert, und eine Prüfung nur mit Lesezugriff meldet die Risiken eines Skill-Ordners, bevor Sie ihm vertrauen. Er läuft offline und installiert oder startet nie etwas.</p>
+          <dl class="stats fx">
+            <div><dt>bestandene Eval-Läufe (67 % ohne den Skill)</dt><dd>100%</dd></div>
+            <div><dt>Sekunden pro Lauf (61 ohne den Skill)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">Repository ansehen</a><a href="https://github.com/maumoya/skill-search/releases">Releases <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="Demo: Eine Suche findet einen installierten Skill, dann meldet die Ordnerprüfung HOHES RISIKO für einen Testordner; nichts wird installiert oder ausgeführt.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">Agent-Skill · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">Prüfe einen Markennamen, bevor du für ihn bezahlst.</p>
+          <p class="fx">Ein Skill für Claude Code für Gründer, die einen Namen für eine Firma, ein Produkt oder eine App wählen. Er prüft 1 bis 3 Namen in 8 Bereichen aus öffentlichen Quellen: Domains, Firmenname, DBA, Marken, Patente, Logos und Slogans, Nutzernamen und App-Stores sowie tatsächliche Nutzung. Er arbeitet nur lesend: Er kauft, registriert und meldet nie etwas an und legt nirgends ein Konto an. Eine Abfrage, die fehlschlug, in ein Zeitlimit lief oder blockiert wurde, erscheint als „nicht geprüft“, nie als gute Nachricht. Nur eine Vorprüfung, keine Rechtsberatung.</p>
+          <p class="fx">Ohne Netzwerk gemessen: <!--fact:nc_unit_tests-->69<!--/fact--> Unit-Tests bestehen, und die Urteilsregel ergibt <!--fact:nc_verdict_fg-->0<!--/fact--> falsche Grünmeldungen über <!--fact:nc_verdict_combos-->65,536<!--/fact--> Kombinationen von Bereichsergebnissen.</p>
+          <dl class="stats fx">
+            <div><dt>falsche Grünmeldungen bei <!--fact:nc_cases_after-->40<!--/fact--> wiedergegebenen fehlerhaften Antworten (die erste Version: <!--fact:nc_fg_before-->3<!--/fact--> von <!--fact:nc_cases_before-->24<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>ähnlich klingende und ähnlich aussehende Paare richtig erkannt</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">Repository ansehen</a><a href="https://github.com/maumoya/name-clearance/releases">Releases <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="Demo: Der Befehl /name-clearance YourName füllt eine Tabelle mit 8 Bereichen mit Ampeln (kein Treffer in den aufgeführten Suchen, prüfen, nicht geprüft) und endet mit dem Urteil: vorläufig weitergehen, mit Prüfung. Ein erfundenes Beispiel.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="kiyo" class="scene project fam" data-scene="kiyo" aria-label="Kiyo-Studio-Plattformen">
       <div class="wrap fam-nav fx"><button class="fam-arrow" type="button" data-dir="-1" aria-label="Vorherige Plattform">‹</button><button class="fam-tab" type="button" aria-controls="kiyo-mac" translate="no">Mac</button><button class="fam-tab" type="button" aria-controls="kiyo-win" translate="no">Windows</button><button class="fam-arrow" type="button" data-dir="1" aria-label="Nächste Plattform">›</button></div>
       <div class="fam-track" tabindex="0" aria-label="Kiyo-Studio-Plattformen">
@@ -744,7 +801,7 @@
   <p>© 2026 Mauricio Moya · Open Source unter MIT-Lizenz · Kein Tracking, keine Cookies.</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=cde705b2" defer></script>
+<script src="../../search.js?v=260c74e0" defer></script>
 <script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>

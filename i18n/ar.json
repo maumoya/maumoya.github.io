@@ -787,5 +787,13 @@
   "seconds per run (61 without the skill)": "ثوانٍ لكل تشغيل (٦١ بدون المهارة)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "عرض: يعثر البحث على مهارة مثبّتة، ثم يبلّغ فحص المجلد عن خطورة عالية في مجلد اختبار؛ لا يُثبَّت ولا يُشغَّل شيء.",
   "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "يبحث في المهارات التي لديك، ويوسم ما يأتي من الخارج بأنه غير موثوق ويفحص مخاطر مجلد المهارة. للقراءة فقط، دون اتصال.",
-  "All features {0}": "كل الميزات {0}"
+  "All features {0}": "كل الميزات {0}",
+  "name-clearance": "name-clearance",
+  "Screen a brand name before you pay for it.": "افحص اسم العلامة قبل أن تدفع من أجله.",
+  "Screens 1 to 3 brand names across 8 areas from public sources. Read only: a failed lookup shows as not checked, never as good news.": "تفحص من 1 إلى 3 أسماء علامات في 8 مجالات من مصادر عامة. للقراءة فقط: البحث الفاشل يظهر بوصفه «لم يُفحص»، ولا يظهر أبدًا كخبر جيد.",
+  "A skill for Claude Code for founders choosing a company, product or app name. It screens 1 to 3 names across 8 areas from public sources: domains, company name, DBA, trademarks, patents, logos and slogans, handles and app stores, and real use. It is read only: it never buys, registers, files or signs up for anything. A lookup that failed, timed out or was blocked shows as “not checked”, never as good news. Screening only, not legal advice.": "مهارة لـ Claude Code للمؤسسين الذين يختارون اسمًا لشركة أو منتج أو تطبيق. تفحص من 1 إلى 3 أسماء في 8 مجالات من مصادر عامة: النطاقات، اسم الشركة، DBA، العلامات التجارية، براءات الاختراع، الشعارات والعبارات الدعائية، أسماء الحسابات ومتاجر التطبيقات، والاستخدام الفعلي. هي للقراءة فقط: لا تشتري ولا تسجّل ولا تقدّم طلبًا ولا تنشئ حسابًا في أي شيء. البحث الذي فشل أو انتهت مهلته أو حُجب يظهر بوصفه «لم يُفحص»، ولا يظهر أبدًا كخبر جيد. فحص أولي فقط، وليس استشارة قانونية.",
+  "Measured with no network: {0} unit tests pass, and the verdict rule gives {1} false greens across {2} combinations of area results.": "قياس بلا شبكة: {0} اختبار وحدة ناجح، وقاعدة الحكم تعطي {1} إشارة خضراء خاطئة في {2} تركيبة من نتائج المجالات.",
+  "false greens in {0} replayed bad answers (the first version: {1} in {2})": "إشارات خضراء خاطئة في {0} إجابة سيئة مُعادة (النسخة الأولى: {1} من {2})",
+  "sound-alike and look-alike pairs right": "أزواج متشابهة في النطق أو الشكل حُكم عليها بشكل صحيح",
+  "Demo: the command /name-clearance YourName fills a table of 8 areas with lights (no hit in listed searches, review, not checked) and ends with the verdict provisional advance, with review. A made-up example.": "عرض: الأمر /name-clearance YourName يملأ جدولًا من 8 مجالات بإشارات (لا نتيجة في عمليات البحث المذكورة، مراجعة، لم يُفحص) وينتهي بالحكم: تقدّم مؤقت، مع مراجعة. مثال مختلَق."
 }

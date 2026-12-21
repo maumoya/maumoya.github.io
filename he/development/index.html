@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=72249d3f">
+<link rel="stylesheet" href="../../style.css?v=c5917ca0">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">הכירו את הטוקנים שלכם לפני הדחיסה.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="מה זה מראה"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">מציג את מילוי ההקשר, כמה סבבים נותרו לפני הדחיסה ומה עולה כל קובץ הוראות וכל סקיל בכל קריאה. לקריאה בלבד, ללא חיבור לרשת.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">מצאו סקיל. אל תתקינו כלום.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="מה זה מראה"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">מחפש בסקילים שכבר יש לכם, מסמן ממצאים מבחוץ כלא מהימנים ובודק סיכונים בתיקיית סקיל. לקריאה בלבד, ללא חיבור.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">בדקו שם מותג לפני שאתם משלמים עליו.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="מה זה מראה"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">בודק 1 עד 3 שמות מותג ב-8 תחומים ממקורות ציבוריים. קריאה בלבד: בדיקה שנכשלה מוצגת כ״לא נבדק״, ואף פעם לא כחדשות טובות.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -517,6 +531,49 @@
       </div>
     </section>
 
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">כישור סוכן · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">מצאו סקיל. אל תתקינו כלום.</p>
+          <p class="fx">סקיל ל-Claude Code שעונה על «יש סקיל ל-X?» ממה שכבר מותקן אצלכם. מה שמגיע מבחוץ מסומן כלא מהימן, ובדיקה לקריאה בלבד מדווחת על סיכונים בתיקיית סקיל לפני שתסמכו עליה. היא פועלת ללא חיבור ולעולם לא מתקינה או מריצה דבר.</p>
+          <dl class="stats fx">
+            <div><dt>ריצות הערכה שעברו (67% בלי הסקיל)</dt><dd>100%</dd></div>
+            <div><dt>שניות לכל ריצה (61 בלי הסקיל)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">לצפייה במאגר</a><a href="https://github.com/maumoya/skill-search/releases">גרסאות <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="הדגמה: חיפוש מוצא סקיל מותקן, ואז בדיקת התיקייה מדווחת על סיכון גבוה בתיקיית בדיקה; דבר לא מותקן ולא מורץ.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">כישור סוכן · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">בדקו שם מותג לפני שאתם משלמים עליו.</p>
+          <p class="fx">סקיל ל-Claude Code למייסדים שבוחרים שם לחברה, למוצר או לאפליקציה. הוא בודק 1 עד 3 שמות ב-8 תחומים ממקורות ציבוריים: דומיינים, שם החברה, DBA, סימני מסחר, פטנטים, לוגואים וסלוגנים, שמות משתמש וחנויות אפליקציות, ושימוש בפועל. הוא לקריאה בלבד: הוא אף פעם לא קונה, לא רושם, לא מגיש בקשה ולא נרשם לשום דבר. בדיקה שנכשלה, שפג זמנה או שנחסמה מוצגת כ״לא נבדק״, ואף פעם לא כחדשות טובות. סינון ראשוני בלבד, לא ייעוץ משפטי.</p>
+          <p class="fx">נמדד בלי רשת: <!--fact:nc_unit_tests-->69<!--/fact--> בדיקות יחידה עוברות, וכלל ההכרעה נותן <!--fact:nc_verdict_fg-->0<!--/fact--> ירוקים שגויים ב-<!--fact:nc_verdict_combos-->65,536<!--/fact--> צירופים של תוצאות התחומים.</p>
+          <dl class="stats fx">
+            <div><dt>ירוקים שגויים ב-<!--fact:nc_cases_after-->40<!--/fact--> תשובות פגומות ששוחזרו (הגרסה הראשונה: <!--fact:nc_fg_before-->3<!--/fact--> מתוך <!--fact:nc_cases_before-->24<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>זוגות שנשמעים או נראים דומה זוהו נכון</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">לצפייה במאגר</a><a href="https://github.com/maumoya/name-clearance/releases">גרסאות <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="הדגמה: הפקודה /name-clearance YourName ממלאת טבלה של 8 תחומים באורות (אין ממצא בחיפושים המפורטים, לבדיקה, לא נבדק) ומסתיימת בהכרעה: התקדמות זמנית, עם בדיקה. דוגמה בדויה.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="kiyo" class="scene project fam" data-scene="kiyo" aria-label="הפלטפורמות של Kiyo Studio">
       <div class="wrap fam-nav fx"><button class="fam-arrow" type="button" data-dir="-1" aria-label="הפלטפורמה הקודמת">‹</button><button class="fam-tab" type="button" aria-controls="kiyo-mac" translate="no">Mac</button><button class="fam-tab" type="button" aria-controls="kiyo-win" translate="no">Windows</button><button class="fam-arrow" type="button" data-dir="1" aria-label="הפלטפורמה הבאה">›</button></div>
       <div class="fam-track" tabindex="0" aria-label="הפלטפורמות של Kiyo Studio">
@@ -744,7 +801,7 @@
   <p>© 2026 Mauricio Moya · קוד פתוח ברישיון MIT · בלי מעקב, בלי קובצי עוגיות.</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=cde705b2" defer></script>
+<script src="../../search.js?v=260c74e0" defer></script>
 <script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>

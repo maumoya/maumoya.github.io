@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=72249d3f">
+<link rel="stylesheet" href="../../style.css?v=c5917ca0">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">Jua tokens zako kabla ya ku-compact.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="Hii inaonyesha nini"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">Huonyesha kiwango cha context kilichojaa, zamu zilizobaki kabla ya ukandamizaji, na gharama ya kila faili la maelekezo na skill kwa kila wito. Kusoma tu, bila mtandao.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Tafuta skill. Usisakinishe chochote.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="Hii inaonyesha nini"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">Hutafuta kwenye skill ulizo nazo tayari, huweka alama ya kutoaminika kwa vya nje na hukagua hatari za folda ya skill. Kusoma tu, nje ya mtandao.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Kagua jina la chapa kabla hujalilipia.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="Hii inaonyesha nini"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">Hukagua majina 1 hadi 3 ya chapa katika maeneo 8 kutoka vyanzo vya umma. Kusoma tu: utafutaji ulioshindwa huonyeshwa kama “haijakaguliwa”, kamwe si kama habari njema.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -517,6 +531,49 @@
       </div>
     </section>
 
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">Skill ya wakala · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">Tafuta skill. Usisakinishe chochote.</p>
+          <p class="fx">Skill ya Claude Code inayojibu “je, kuna skill ya X?” kutoka kwa ulichokisakinisha tayari. Vitu vya nje huwekewa alama ya kutoaminika, na ukaguzi wa kusoma tu huripoti hatari kwenye folda ya skill kabla hujaiamini. Hufanya kazi nje ya mtandao na haisakinishi wala kuendesha chochote.</p>
+          <dl class="stats fx">
+            <div><dt>mizunguko ya tathmini iliyofaulu (67% bila skill)</dt><dd>100%</dd></div>
+            <div><dt>sekunde kwa kila mzunguko (61 bila skill)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">Tazama hazina</a><a href="https://github.com/maumoya/skill-search/releases">Matoleo <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="Onyesho: utafutaji unapata skill iliyosakinishwa, kisha ukaguzi wa folda unaripoti HATARI KUBWA kwenye folda ya majaribio; hakuna kinachosakinishwa wala kuendeshwa.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">Skill ya wakala · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">Kagua jina la chapa kabla hujalilipia.</p>
+          <p class="fx">Skill ya Claude Code kwa waanzilishi wanaochagua jina la kampuni, bidhaa au app. Hukagua majina 1 hadi 3 katika maeneo 8 kutoka vyanzo vya umma: vikoa, jina la kampuni, DBA, alama za biashara, hataza, nembo na kaulimbiu, majina ya akaunti na maduka ya app, na matumizi halisi. Ni ya kusoma tu: hainunui, haisajili, haiwasilishi ombi wala haijiandikishi popote. Utafutaji ulioshindwa, uliopitwa na muda au uliozuiwa huonyeshwa kama “haijakaguliwa”, kamwe si kama habari njema. Ni ukaguzi wa awali tu, si ushauri wa kisheria.</p>
+          <p class="fx">Imepimwa bila mtandao: majaribio <!--fact:nc_unit_tests-->69<!--/fact--> ya vipengele yanafaulu, na kanuni ya uamuzi inatoa kijani bandia <!--fact:nc_verdict_fg-->0<!--/fact--> katika michanganyiko <!--fact:nc_verdict_combos-->65,536<!--/fact--> ya matokeo ya maeneo.</p>
+          <dl class="stats fx">
+            <div><dt>kijani bandia katika majibu mabaya <!--fact:nc_cases_after-->40<!--/fact--> yaliyorudiwa (toleo la kwanza: <!--fact:nc_fg_before-->3<!--/fact--> kati ya <!--fact:nc_cases_before-->24<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>jozi zinazofanana kwa sauti na kwa sura zilizotambuliwa sawasawa</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">Tazama hazina</a><a href="https://github.com/maumoya/name-clearance/releases">Matoleo <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="Onyesho: amri /name-clearance YourName inajaza jedwali la maeneo 8 kwa taa (hakuna kilichopatikana katika utafutaji ulioorodheshwa, pitia, haijakaguliwa) na kuishia na uamuzi: endelea kwa muda, pamoja na mapitio. Mfano wa kubuni.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="kiyo" class="scene project fam" data-scene="kiyo" aria-label="Majukwaa ya Kiyo Studio">
       <div class="wrap fam-nav fx"><button class="fam-arrow" type="button" data-dir="-1" aria-label="Jukwaa lililotangulia">‹</button><button class="fam-tab" type="button" aria-controls="kiyo-mac" translate="no">Mac</button><button class="fam-tab" type="button" aria-controls="kiyo-win" translate="no">Windows</button><button class="fam-arrow" type="button" data-dir="1" aria-label="Jukwaa linalofuata">›</button></div>
       <div class="fam-track" tabindex="0" aria-label="Majukwaa ya Kiyo Studio">
@@ -744,7 +801,7 @@
   <p>© 2026 Mauricio Moya · Chanzo huria chini ya MIT · Hakuna ufuatiliaji, hakuna vidakuzi.</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=cde705b2" defer></script>
+<script src="../../search.js?v=260c74e0" defer></script>
 <script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>

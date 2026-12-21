@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=72249d3f">
+<link rel="stylesheet" href="../../style.css?v=c5917ca0">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">توکن‌هایتان را پیش از compact بشناسید.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="این نشان می‌دهد"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">میزان پرشدن context، نوبت‌های باقی‌مانده تا فشرده‌سازی و هزینه هر فایل دستورالعمل و هر skill در هر فراخوانی را نشان می‌دهد. فقط‌خواندنی، آفلاین.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">یک اسکیل پیدا کنید. چیزی نصب نکنید.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="این نشان می‌دهد"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">در اسکیل‌هایی که دارید جست‌وجو می‌کند، یافته‌های بیرونی را نامعتبر برچسب می‌زند و خطرهای پوشه اسکیل را بررسی می‌کند. فقط‌خواندنی، آفلاین.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">پیش از آنکه برای یک نام برند پول بدهید، آن را بررسی کنید.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="این نشان می‌دهد"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">از منابع عمومی، 1 تا 3 نام برند را در 8 حوزه بررسی می‌کند. فقط‌خواندنی: جست‌وجوی ناموفق به صورت «بررسی نشده» نشان داده می‌شود، نه هرگز به عنوان خبر خوب.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -517,6 +531,49 @@
       </div>
     </section>
 
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">اسکیل ایجنت · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">یک اسکیل پیدا کنید. چیزی نصب نکنید.</p>
+          <p class="fx">اسکیلی برای Claude Code که به «آیا اسکیلی برای X هست؟» از میان آنچه از قبل نصب کرده‌اید پاسخ می‌دهد. یافته‌های بیرونی نامعتبر برچسب می‌خورند و یک بررسی فقط‌خواندنی پیش از آنکه اعتماد کنید خطرهای پوشه اسکیل را گزارش می‌دهد. آفلاین کار می‌کند و هرگز چیزی نصب یا اجرا نمی‌کند.</p>
+          <dl class="stats fx">
+            <div><dt>اجراهای ارزیابی موفق (۶۷٪ بدون اسکیل)</dt><dd>100%</dd></div>
+            <div><dt>ثانیه در هر اجرا (۶۱ بدون اسکیل)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">دیدن مخزن</a><a href="https://github.com/maumoya/skill-search/releases">نسخه‌ها <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="دمو: جست‌وجو یک اسکیل نصب‌شده را پیدا می‌کند، سپس بررسی پوشه روی یک پوشه آزمایشی خطر بالا گزارش می‌دهد؛ چیزی نصب یا اجرا نمی‌شود.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">اسکیل ایجنت · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">پیش از آنکه برای یک نام برند پول بدهید، آن را بررسی کنید.</p>
+          <p class="fx">اسکیلی برای Claude Code برای بنیان‌گذارانی که نام شرکت، محصول یا اپ انتخاب می‌کنند. از منابع عمومی، 1 تا 3 نام را در 8 حوزه بررسی می‌کند: دامنه‌ها، نام شرکت، DBA، علائم تجاری، پتنت‌ها، لوگوها و شعارها، نام‌های کاربری و فروشگاه‌های اپ، و استفاده واقعی. فقط‌خواندنی است: هرگز چیزی نمی‌خرد، ثبت نمی‌کند، درخواستی نمی‌فرستد و در جایی ثبت‌نام نمی‌کند. جست‌وجویی که ناموفق بوده، زمانش تمام شده یا مسدود شده، به صورت «بررسی نشده» نشان داده می‌شود، نه هرگز به عنوان خبر خوب. فقط یک بررسی اولیه است، نه مشاوره حقوقی.</p>
+          <p class="fx">اندازه‌گیری بدون شبکه: <!--fact:nc_unit_tests-->69<!--/fact--> تست واحد قبول می‌شوند و قاعده حکم در <!--fact:nc_verdict_combos-->65,536<!--/fact--> ترکیب از نتایج حوزه‌ها <!--fact:nc_verdict_fg-->0<!--/fact--> سبز کاذب می‌دهد.</p>
+          <dl class="stats fx">
+            <div><dt>سبز کاذب در <!--fact:nc_cases_after-->40<!--/fact--> پاسخ خراب بازپخش‌شده (نسخه اول: <!--fact:nc_fg_before-->3<!--/fact--> از <!--fact:nc_cases_before-->24<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>جفت‌های هم‌آوا و هم‌شکل درست تشخیص داده شدند</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">دیدن مخزن</a><a href="https://github.com/maumoya/name-clearance/releases">نسخه‌ها <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="دمو: فرمان /name-clearance YourName جدولی از 8 حوزه را با چراغ‌ها پر می‌کند (بدون نتیجه در جست‌وجوهای فهرست‌شده، بازبینی، بررسی نشده) و با این حکم تمام می‌شود: پیشروی موقت، همراه با بازبینی. یک مثال ساختگی.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="kiyo" class="scene project fam" data-scene="kiyo" aria-label="پلتفرم‌های Kiyo Studio">
       <div class="wrap fam-nav fx"><button class="fam-arrow" type="button" data-dir="-1" aria-label="پلتفرم قبلی">‹</button><button class="fam-tab" type="button" aria-controls="kiyo-mac" translate="no">Mac</button><button class="fam-tab" type="button" aria-controls="kiyo-win" translate="no">Windows</button><button class="fam-arrow" type="button" data-dir="1" aria-label="پلتفرم بعدی">›</button></div>
       <div class="fam-track" tabindex="0" aria-label="پلتفرم‌های Kiyo Studio">
@@ -744,7 +801,7 @@
   <p>© 2026 Mauricio Moya · متن‌باز با مجوز MIT · بدون ردیابی، بدون کوکی.</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=cde705b2" defer></script>
+<script src="../../search.js?v=260c74e0" defer></script>
 <script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>

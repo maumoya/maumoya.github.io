@@ -787,5 +787,13 @@
   "seconds per run (61 without the skill)": "每次运行的秒数(不用该技能为 61)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "演示:搜索找到一个已安装的技能,随后文件夹检查在测试文件夹上报告高风险;没有安装或运行任何东西。",
   "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "搜索你已有的技能,把外部找到的标为不可信,并检查技能文件夹的风险。只读,离线。",
-  "All features {0}": "全部功能 {0}"
+  "All features {0}": "全部功能 {0}",
+  "name-clearance": "name-clearance",
+  "Screen a brand name before you pay for it.": "付钱之前，先筛查品牌名。",
+  "Screens 1 to 3 brand names across 8 areas from public sources. Read only: a failed lookup shows as not checked, never as good news.": "用公开来源在 8 个方面筛查 1 到 3 个品牌名。只读：查询失败会显示为“未检查”，绝不会当作好消息。",
+  "A skill for Claude Code for founders choosing a company, product or app name. It screens 1 to 3 names across 8 areas from public sources: domains, company name, DBA, trademarks, patents, logos and slogans, handles and app stores, and real use. It is read only: it never buys, registers, files or signs up for anything. A lookup that failed, timed out or was blocked shows as “not checked”, never as good news. Screening only, not legal advice.": "一个 Claude Code 技能，面向正在为公司、产品或应用取名的创始人。它用公开来源在 8 个方面筛查 1 到 3 个名字：域名、公司名称、DBA、商标、专利、标志和标语、账号名和应用商店，以及实际使用情况。它是只读的：从不购买、注册、提交申请或开通任何账号。查询失败、超时或被拦截时显示为“未检查”，绝不会当作好消息。仅作筛查，不构成法律意见。",
+  "Measured with no network: {0} unit tests pass, and the verdict rule gives {1} false greens across {2} combinations of area results.": "在无网络条件下测得：{0} 个单元测试通过，裁定规则在 {2} 种各方面结果的组合中出现 {1} 个假绿灯。",
+  "false greens in {0} replayed bad answers (the first version: {1} in {2})": "个假绿灯，共重放 {0} 个坏响应（第一版：{2} 个中有 {1} 个）",
+  "sound-alike and look-alike pairs right": "读音相近和外观相近的名称对判断正确",
+  "Demo: the command /name-clearance YourName fills a table of 8 areas with lights (no hit in listed searches, review, not checked) and ends with the verdict provisional advance, with review. A made-up example.": "演示：命令 /name-clearance YourName 用指示灯填满一张 8 个方面的表格（所列搜索中无命中、需复核、未检查），最后给出裁定：暂时推进，需复核。示例为虚构。"
 }

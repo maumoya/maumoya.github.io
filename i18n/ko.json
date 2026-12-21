@@ -787,5 +787,13 @@
   "seconds per run (61 without the skill)": "실행당 초(스킬 없이는 61)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "데모: 검색이 설치된 스킬을 찾고, 폴더 검사가 테스트 폴더에서 높은 위험을 보고합니다. 아무것도 설치되거나 실행되지 않습니다.",
   "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "이미 가진 스킬에서 검색하고, 외부에서 찾은 것을 신뢰할 수 없음으로 표시하며, 스킬 폴더의 위험을 검사합니다. 읽기 전용, 오프라인.",
-  "All features {0}": "모든 기능 {0}"
+  "All features {0}": "모든 기능 {0}",
+  "name-clearance": "name-clearance",
+  "Screen a brand name before you pay for it.": "돈을 쓰기 전에 브랜드 이름을 먼저 살펴보세요.",
+  "Screens 1 to 3 brand names across 8 areas from public sources. Read only: a failed lookup shows as not checked, never as good news.": "공개 자료로 8개 영역에서 브랜드 이름 1~3개를 살펴봅니다. 읽기 전용: 실패한 조회는 “확인 안 됨”으로 표시되며, 좋은 소식으로 표시되는 일은 없습니다.",
+  "A skill for Claude Code for founders choosing a company, product or app name. It screens 1 to 3 names across 8 areas from public sources: domains, company name, DBA, trademarks, patents, logos and slogans, handles and app stores, and real use. It is read only: it never buys, registers, files or signs up for anything. A lookup that failed, timed out or was blocked shows as “not checked”, never as good news. Screening only, not legal advice.": "회사, 제품, 앱의 이름을 고르는 창업자를 위한 Claude Code용 스킬입니다. 공개 자료로 8개 영역에서 이름 1~3개를 살펴봅니다. 도메인, 회사명, DBA, 상표, 특허, 로고와 슬로건, 계정 이름과 앱 스토어, 실제 사용 여부입니다. 읽기 전용이라 어떤 것도 구매, 등록, 출원, 가입하지 않습니다. 실패했거나 시간이 초과됐거나 차단된 조회는 “확인 안 됨”으로 표시되며, 좋은 소식으로 표시되는 일은 없습니다. 사전 점검일 뿐 법률 자문이 아닙니다.",
+  "Measured with no network: {0} unit tests pass, and the verdict rule gives {1} false greens across {2} combinations of area results.": "네트워크 없이 측정: 단위 테스트 {0}개가 통과하고, 판정 규칙은 영역별 결과 조합 {2}가지에서 거짓 초록불 {1}건을 냅니다.",
+  "false greens in {0} replayed bad answers (the first version: {1} in {2})": "거짓 초록불 건수, 재생한 잘못된 응답 {0}건 중 (첫 버전: {2}건 중 {1}건)",
+  "sound-alike and look-alike pairs right": "소리가 비슷하거나 모양이 비슷한 이름 쌍을 올바르게 판정",
+  "Demo: the command /name-clearance YourName fills a table of 8 areas with lights (no hit in listed searches, review, not checked) and ends with the verdict provisional advance, with review. A made-up example.": "데모: /name-clearance YourName 명령이 8개 영역 표를 신호등으로 채우고(나열된 검색에서 일치 없음, 검토 필요, 확인 안 됨) 판정 “잠정 진행, 검토 필요”로 끝납니다. 지어낸 예시입니다."
 }

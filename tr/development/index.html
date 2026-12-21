@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=72249d3f">
+<link rel="stylesheet" href="../../style.css?v=c5917ca0">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">Compact'tan önce token'larını tanı.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="Bu ne gösteriyor"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">Bağlam doluluğunu, sıkıştırmaya kalan turları ve her talimat dosyası ile becerinin çağrı başına maliyetini gösterir. Salt okunur, çevrimdışı.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Bir skill bul. Hiçbir şey kurma.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="Bu ne gösteriyor"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">Zaten sahip olduğunuz skill'lerde arar, dışarıdan bulunanları güvenilmez diye etiketler ve bir skill klasörünün risklerini denetler. Salt okunur, çevrimdışı.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">Bir marka adına para ödemeden önce onu tarayın.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="Bu ne gösteriyor"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">Açık kaynaklardan 8 alanda 1 ila 3 marka adını tarar. Salt okunur: başarısız bir sorgu “kontrol edilmedi” olarak görünür, asla iyi haber olarak değil.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -517,6 +531,49 @@
       </div>
     </section>
 
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">Ajan becerisi · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">Bir skill bul. Hiçbir şey kurma.</p>
+          <p class="fx">Claude Code için, “X için bir skill var mı?” sorusunu zaten kurduklarınızdan yanıtlayan bir skill. Dışarıdan bulunanlar güvenilmez olarak etiketlenir ve salt okunur bir denetim, siz güvenmeden önce skill klasöründeki riskleri bildirir. Çevrimdışı çalışır ve hiçbir şeyi kurmaz ya da çalıştırmaz.</p>
+          <dl class="stats fx">
+            <div><dt>geçen değerlendirme çalıştırmaları (skill olmadan %67)</dt><dd>100%</dd></div>
+            <div><dt>çalıştırma başına saniye (skill olmadan 61)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">Depoyu gör</a><a href="https://github.com/maumoya/skill-search/releases">Sürümler <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="Demo: bir arama kurulu bir skill bulur, ardından klasör denetimi bir test klasöründe YÜKSEK RİSK bildirir; hiçbir şey kurulmaz ya da çalıştırılmaz.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">Ajan becerisi · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">Bir marka adına para ödemeden önce onu tarayın.</p>
+          <p class="fx">Şirket, ürün veya uygulama adı seçen kurucular için bir Claude Code becerisi. Açık kaynaklardan 8 alanda 1 ila 3 adı tarar: alan adları, şirket adı, DBA, tescilli markalar, patentler, logolar ve sloganlar, kullanıcı adları ve uygulama mağazaları ile gerçek kullanım. Salt okunurdur: hiçbir şey satın almaz, tescil etmez, başvuru yapmaz ve hiçbir yere kaydolmaz. Başarısız olan, zaman aşımına uğrayan veya engellenen bir sorgu “kontrol edilmedi” olarak görünür, asla iyi haber olarak değil. Yalnızca ön taramadır, hukuki tavsiye değildir.</p>
+          <p class="fx">Ağ olmadan ölçüldü: <!--fact:nc_unit_tests-->69<!--/fact--> birim testi geçiyor ve karar kuralı, alan sonuçlarının <!--fact:nc_verdict_combos-->65,536<!--/fact--> kombinasyonunda <!--fact:nc_verdict_fg-->0<!--/fact--> yanlış yeşil veriyor.</p>
+          <dl class="stats fx">
+            <div><dt>yanlış yeşil, yeniden oynatılan <!--fact:nc_cases_after-->40<!--/fact--> hatalı yanıtta (ilk sürüm: <!--fact:nc_cases_before-->24<!--/fact--> içinde <!--fact:nc_fg_before-->3<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>benzer okunan ve benzer görünen çiftler doğru değerlendirildi</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">Depoyu gör</a><a href="https://github.com/maumoya/name-clearance/releases">Sürümler <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="Demo: /name-clearance YourName komutu 8 alanlık bir tabloyu ışıklarla doldurur (listelenen aramalarda sonuç yok, incele, kontrol edilmedi) ve şu kararla biter: geçici olarak ilerle, incelemeyle. Uydurma bir örnek.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="kiyo" class="scene project fam" data-scene="kiyo" aria-label="Kiyo Studio platformları">
       <div class="wrap fam-nav fx"><button class="fam-arrow" type="button" data-dir="-1" aria-label="Önceki platform">‹</button><button class="fam-tab" type="button" aria-controls="kiyo-mac" translate="no">Mac</button><button class="fam-tab" type="button" aria-controls="kiyo-win" translate="no">Windows</button><button class="fam-arrow" type="button" data-dir="1" aria-label="Sonraki platform">›</button></div>
       <div class="fam-track" tabindex="0" aria-label="Kiyo Studio platformları">
@@ -744,7 +801,7 @@
   <p>© 2026 Mauricio Moya · MIT lisanslı açık kaynak · İzleme yok, çerez yok.</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=cde705b2" defer></script>
+<script src="../../search.js?v=260c74e0" defer></script>
 <script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>

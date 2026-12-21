@@ -787,5 +787,13 @@
   "seconds per run (61 without the skill)": "1 回あたりの秒数(スキルなしでは 61)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "デモ:検索でインストール済みのスキルが見つかり、続いてフォルダチェックがテスト用フォルダを高リスクと報告します。何もインストールも実行もされません。",
   "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "すでにあるスキルを検索し、外部で見つけたものを信頼できないものとして表示し、スキルフォルダのリスクを確認します。読み取り専用、オフライン。",
-  "All features {0}": "すべての機能 {0}"
+  "All features {0}": "すべての機能 {0}",
+  "name-clearance": "name-clearance",
+  "Screen a brand name before you pay for it.": "お金を払う前に、ブランド名を調べる。",
+  "Screens 1 to 3 brand names across 8 areas from public sources. Read only: a failed lookup shows as not checked, never as good news.": "公開情報をもとに、1 から 3 個のブランド名を 8 つの領域で調べます。読み取り専用で、失敗した照会は「未確認」と表示され、良い知らせとして扱われることはありません。",
+  "A skill for Claude Code for founders choosing a company, product or app name. It screens 1 to 3 names across 8 areas from public sources: domains, company name, DBA, trademarks, patents, logos and slogans, handles and app stores, and real use. It is read only: it never buys, registers, files or signs up for anything. A lookup that failed, timed out or was blocked shows as “not checked”, never as good news. Screening only, not legal advice.": "会社名、製品名、アプリ名を選ぶ創業者のための Claude Code 用スキルです。公開情報をもとに、1 から 3 個の名前を 8 つの領域で調べます。ドメイン、会社名、DBA、商標、特許、ロゴとスローガン、アカウント名とアプリストア、実際の使用状況です。読み取り専用で、購入、登録、出願、申し込みは一切行いません。失敗した照会、タイムアウトした照会、ブロックされた照会は「未確認」と表示され、良い知らせとして扱われることはありません。簡易な調査であり、法的助言ではありません。",
+  "Measured with no network: {0} unit tests pass, and the verdict rule gives {1} false greens across {2} combinations of area results.": "ネットワークなしで計測: ユニットテスト {0} 件が合格し、判定ルールは領域ごとの結果の組み合わせ {2} 通りで偽の緑が {1} 件です。",
+  "false greens in {0} replayed bad answers (the first version: {1} in {2})": "偽の緑の件数、再生した不正な応答 {0} 件中(最初のバージョン: {2} 件中 {1} 件)",
+  "sound-alike and look-alike pairs right": "音が似た名前と見た目が似た名前の組を正しく判定",
+  "Demo: the command /name-clearance YourName fills a table of 8 areas with lights (no hit in listed searches, review, not checked) and ends with the verdict provisional advance, with review. A made-up example.": "デモ: コマンド /name-clearance YourName が 8 領域の表をランプで埋め(記載の検索で該当なし、要確認、未確認)、判定「暫定的に進める、要確認」で終わります。架空の例です。"
 }

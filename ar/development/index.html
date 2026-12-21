@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=72249d3f">
+<link rel="stylesheet" href="../../style.css?v=c5917ca0">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">اعرف رموزك قبل الضغط.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="ما يوضحه هذا"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">يعرض امتلاء السياق والأدوار المتبقية قبل الضغط وتكلفة كل ملف تعليمات ومهارة لكل استدعاء. للقراءة فقط، دون اتصال.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">اعثر على مهارة. لا تثبّت شيئًا.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="ما يوضحه هذا"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">يبحث في المهارات التي لديك، ويوسم ما يأتي من الخارج بأنه غير موثوق ويفحص مخاطر مجلد المهارة. للقراءة فقط، دون اتصال.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">افحص اسم العلامة قبل أن تدفع من أجله.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="ما يوضحه هذا"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">تفحص من 1 إلى 3 أسماء علامات في 8 مجالات من مصادر عامة. للقراءة فقط: البحث الفاشل يظهر بوصفه «لم يُفحص»، ولا يظهر أبدًا كخبر جيد.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -517,6 +531,49 @@
       </div>
     </section>
 
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">مهارة وكيل · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">اعثر على مهارة. لا تثبّت شيئًا.</p>
+          <p class="fx">مهارة لـ Claude Code تجيب عن «هل توجد مهارة لـ X؟» من المهارات المثبّتة لديك أصلًا. ما يأتي من الخارج يُوسَم بأنه غير موثوق، وفحص للقراءة فقط يبلّغ عن المخاطر في مجلد المهارة قبل أن تثق به. تعمل دون اتصال ولا تثبّت ولا تشغّل أي شيء.</p>
+          <dl class="stats fx">
+            <div><dt>تشغيلات التقييم الناجحة (٦٧٪ بدون المهارة)</dt><dd>100%</dd></div>
+            <div><dt>ثوانٍ لكل تشغيل (٦١ بدون المهارة)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">عرض المستودع</a><a href="https://github.com/maumoya/skill-search/releases">الإصدارات <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="عرض: يعثر البحث على مهارة مثبّتة، ثم يبلّغ فحص المجلد عن خطورة عالية في مجلد اختبار؛ لا يُثبَّت ولا يُشغَّل شيء.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">مهارة وكيل · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">افحص اسم العلامة قبل أن تدفع من أجله.</p>
+          <p class="fx">مهارة لـ Claude Code للمؤسسين الذين يختارون اسمًا لشركة أو منتج أو تطبيق. تفحص من 1 إلى 3 أسماء في 8 مجالات من مصادر عامة: النطاقات، اسم الشركة، DBA، العلامات التجارية، براءات الاختراع، الشعارات والعبارات الدعائية، أسماء الحسابات ومتاجر التطبيقات، والاستخدام الفعلي. هي للقراءة فقط: لا تشتري ولا تسجّل ولا تقدّم طلبًا ولا تنشئ حسابًا في أي شيء. البحث الذي فشل أو انتهت مهلته أو حُجب يظهر بوصفه «لم يُفحص»، ولا يظهر أبدًا كخبر جيد. فحص أولي فقط، وليس استشارة قانونية.</p>
+          <p class="fx">قياس بلا شبكة: <!--fact:nc_unit_tests-->69<!--/fact--> اختبار وحدة ناجح، وقاعدة الحكم تعطي <!--fact:nc_verdict_fg-->0<!--/fact--> إشارة خضراء خاطئة في <!--fact:nc_verdict_combos-->65,536<!--/fact--> تركيبة من نتائج المجالات.</p>
+          <dl class="stats fx">
+            <div><dt>إشارات خضراء خاطئة في <!--fact:nc_cases_after-->40<!--/fact--> إجابة سيئة مُعادة (النسخة الأولى: <!--fact:nc_fg_before-->3<!--/fact--> من <!--fact:nc_cases_before-->24<!--/fact-->)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>أزواج متشابهة في النطق أو الشكل حُكم عليها بشكل صحيح</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">عرض المستودع</a><a href="https://github.com/maumoya/name-clearance/releases">الإصدارات <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="عرض: الأمر /name-clearance YourName يملأ جدولًا من 8 مجالات بإشارات (لا نتيجة في عمليات البحث المذكورة، مراجعة، لم يُفحص) وينتهي بالحكم: تقدّم مؤقت، مع مراجعة. مثال مختلَق.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="kiyo" class="scene project fam" data-scene="kiyo" aria-label="منصات Kiyo Studio">
       <div class="wrap fam-nav fx"><button class="fam-arrow" type="button" data-dir="-1" aria-label="المنصة السابقة">‹</button><button class="fam-tab" type="button" aria-controls="kiyo-mac" translate="no">Mac</button><button class="fam-tab" type="button" aria-controls="kiyo-win" translate="no">Windows</button><button class="fam-arrow" type="button" data-dir="1" aria-label="المنصة التالية">›</button></div>
       <div class="fam-track" tabindex="0" aria-label="منصات Kiyo Studio">
@@ -744,7 +801,7 @@
   <p>© 2026 Mauricio Moya · مفتوح المصدر برخصة MIT · بلا تتبّع ولا ملفات تعريف ارتباط.</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=cde705b2" defer></script>
+<script src="../../search.js?v=260c74e0" defer></script>
 <script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>

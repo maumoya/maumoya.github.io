@@ -86,7 +86,7 @@
 <link rel="alternate" hreflang="x-default" href="https://maumoya.github.io/development/">
 <!-- /i18n-alt -->
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../style.css?v=72249d3f">
+<link rel="stylesheet" href="../../style.css?v=c5917ca0">
 <script>(function(d){if("IntersectionObserver" in window)d.classList.add("js");try{var t=localStorage.getItem("mm-theme")||"apple",l=null;if(t&&t!=="clean")d.dataset.theme=t;var m=localStorage.getItem("mm-mode");if(m==="light"||m==="dark")d.dataset.mode=m;if(l&&l!=="en"){d.classList.add("i18n-wait");if(l==="ar"||l==="he")d.dir="rtl";}}catch(e){}})(document.documentElement);</script>
 </head>
 <body data-scene="base">
@@ -112,6 +112,8 @@
   <a href="#crawlhound" data-for="crawlhound"><span>crawlhound</span></a>
   <a href="#truly-done" data-for="truly-done"><span>truly-done</span></a>
   <a href="#token-meter" data-for="token-meter"><span>token-meter</span></a>
+  <a href="#skill-search" data-for="skill-search"><span>skill-search</span></a>
+  <a href="#name-clearance" data-for="name-clearance"><span>name-clearance</span></a>
   <a href="#kiyo" data-for="kiyo"><span>Kiyo Studio</span></a>
   <a href="#ghost" data-for="ghost"><span>LKND Ghost Text</span></a>
   <a href="#bb" data-for="bb"><span>Boredom Blaster</span></a>
@@ -211,6 +213,18 @@
           <p class="rc-tag">컴팩트 전에 토큰부터 파악하세요.</p>
           <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-token-meter" aria-label="이 프로젝트가 보여주는 것"><span aria-hidden="true"></span></button>
           <p class="insight" id="ins-token-meter" role="note">컨텍스트 사용량, 압축 전 남은 턴 수, 각 지침 파일과 스킬의 호출당 비용을 보여줍니다. 읽기 전용, 오프라인.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/skill-search"><span class="rc-name" translate="no">skill-search</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">스킬을 찾으세요. 아무것도 설치하지 마세요.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-skill-search" aria-label="이 프로젝트가 보여주는 것"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-skill-search" role="note">이미 가진 스킬에서 검색하고, 외부에서 찾은 것을 신뢰할 수 없음으로 표시하며, 스킬 폴더의 위험을 검사합니다. 읽기 전용, 오프라인.</p>
+        </div>
+        <div class="rcard">
+          <a class="rc-link" href="https://github.com/maumoya/name-clearance"><span class="rc-name" translate="no">name-clearance</span> <span class="rc-lang" translate="no">Python</span></a>
+          <p class="rc-tag">돈을 쓰기 전에 브랜드 이름을 먼저 살펴보세요.</p>
+          <button class="ins-btn" type="button" aria-expanded="false" aria-controls="ins-name-clearance" aria-label="이 프로젝트가 보여주는 것"><span aria-hidden="true"></span></button>
+          <p class="insight" id="ins-name-clearance" role="note">공개 자료로 8개 영역에서 브랜드 이름 1~3개를 살펴봅니다. 읽기 전용: 실패한 조회는 “확인 안 됨”으로 표시되며, 좋은 소식으로 표시되는 일은 없습니다.</p>
         </div>
         <div class="rcard">
           <a class="rc-link" href="https://github.com/maumoya/SignalForge"><span class="rc-name" translate="no">SignalForge</span> <span class="rc-lang" translate="no">Python</span></a>
@@ -517,6 +531,49 @@
       </div>
     </section>
 
+    <section id="skill-search" class="scene project" data-scene="skill-search" aria-labelledby="skill-search-h">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow fx">에이전트 스킬 · GitHub Action</p>
+          <h3 id="skill-search-h" class="fx">skill-search</h3>
+          <p class="tag fx">스킬을 찾으세요. 아무것도 설치하지 마세요.</p>
+          <p class="fx">“X용 스킬이 있나요?”라는 질문에 이미 설치된 스킬로 답하는 Claude Code용 스킬입니다. 외부에서 찾은 것은 신뢰할 수 없음으로 표시하고, 믿기 전에 읽기 전용 검사로 스킬 폴더의 위험을 알려 줍니다. 오프라인으로 작동하며 아무것도 설치하거나 실행하지 않습니다.</p>
+          <dl class="stats fx">
+            <div><dt>통과한 평가 실행(스킬 없이는 67%)</dt><dd>100%</dd></div>
+            <div><dt>실행당 초(스킬 없이는 61)</dt><dd>21</dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/skill-search">저장소 보기</a><a href="https://github.com/maumoya/skill-search/releases">릴리스 <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/skill-search-demo.gif" width="720" height="456" loading="lazy" alt="데모: 검색이 설치된 스킬을 찾고, 폴더 검사가 테스트 폴더에서 높은 위험을 보고합니다. 아무것도 설치되거나 실행되지 않습니다.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="name-clearance" class="scene project" data-scene="name-clearance" aria-labelledby="name-clearance-h">
+      <div class="wrap split rev">
+        <div class="copy">
+          <p class="eyebrow fx">에이전트 스킬 · Claude Code</p>
+          <h3 id="name-clearance-h" class="fx">name-clearance</h3>
+          <p class="tag fx">돈을 쓰기 전에 브랜드 이름을 먼저 살펴보세요.</p>
+          <p class="fx">회사, 제품, 앱의 이름을 고르는 창업자를 위한 Claude Code용 스킬입니다. 공개 자료로 8개 영역에서 이름 1~3개를 살펴봅니다. 도메인, 회사명, DBA, 상표, 특허, 로고와 슬로건, 계정 이름과 앱 스토어, 실제 사용 여부입니다. 읽기 전용이라 어떤 것도 구매, 등록, 출원, 가입하지 않습니다. 실패했거나 시간이 초과됐거나 차단된 조회는 “확인 안 됨”으로 표시되며, 좋은 소식으로 표시되는 일은 없습니다. 사전 점검일 뿐 법률 자문이 아닙니다.</p>
+          <p class="fx">네트워크 없이 측정: 단위 테스트 <!--fact:nc_unit_tests-->69<!--/fact-->개가 통과하고, 판정 규칙은 영역별 결과 조합 <!--fact:nc_verdict_combos-->65,536<!--/fact-->가지에서 거짓 초록불 <!--fact:nc_verdict_fg-->0<!--/fact-->건을 냅니다.</p>
+          <dl class="stats fx">
+            <div><dt>거짓 초록불 건수, 재생한 잘못된 응답 <!--fact:nc_cases_after-->40<!--/fact-->건 중 (첫 버전: <!--fact:nc_cases_before-->24<!--/fact-->건 중 <!--fact:nc_fg_before-->3<!--/fact-->건)</dt><dd><!--fact:nc_fg_after-->0<!--/fact--></dd></div>
+            <div><dt>소리가 비슷하거나 모양이 비슷한 이름 쌍을 올바르게 판정</dt><dd><!--fact:nc_pairs_right-->27<!--/fact--> / <!--fact:nc_pairs_total-->27<!--/fact--></dd></div>
+          </dl>
+          <p class="links fx"><a class="btn" href="https://github.com/maumoya/name-clearance">저장소 보기</a><a href="https://github.com/maumoya/name-clearance/releases">릴리스 <span aria-hidden="true">›</span></a></p>
+        </div>
+        <figure class="media fx-media">
+          <div class="screen wide">
+            <img src="../../media/name-clearance-demo.gif" width="720" height="456" loading="lazy" alt="데모: /name-clearance YourName 명령이 8개 영역 표를 신호등으로 채우고(나열된 검색에서 일치 없음, 검토 필요, 확인 안 됨) 판정 “잠정 진행, 검토 필요”로 끝납니다. 지어낸 예시입니다.">
+          </div>
+        </figure>
+      </div>
+    </section>
+
     <section id="kiyo" class="scene project fam" data-scene="kiyo" aria-label="Kiyo Studio 플랫폼">
       <div class="wrap fam-nav fx"><button class="fam-arrow" type="button" data-dir="-1" aria-label="이전 플랫폼">‹</button><button class="fam-tab" type="button" aria-controls="kiyo-mac" translate="no">Mac</button><button class="fam-tab" type="button" aria-controls="kiyo-win" translate="no">Windows</button><button class="fam-arrow" type="button" data-dir="1" aria-label="다음 플랫폼">›</button></div>
       <div class="fam-track" tabindex="0" aria-label="Kiyo Studio 플랫폼">
@@ -744,7 +801,7 @@
   <p>© 2026 Mauricio Moya · MIT 라이선스 오픈소스 · 추적 없음, 쿠키 없음.</p>
 </footer>
 <script src="../../options.js?v=939e4b13" defer></script>
-<script src="../../search.js?v=cde705b2" defer></script>
+<script src="../../search.js?v=260c74e0" defer></script>
 <script src="../../app.js?v=0d916652" defer></script>
 </body>
 </html>
