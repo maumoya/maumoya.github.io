@@ -36,6 +36,7 @@
 [data-scene="truly-done"] { --s-bg: #0f1730; --s-fg: #eef6ff; --s-muted: #a9c1e6; --s-accent: #22d3ee; --s-btn: #22d3ee; --s-btn-fg: #06202a; --s-line: #263a66; }
 [data-scene="token-meter"] { --s-bg: #12122a; --s-fg: #f4f2ff; --s-muted: #bdb6e8; --s-accent: #a78bfa; --s-btn: #a78bfa; --s-btn-fg: #12122a; --s-line: #33305c; }
 [data-scene="skill-search"] { --s-bg: #2b1a0e; --s-fg: #fff7ed; --s-muted: #f3cfa6; --s-accent: #fb923c; --s-btn: #fb923c; --s-btn-fg: #2b1a0e; --s-line: #5c3a1c; }
+[data-scene="name-clearance"] { --s-bg: #0d1b2e; --s-fg: #f0f8ff; --s-muted: #a9c7e6; --s-accent: #7dd3fc; --s-btn: #7dd3fc; --s-btn-fg: #0d1b2e; --s-line: #1d3a5f; }
 [data-scene="kiyo"] { --s-bg: #0c1f12; --s-fg: #f1fff4; --s-muted: #a9dcb6; --s-accent: #44d62c; --s-btn: #44d62c; --s-btn-fg: #06200c; --s-line: #1f4a2b; }
 [data-scene="kiyowin"] { --s-bg: #071a2c; --s-fg: #f0f8ff; --s-muted: #a9cbe6; --s-accent: #3aa0ff; --s-btn: #3aa0ff; --s-btn-fg: #021629; --s-line: #17395a; }
 [data-scene="authorship"] { --s-bg: #1b1240; --s-fg: #f5f3ff; --s-muted: #c9b8ff; --s-accent: #c9b8ff; --s-btn: #c9b8ff; --s-btn-fg: #1b1240; --s-line: #3a2d70; }
@@ -50,6 +51,7 @@
 [data-scene="signalforge"] { --s-bg: #f3effe; --s-fg: #140d2e; --s-muted: #54487a; --s-accent: #6d28d9; --s-btn: #6d28d9; --s-btn-fg: #fff; --s-line: #ddd3fb; }
 [data-scene="authorship"]  { --s-bg: #f5f2ff; --s-fg: #1b1240; --s-muted: #564d80; --s-accent: #5b3fd6; --s-btn: #5b3fd6; --s-btn-fg: #fff; --s-line: #e0d8ff; }
 [data-scene="truly-done"]  { --s-bg: #e8f8fc; --s-fg: #0f1730; --s-muted: #3c5269; --s-accent: #0e7490; --s-btn: #0e7490; --s-btn-fg: #fff; --s-line: #c4e9f2; }
+[data-scene="name-clearance"] { --s-bg: #eaf5fd; --s-fg: #0d1b2e; --s-muted: #3f5870; --s-accent: #0b5f8a; --s-btn: #0b5f8a; --s-btn-fg: #fff; --s-line: #c5e1f4; }
 [data-scene="ghost"]       { --s-bg: #eaf4fd; --s-fg: #0b1f33; --s-muted: #405b74; --s-accent: #0b6bb5; --s-btn: #0b6bb5; --s-btn-fg: #fff; --s-line: #c7e0f5; }
 [data-scene="trivia"]      { --s-bg: #fff7e0; --s-fg: #0b1424; --s-muted: #575038; --s-accent: #8a5206; --s-btn: #0b1424; --s-btn-fg: #ffc93c; --s-line: #f0e2b5; }
 [data-scene="soft"]        { --s-bg: #e8e8ed; --s-fg: #1d1d1f; --s-muted: #515154; --s-accent: #0066cc; --s-btn: #0071e3; --s-btn-fg: #fff; --s-line: #d2d2d7; }
@@ -483,7 +485,7 @@ h3 { font-size: clamp(36px, 5.5vw, 64px); letter-spacing: -0.03em; line-height: 
    per-project scene colours into its own palette. Original styling, no third-party assets. ---------- */
 [data-theme] [data-scene] { --s-bg: var(--bg); --s-fg: var(--fg); --s-muted: var(--muted); --s-accent: var(--accent); --s-btn: var(--btn); --s-btn-fg: var(--btn-fg); --s-line: var(--line); }
 /* Themes keep the rhythm: every other section sits on an accent-tinted band. */
-[data-theme] [data-scene="soft"], [data-theme] [data-scene="optim"], [data-theme] [data-scene="signalforge"], [data-theme] [data-scene="authorship"], [data-theme] [data-scene="truly-done"], [data-theme] [data-scene="ghost"], [data-theme] [data-scene="trivia"], [data-theme] [data-scene="base2"] { --s-bg: color-mix(in srgb, var(--accent) 14%, var(--bg)); }
+[data-theme] [data-scene="soft"], [data-theme] [data-scene="optim"], [data-theme] [data-scene="signalforge"], [data-theme] [data-scene="authorship"], [data-theme] [data-scene="truly-done"], [data-theme] [data-scene="name-clearance"], [data-theme] [data-scene="ghost"], [data-theme] [data-scene="trivia"], [data-theme] [data-scene="base2"] { --s-bg: color-mix(in srgb, var(--accent) 14%, var(--bg)); }
 [data-theme] .a-dev, [data-theme] .a-fin, [data-theme] .a-comp, [data-theme] .a-edu { --a: var(--accent); }
 
 /* Material: soft tinted surfaces, rounded cards on layered shadows, tonal buttons. */

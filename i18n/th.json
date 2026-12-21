@@ -787,5 +787,13 @@
   "seconds per run (61 without the skill)": "วินาทีต่อรอบ (61 เมื่อไม่มีสกิล)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "เดโม: การค้นหาพบสกิลที่ติดตั้งไว้ จากนั้นการตรวจโฟลเดอร์รายงานความเสี่ยงสูงในโฟลเดอร์ทดสอบ ไม่มีอะไรถูกติดตั้งหรือรัน",
   "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "ค้นในสกิลที่คุณมีอยู่แล้ว ติดป้ายของจากภายนอกว่าไม่น่าเชื่อถือ และตรวจความเสี่ยงของโฟลเดอร์สกิล อ่านอย่างเดียว ออฟไลน์",
-  "All features {0}": "ฟีเจอร์ทั้งหมด {0}"
+  "All features {0}": "ฟีเจอร์ทั้งหมด {0}",
+  "name-clearance": "name-clearance",
+  "Screen a brand name before you pay for it.": "ตรวจชื่อแบรนด์ก่อนจ่ายเงินให้กับมัน",
+  "Screens 1 to 3 brand names across 8 areas from public sources. Read only: a failed lookup shows as not checked, never as good news.": "ตรวจชื่อแบรนด์ 1 ถึง 3 ชื่อใน 8 ด้านจากแหล่งข้อมูลสาธารณะ อ่านอย่างเดียว: การค้นที่ล้มเหลวจะแสดงเป็น “ยังไม่ได้ตรวจ” ไม่มีทางแสดงเป็นข่าวดี",
+  "A skill for Claude Code for founders choosing a company, product or app name. It screens 1 to 3 names across 8 areas from public sources: domains, company name, DBA, trademarks, patents, logos and slogans, handles and app stores, and real use. It is read only: it never buys, registers, files or signs up for anything. A lookup that failed, timed out or was blocked shows as “not checked”, never as good news. Screening only, not legal advice.": "สกิลสำหรับ Claude Code สำหรับผู้ก่อตั้งที่กำลังเลือกชื่อบริษัท ผลิตภัณฑ์ หรือแอป ตรวจ 1 ถึง 3 ชื่อใน 8 ด้านจากแหล่งข้อมูลสาธารณะ: โดเมน ชื่อบริษัท DBA เครื่องหมายการค้า สิทธิบัตร โลโก้และสโลแกน ชื่อบัญชีและแอปสโตร์ และการใช้งานจริง ทำงานแบบอ่านอย่างเดียว: ไม่ซื้อ ไม่จดทะเบียน ไม่ยื่นคำขอ และไม่สมัครอะไรทั้งสิ้น การค้นที่ล้มเหลว หมดเวลา หรือถูกบล็อกจะแสดงเป็น “ยังไม่ได้ตรวจ” ไม่มีทางแสดงเป็นข่าวดี เป็นเพียงการคัดกรองเบื้องต้น ไม่ใช่คำแนะนำทางกฎหมาย",
+  "Measured with no network: {0} unit tests pass, and the verdict rule gives {1} false greens across {2} combinations of area results.": "วัดโดยไม่ใช้เครือข่าย: unit test ผ่าน {0} รายการ และกฎการตัดสินให้ไฟเขียวปลอม {1} ครั้งจาก {2} ชุดผลลัพธ์ของแต่ละด้าน",
+  "false greens in {0} replayed bad answers (the first version: {1} in {2})": "ไฟเขียวปลอม จากคำตอบเสีย {0} รายการที่นำมาเล่นซ้ำ (เวอร์ชันแรก: {1} จาก {2})",
+  "sound-alike and look-alike pairs right": "คู่ชื่อที่ออกเสียงคล้ายและหน้าตาคล้ายตัดสินถูก",
+  "Demo: the command /name-clearance YourName fills a table of 8 areas with lights (no hit in listed searches, review, not checked) and ends with the verdict provisional advance, with review. A made-up example.": "เดโม: คำสั่ง /name-clearance YourName เติมตาราง 8 ด้านด้วยไฟสถานะ (ไม่พบในการค้นที่ระบุ, ต้องทบทวน, ยังไม่ได้ตรวจ) และจบด้วยคำตัดสิน: เดินหน้าชั่วคราว พร้อมการทบทวน เป็นตัวอย่างที่สมมติขึ้น"
 }

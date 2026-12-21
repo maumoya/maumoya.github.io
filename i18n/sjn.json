@@ -787,5 +787,13 @@
   "seconds per run (61 without the skill)": "lefnaid ar nordo (61 ú dagor)",
   "Demo: a search finds an installed skill, then the folder check reports HIGH RISK on a test folder; nothing is installed or run.": "Cened: ceniad canna dagor vedant, tho thiad dagor-bar cened haer; ni ú-vedo ar ú-nordo.",
   "Searches the skills you already have, labels outside finds untrusted and checks a skill folder for risks. Read only, offline.": "Cenio dagor ci vedant, lom i vae o nin ná ú-nathren ar thiad dagor-bar. Pedo-ar-cened, ú nórnen.",
-  "All features {0}": "Ilyë tiriel {0}"
+  "All features {0}": "Ilyë tiriel {0}",
+  "name-clearance": "name-clearance",
+  "Screen a brand name before you pay for it.": "Tíro i eneth nó anno mirian an den.",
+  "Screens 1 to 3 brand names across 8 areas from public sources. Read only: a failed lookup shows as not checked, never as good news.": "Tíra 1 na 3 enith mi 8 nedhiad o ethir gwîn. Tírad erui: cened dangen ná «ú-genen», ú-sinnarn vaer.",
+  "A skill for Claude Code for founders choosing a company, product or app name. It screens 1 to 3 names across 8 areas from public sources: domains, company name, DBA, trademarks, patents, logos and slogans, handles and app stores, and real use. It is read only: it never buys, registers, files or signs up for anything. A lookup that failed, timed out or was blocked shows as “not checked”, never as good news. Screening only, not legal advice.": "Curu an Claude Code an i ennyn i chebir eneth an gwaith, car egor app. Tíra 1 na 3 enith mi 8 nedhiad o ethir gwîn: domains, eneth e-gwaith, DBA, taith vangad, patents, emmyn a pith, handles a app stores, a iuith thenin. Tírad erui: ú-vanga, ú-deitha a ú-anna ni. Cened i dangant, i lû vant egor i dafnen ná «ú-genen», ú-sinnarn vaer. Tírad erui, ú-gûr e-thaid.",
+  "Measured with no network: {0} unit tests pass, and the verdict rule gives {1} false greens across {2} combinations of area results.": "Genediad ú-raph: {0} cenid dithin tîr, a i-phaudh anna {1} calen raeg mi {2} govaded.",
+  "false greens in {0} replayed bad answers (the first version: {1} in {2})": "calen raeg mi {0} dambeth faeg (i minui: {1} mi {2})",
+  "sound-alike and look-alike pairs right": "enith sui-lamath a sui-cened tîr",
+  "Demo: the command /name-clearance YourName fills a table of 8 areas with lights (no hit in listed searches, review, not checked) and ends with the verdict provisional advance, with review. A made-up example.": "Cened: i-beth /name-clearance YourName pannad pân o 8 nedhiad na galad (ú-hirnen, tíro ad, ú-genen) a methed na i-phaudh: bado, na dírad. Eneth carnen."
 }
